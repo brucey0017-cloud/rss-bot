@@ -1,749 +1,1589 @@
 {
-  "updated_at": "2026-12-09T03:46:00.734926+00:00",
+  "updated_at": "2026-12-09T20:50:29.919333+00:00",
   "items": [
     {
       "source_name": "ChainCatcher",
-      "title": "美国防部副部长：1.5 万亿美元国防预算未通过或致经济灾难",
-      "url": "https://www.chaincatcher.com/article/2311458",
-      "summary": "ChainCatcher 消息，美国国防部副部长 Steve Feinberg 发布题为 Why Now? 的报告，称若国会未能通过总统 Donald Trump 请求的全部 1.5 万亿美元国防预算，美国不仅可能失去长期军事主导地位，更广泛经济也可能面临“灾难性”影响。报告为 2027 年“代际投资”提出经济理由，并认为该申请既可负担也有必要。国防部目前按锁定 2026 财年水平的临时拨款运行，",
-      "publish_time_ts": 1796787424,
-      "guid": "01a6426327be739e521c04030fa992202fedc5c00b83bfdfffc4f158852fffd2"
+      "title": "现货黄金短线拉升超 40 美元，报 3,833 美元/盎司",
+      "url": "https://www.chaincatcher.com/article/2311724",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，现货黄金短线拉升超 40 美元，现报 3,833 美元/盎司，日内涨幅扩大至 2%。",
+      "publish_time_ts": 1796849259,
+      "guid": "bf2077ea487cdae94aeb214b04db2334fa323bd55045201cd9b0ad196fffe54b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "摩根大通米歇尔：华尔街对利率前景判断错得离谱",
+      "url": "https://www.chaincatcher.com/article/2311723",
+      "summary": "ChainCatcher 消息，摩根大通资产管理的鲍勃·米歇尔表示，美联储决策者的预测凸显了他们对进一步加息的必要性考量，也让华尔街认识到此前对 2027 年利率前景的判断错得离谱。点阵图显示，18 名 FOMC 成员中有 8 人预计明年可能加息三次。米歇尔指出，通胀仍高于目标水平，经济状况相当健康，美联储未来还将进一步加息。",
+      "publish_time_ts": 1796849214,
+      "guid": "090ea9cbd1f1085a2018db7b437b48a13ee56db549c59058d41cf339b42a35d7"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Midjourney V9 将新增实时图像预览与 4K 分辨率放大功能",
+      "url": "https://www.chaincatcher.com/article/2311722",
+      "summary": "ChainCatcher 消息，AI 图像生成平台 Midjourney 在其 V9 版本中引入实时图像预览与 4K 放大功能。在生成过程中，用户可以实时查看图像的逐步渲染预览，而不必等待完整生成结束后才能看到结果，这一改动旨在缩短反复调整提示词与出图之间的循环时间。4K 放大功能则允许用户将生成的图像提升至 4K 分辨率，适用于印刷、大幅面展示等对像素密度要求较高的使用场景。Midjourney",
+      "publish_time_ts": 1796849135,
+      "guid": "e763d3b982f5f76ed970c3e871d507866175473612afc3a7a37e2bce89450034"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什最新讲话：美联储加息 25 个基点，1 月是否继续加息取决于通胀回落速度",
+      "url": "https://www.chaincatcher.com/article/2311721",
+      "summary": "美联储一致加息 25 个基点，并将 2027 年底利率预测中位数从 4.1% 上调至 4.6%，对应明年再加息两次、每次 25 个基点。沃什表示，部分行业融资已明显收紧，整体金融条件仍难称紧缩。对于 1 月是否继续加息，他表示将继续观察潜在通胀能否足够快地向 2% 目标回落。",
+      "publish_time_ts": 1796848558,
+      "guid": "2cf86c930ad9635e792bdf14597f00202b8e39599f97383c833a1cfe9ba10220"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "ChatGPT 可因暴力关切主动终止对话",
+      "url": "https://www.chaincatcher.com/article/2311720",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，ChatGPT 在检测到对话涉及暴力关切时，可能主动切断相关会话。该机制针对具有现实暴力风险迹象的交流，由系统在对话过程中触发并终止该会话。报道指出，这一做法被描述为围绕安全风险的处理方式，涉及模型在识别到可能指向暴力行为的内容时采取中断措施。相关判断由平台安全策略与检测机制执行，而非由用户手动发起。该报道未披露触发阈值、判定标准及",
+      "publish_time_ts": 1796848531,
+      "guid": "cf343c80bee2141480e0cbace9396633358c446074fc4c0a839bc9f6f496cff1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国 NIST 发布 AI 风险管理框架首次更新草案",
+      "url": "https://www.chaincatcher.com/article/2311719",
+      "summary": "ChainCatcher 消息，美国国家标准与技术研究院（NIST）发布其人工智能风险管理框架（AI RMF）的首次更新草案。该框架最初于 2023 年 1 月发布，此次为首次修订，草案面向公众征求意见。更新草案聚焦生成式人工智能带来的新型风险，补充了风险管理实践指引，并与 NIST 此前发布的生成式 AI 概况文件相衔接。框架沿用“治理、映射、测量、管理”四大核心职能，供各类组织在 AI 系统全",
+      "publish_time_ts": 1796848245,
+      "guid": "785231b400192ab97022701e82c897c197c64511b0c29cd349fca1c8a4e68982"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：MOVR 24 小时跌超 16%，INIT 涨超 24%",
+      "url": "https://www.chaincatcher.com/article/2311718",
+      "summary": "ChainCatcher 消息，据币安现货数据显示，市场出现大幅波动。MOVR 24 小时跌幅达 16.8%，而INIT 24 小时涨幅为 24.7%，并出现探底回升状态。此外，AGLD、DJTB 和 DUSK 均出现“冲高回落”状态，24 小时跌幅分别为 6.96%、8.87% 和 6.03%。FLNCB 和 FWDIB 则触及今日新高，涨幅分别为 6.21% 和 9.21%。同时，BIO 在过",
+      "publish_time_ts": 1796848218,
+      "guid": "8798a92e2e48a6deb4897b8fe088fced8b3c4bdd0e4fb5c82b52e270833235a1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Compound 治理提案拟将 DAO 决策执行权移交 TMC",
+      "url": "https://www.chaincatcher.com/article/2311717",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，Compound 治理论坛出现一项新提案，拟由 TMC 接管 DAO 决策的执行工作。该提案的核心在于改变 Compound 治理通过后的落地方式，将执行环节交给专门主体统筹，而非沿用现有流程。Compound 为去中心化借贷协议，用户可通过存入资产获取利息并以抵押品借入资产，其治理由 COMP 代币持有者投票决定。此次提案聚焦治理",
+      "publish_time_ts": 1796847034,
+      "guid": "1e5819730e942d460f444f83cb8c618f77ec4ff488b2f3912182012bc998603d"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：对劳动力市场状况感到相当放心",
+      "url": "https://www.chaincatcher.com/article/2311716",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示对劳动力市场状况感到相当放心。",
+      "publish_time_ts": 1796846866,
+      "guid": "ab00caf4d8658a1b1d60b5508cef55d8e199afcd2738a5a4bcc587ec29774aa6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：维持失业率稳定需新增非农就业",
+      "url": "https://www.chaincatcher.com/article/2311715",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，维持失业率稳定所需的新增非农就业人数高于零，但尚不确定具体是多少。",
+      "publish_time_ts": 1796846811,
+      "guid": "a1b48bc66798fd49a96bd26227dd636dbb3984ca25b2f0b9d1c55e1819424039"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：失业金申领人数是劳动力市场最佳指标",
+      "url": "https://www.chaincatcher.com/article/2311714",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，失业金申领人数是劳动力市场的最佳指标。",
+      "publish_time_ts": 1796846802,
+      "guid": "59ad4287f8b141694b412ee46f2967c9bc807979b1f12bf172e1734f73975e2e"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：住房市场朝错误方向发展",
+      "url": "https://www.chaincatcher.com/article/2311713",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，住房市场一直朝着错误的方向发展。",
+      "publish_time_ts": 1796846516,
+      "guid": "db71074b4ce8f480a802575987961bc63628be4c79d7b41a735a8d74b807cd20"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：住房市场承压",
+      "url": "https://www.chaincatcher.com/article/2311712",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，住房市场承压。",
+      "publish_time_ts": 1796846447,
+      "guid": "37e6dce8610a5c5475fe1e2b417887569dc7604e79134c69915c0d7702c1d3e6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：美国经济受正向供给冲击影响",
+      "url": "https://www.chaincatcher.com/article/2311711",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，美国经济正受到正向供给冲击的影响。",
+      "publish_time_ts": 1796846320,
+      "guid": "0e28e669845201326d0d7476c1d29d924191a706dd0cdd0c613bbc27ff23b77b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：通胀源于多重冲击与政策决定",
+      "url": "https://www.chaincatcher.com/article/2311710",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，通胀是由多重冲击与过往政策决定的叠加所导致。",
+      "publish_time_ts": 1796846292,
+      "guid": "fd79f5f8c078e55a97473b4a1d1dc229973c48d3bd27972f617796ad36cbc830"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：美联储已开始降息，2027 年成考验",
+      "url": "https://www.chaincatcher.com/article/2311709",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，我们已经开始将其降下来，考验将是 2027 年会发生什么。",
+      "publish_time_ts": 1796846275,
+      "guid": "e24037615984802bb2f8c2a124c35960841fa46715d0aef812df547dc6d9d8d1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：通胀未恶化",
+      "url": "https://www.chaincatcher.com/article/2311708",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，自重返美联储以来，他并不认为通胀已经恶化。",
+      "publish_time_ts": 1796846259,
+      "guid": "5b64aa1181152584c21093d3232ed48f2ed5bb7f2a05ee201a60266987843d86"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "BloFin：比特币抛售指标接近历史底部水平，尚未确认见底",
+      "url": "https://www.chaincatcher.com/article/2311707",
+      "summary": "ChainCatcher 消息，BloFin 研究显示，比特币短期持有者亏损出售指标和净未实现盈亏指标接近此前市场低点水平，但期货仓位及稳定币流动性尚未改善。",
+      "publish_time_ts": 1796846082,
+      "guid": "b6222b8346ba1a30d93b045bdd7ed23e30dee280774ef119b65706b1ec5be203"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什暗示美联储或取消点阵图",
+      "url": "https://www.chaincatcher.com/article/2311706",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，他预计美联储将在“新的一年”调整季度经济预测。沃什倾向于尽可能少提供前瞻指引，甚至不提供前瞻指引。他尚未以美联储主席身份参与过点阵图预测，并预计将在新的一年作出决定。",
+      "publish_time_ts": 1796846023,
+      "guid": "89a5ec50bce0caa034beac3179f2f1c95f8ada7f87dc6676fe398fa89e7edf7b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：股市影响财富信心和消费",
+      "url": "https://www.chaincatcher.com/article/2311705",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，股市并非无关紧要，它会影响财富信心和消费。但需要用比股市广泛得多的指标来衡量金融状况。",
+      "publish_time_ts": 1796845785,
+      "guid": "d0bf10e47873bbaa8325e98db95a4ccca2cd27d7e902398a47f503128c6422be"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国 2 年期国债收益率首次超 5 年期",
+      "url": "https://www.chaincatcher.com/article/2311704",
+      "summary": "ChainCatcher 消息，美国 2 年期国债收益率自 2025 年 7 月以来首次超过 5 年期收益率。",
+      "publish_time_ts": 1796845614,
+      "guid": "62753123f6a84616c43971198bdd7c30bc4fa3b3afcf0c5f3dfde1ebb9946554"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：尚未过度解读劳动力数据信号",
+      "url": "https://www.chaincatcher.com/article/2311703",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，尚未过度解读近期劳动力数据释放的信号。",
+      "publish_time_ts": 1796845564,
+      "guid": "c88c3e4a9762db7c5a4f8aa720e9ed4a2608be18275ff786002e32d7beecdf7c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：新年或将调整货币政策执行",
+      "url": "https://www.chaincatcher.com/article/2311702",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，将在新年根据工作组结果考虑进行更多调整，以改善货币政策的执行。",
+      "publish_time_ts": 1796845504,
+      "guid": "332ea4c637267847efdf7fb7832a234dc68f9ebbc16e623a0716cd2a252bf532"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：美联储撤回第二剂宽松措施",
+      "url": "https://www.chaincatcher.com/article/2311701",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，今日我们撤回了第二剂宽松措施。",
+      "publish_time_ts": 1796845481,
+      "guid": "8a3fbc1fb5c8189c7100902adb3bd33f5f2c684f44ef86ba14b0735d9b9e0e33"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：趋势表明需采取进一步行动",
+      "url": "https://www.chaincatcher.com/article/2311700",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，今日会议前的趋势表明需要采取进一步行动。",
+      "publish_time_ts": 1796845384,
+      "guid": "2b55eed5fa7ca6505f7d54fa00490ab6888c99fe48994bc31fd8beabe29e8ca8"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：美联储正运用工具降低通胀",
+      "url": "https://www.chaincatcher.com/article/2311699",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，美联储正在运用工具来降低通胀。",
+      "publish_time_ts": 1796845374,
+      "guid": "b83131f2648adb0e62a6ac77d033e2284d85d7674c9ef8c9566d1b367ab7f7e7"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：长期通胀补偿保持良好锚定",
+      "url": "https://www.chaincatcher.com/article/2311698",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，长期通胀补偿仍保持良好锚定。",
+      "publish_time_ts": 1796845363,
+      "guid": "76a3dbb44cece264cae0c92248749b2e43c8cae4e76dafe071558a7a379e4f7a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：市场前瞻性通胀指标正向变化",
+      "url": "https://www.chaincatcher.com/article/2311697",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，基于市场的前瞻性通胀指标已朝正确方向变化。",
+      "publish_time_ts": 1796845317,
+      "guid": "9b23eb56868391b573d352e14ae71886fcb457e00337f020eb7983a301e030c3"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：难以将整体金融状况定性为紧缩",
+      "url": "https://www.chaincatcher.com/article/2311696",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，难以将整体金融状况定性为紧缩。",
+      "publish_time_ts": 1796845308,
+      "guid": "da3b50ca345b20537663f6a617a4fea0596e72af28fa1cb92eb935511531620e"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：对美元资产需求是信心投票",
+      "url": "https://www.chaincatcher.com/article/2311695",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，对美元资产的需求是明确无疑的信心投票。",
+      "publish_time_ts": 1796845299,
+      "guid": "345fc0680b91a8779563d2b04a23734144720aca0e92b37211666b27068efb43"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：美元升值对通胀构成下行压力",
+      "url": "https://www.chaincatcher.com/article/2311694",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，自 9 月加息以来，美元升值对通胀构成下行压力。",
+      "publish_time_ts": 1796845261,
+      "guid": "ceb336138914e39ba80192df01a1b21d79bbdd408386d3a308c6ebd2fe97eebe"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：家庭借贷成本上升，消费者展现韧性",
+      "url": "https://www.chaincatcher.com/article/2311693",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，家庭借贷成本略有上升，但消费者仍展现出韧性。",
+      "publish_time_ts": 1796845251,
+      "guid": "7f46ef8c73c5bcee01263e3513296362505f2802f488ba996df606ddfc7ef18f"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：消费者将受益于通胀下降",
+      "url": "https://www.chaincatcher.com/article/2311692",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，消费者将是通胀下降的最大受益者。",
+      "publish_time_ts": 1796845239,
+      "guid": "e6297f9f73498c5691b43c694817dd419746c1bd075ccab550d60a55184109f3"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：评级最低公司债券利差扩大",
+      "url": "https://www.chaincatcher.com/article/2311691",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，评级最低的公司债券利差已扩大。",
+      "publish_time_ts": 1796845202,
+      "guid": "2d9cb317e1021a7b6f8310cbcdaaf8f38e34ba73767ccb0b1a3bb1a20544e3a0"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：部分企业和家庭金融状况收紧",
+      "url": "https://www.chaincatcher.com/article/2311690",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，部分企业和家庭的金融状况已经收紧。",
+      "publish_time_ts": 1796845192,
+      "guid": "866ee615647a709ea3b34753bc8eaa332e1faef4e2057eec96ff80fe4b489d60"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：收紧货币政策抑制风险偏好",
+      "url": "https://www.chaincatcher.com/article/2311689",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，收紧货币政策应会抑制风险偏好。",
+      "publish_time_ts": 1796845182,
+      "guid": "62b1f50ea83c0b3619a2678c2df2cb51d486ca4b5f6972f8708eef3d7c5b6564"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：经济失衡影响价格趋势",
+      "url": "https://www.chaincatcher.com/article/2311688",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，经济失衡已影响价格趋势。",
+      "publish_time_ts": 1796845122,
+      "guid": "d1ab5f4e4d221318d4dfba17e13c3cc8c7f638d197573463273c9a13a1f268a4"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Coinbase、Ripple 等 83 家加密企业承诺发布抗量子路线图",
+      "url": "https://www.chaincatcher.com/article/2311687",
+      "summary": "ChainCatcher 消息，据 Decrypt 报道，Coinbase、Ripple 和 a16z 等 83 家加密企业签署行业联合信，承诺发布抗量子路线图。",
+      "publish_time_ts": 1796845122,
+      "guid": "4fe2eae13ae8d7982ca89bce1fdaefd61b3fbeb8a74d40668b8cfadb90a3ebac"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：六个月 PCE 指标显示改善",
+      "url": "https://www.chaincatcher.com/article/2311686",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，六个月 PCE 指标已显示出些许改善。",
+      "publish_time_ts": 1796845071,
+      "guid": "b1e6b093de7e1abc4847f5d82b929c790ae3e57505fa0d77bbe4d7989d113bc3"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：52% PCE 组成部分涨幅高于 3%",
+      "url": "https://www.chaincatcher.com/article/2311685",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，观察 PCE 各组成部分，可见 52% 的组成部分涨幅高于 3%。",
+      "publish_time_ts": 1796845062,
+      "guid": "146ba95b1244dc4f77642964e10eef0ffa442bdf0d026d6f9a559023efb3ea49"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：通胀过高",
+      "url": "https://www.chaincatcher.com/article/2311684",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示通胀过高。",
+      "publish_time_ts": 1796845013,
+      "guid": "e15bc9dd800197955c255ac64b3d5dfbc01579303ed43ed60cfb76cace0cbd1e"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：失业率印证经济强劲",
+      "url": "https://www.chaincatcher.com/article/2311683",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，上周五的报告显示，失业率印证了经济强劲。",
+      "publish_time_ts": 1796845001,
+      "guid": "d5eb9f087290bc417c0db17ffbb68bfdef9c7326749a506c426eb8b1db6ab081"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：科技板块仍是最大驱动力",
+      "url": "https://www.chaincatcher.com/article/2311682",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，科技板块仍是市场的最大驱动力。",
+      "publish_time_ts": 1796844940,
+      "guid": "36b48f1bb6ea6dad70610440cb652ea9f7cc465a6c4a75ca2a7de919206ca3d1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：企业固定资产投资惊人扩张",
+      "url": "https://www.chaincatcher.com/article/2311681",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，企业固定资产投资正以惊人速度扩张。",
+      "publish_time_ts": 1796844918,
+      "guid": "ebaac16af5f6f912c9293b541b86ffcc8bf3d4b8dbb4ef757707c758c5f3c298"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：美联储将实现物价稳定",
+      "url": "https://www.chaincatcher.com/article/2311680",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，委员会将实现物价稳定，这一点值得反复强调。",
+      "publish_time_ts": 1796844836,
+      "guid": "c96545916a2d3c841c020524aadbc67d68845177b7439cb5b5d56253c0a6bf7a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "沃什：不确定性上升源于地缘政治因素",
+      "url": "https://www.chaincatcher.com/article/2311679",
+      "summary": "ChainCatcher 消息，美联储主席沃什表示，不确定性上升，部分源于地缘政治因素。",
+      "publish_time_ts": 1796844826,
+      "guid": "5ab67132ed05bd82bb3af822938cad68ca76efe951ded43d77aa1c5c5b65b802"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美元兑瑞郎升至 2025 年高点",
+      "url": "https://www.chaincatcher.com/article/2311678",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，美元兑瑞郎升至日内高点，并创 2025 年 4 月以来最高水平，最新上涨 0.27%，报 0.857。",
+      "publish_time_ts": 1796844282,
+      "guid": "e7e1b48116436d310b24a9449a269dd3dae81114d87b80b9b00918a46cdea7b4"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美元兑日元升至 7 月以来最高水平",
+      "url": "https://www.chaincatcher.com/article/2311677",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，美元兑日元 USD/JPY 升至日内高点，并创下 7 月以来最高水平，最新上涨 0.51%，报 161.55。",
+      "publish_time_ts": 1796844161,
+      "guid": "d338a0a62a3910b0ee4420d3b7f5224868ee54be639e6cc2b1c434a87f719e86"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储决议全文：全票赞成加息 25 个基点，点阵图显示明年还加 2 次",
+      "url": "https://www.chaincatcher.com/article/2311675",
+      "summary": "美联储全票通过加息 25 个基点，将联邦基金利率目标区间上调至 4%—4.25%，强调经济增长强劲、就业市场稳定但通胀仍处高位。最新点阵图大幅上移，9 名官员预计明年加息两次，8 名预计加息三次，释放更为强硬的鹰派信号。",
+      "publish_time_ts": 1796844047,
+      "guid": "cb915bde3cc64f284166cd1b8f37207913ca52a5a6eb124d5d2d955dce9e3a62"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "David Bailey：中本聪的比特币不应被冻结",
+      "url": "https://www.chaincatcher.com/article/2311676",
+      "summary": "ChainCatcher 消息，比特币媒体 Bitcoin Magazine 发布视频内容，围绕“中本聪持有的比特币是否应被冻结”展开讨论，参与者为 David Bailey。其核心观点是：中本聪的比特币不应被冻结，反对以任何形式对这部分持仓进行限制或处置。该讨论的背景是，社区中此前出现关于是否应冻结或动用与中本聪早期挖矿相关地址资产的争论，涉及资产归属、网络安全与治理边界等议题。David Ba",
+      "publish_time_ts": 1796844039,
+      "guid": "92a301523ac4dfaad1ce1b86301a08d4c10f4751f2a8db2321c92f04140a980f"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "道指、纳指和标普 500 指数扩大跌幅至 1%",
+      "url": "https://www.chaincatcher.com/article/2311674",
+      "summary": "ChainCatcher 消息，道指、纳指和标普 500 指数扩大跌幅至 1%。",
+      "publish_time_ts": 1796843963,
+      "guid": "8b9d7d031ae54285581829126039e756bca0378e67443b0f47e60073f6ae6b26"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "英伟达发言人：大部分信息来自第三方供应商",
+      "url": "https://www.chaincatcher.com/article/2311673",
+      "summary": "ChainCatcher 消息，英伟达 (NVDA.O) 发言人表示，网络攻击者展示的公司信息大部分是来自第三方供应商系统的技术信息。",
+      "publish_time_ts": 1796843861,
+      "guid": "1e033f45e3b357a514c666dd34686e235fc311f257457b8881f452bbe921d87b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "英伟达发言人：无迹象表明数据泄露",
+      "url": "https://www.chaincatcher.com/article/2311672",
+      "summary": "ChainCatcher 消息，英伟达发言人表示，目前没有迹象表明网络攻击者掌握了英伟达客户或员工的数据。",
+      "publish_time_ts": 1796843801,
+      "guid": "f12f329d076ae390998597c4dcaf33bc1982d8f3b1f557594cc727488d170247"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Binance 称 AI 股票永续合约 11 月 11 日成交量超过 BTC 永续合约",
+      "url": "https://www.chaincatcher.com/article/2311671",
+      "summary": "ChainCatcher 消息，Binance 表示，11 月 11 日其平台上 AI 股票永续合约的成交规模超过比特币永续合约，成为当日交易量最高的合约品种之一。该数据反映出市场对人工智能相关标的的衍生品需求显著上升。Binance 将这一变化归因于 AI 板块热度持续升温，交易者开始将股票类资产的永续合约作为表达 AI 主题观点的工具，而非仅依赖加密资产合约进行方向性押注。比特币永续合约此前长",
+      "publish_time_ts": 1796843753,
+      "guid": "3d695e2abec89c327f01b595841b649860876d2943463c55eba6df0ffef1124a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储 FOMC 调整长期利率预期",
+      "url": "https://www.chaincatcher.com/article/2311670",
+      "summary": "ChainCatcher 消息，美联储 FOMC 经济预期显示，2026 年至 2029 年底和长期联邦基金利率预期中值分别为 4.1%、4.6%、4.1%、3.6%、3.4%，相比 9 月预期有所调整。",
+      "publish_time_ts": 1796843713,
+      "guid": "83508b711cbc0fdba2e7ff0dee6581df4fcd2aac0243492b525b2ba1fcbba83d"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储调整核心 PCE 通胀预期中值",
+      "url": "https://www.chaincatcher.com/article/2311669",
+      "summary": "ChainCatcher 消息，美联储 FOMC 经济预期显示，2026 年至 2029 年核心 PCE 通胀预期中值分别为 3.3%、2.7%、2.3%、2%，相比 9 月预期的 3.4%、2.5%、2.2%、2% 有所调整。",
+      "publish_time_ts": 1796843687,
+      "guid": "49d7491f2a933f5447e44df0da4beb36688218d554036bb1a2952b4c0ad342c8"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储公布利率决议后，现货黄金短线下挫 35 美元",
+      "url": "https://www.chaincatcher.com/article/2311668",
+      "summary": "ChainCatcher 消息，美联储公布利率决议后，现货黄金短线下挫 35 美元，美元指数 DXY 短线拉升近 20 点。",
+      "publish_time_ts": 1796843644,
+      "guid": "f6322294a3796dfbbebd6a4c233d53a3236444f29b29dbf43db5e88339027683"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储 FOMC 上调 2026 年后失业率预期",
+      "url": "https://www.chaincatcher.com/article/2311667",
+      "summary": "ChainCatcher 消息，美联储 FOMC 经济预期显示，2026 年至 2029 年失业率预期中值分别为 4.1%、4.2%、4.2%、4.2%，相比 9 月预期均为 4.1% 有所上调。",
+      "publish_time_ts": 1796843568,
+      "guid": "b214e5bf49b2f153c9a434ce36c725f3844001c16fccd2a2ea9cfd90b39cb971"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "摩根大通全球固收主管米歇尔：明年 2.7% 的通胀预期“相当糟糕”",
+      "url": "https://www.chaincatcher.com/article/2311666",
+      "summary": "ChainCatcher 消息，摩根大通全球固收主管米歇尔表示，明年 2.7% 的通胀预期“相当糟糕”。",
+      "publish_time_ts": 1796843498,
+      "guid": "1f29ad636b02659d7d538c7926a31577a606053deafbc5793f9f2cd750c6c78a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "“美联储传声筒” Nick Timiraos：美联储加息 25 个基点并暗示或进一步加息",
+      "url": "https://www.chaincatcher.com/article/2311665",
+      "summary": "ChainCatcher 消息，“美联储传声筒” Nick Timiraos 表示，美联储官员周三加息，并暗示明年可能进一步加息，释放出准备打一场更持久抗通胀之战的信号。就在几天前，特朗普曾私下向美联储理事施压，要求降低利率。此次决议将利率上调 25 个基点，至 4% 至 4.25% 的区间，这是美联储三个月内第二次加息。FOMC 全票通过了这一决定。点阵图比市场预期更偏鹰派：多数官员预计，202",
+      "publish_time_ts": 1796843454,
+      "guid": "91211a388fe748490a3c03bdf974d3ac89233a9edc1f5147900c6db96646c8d8"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Tether 资本缓冲因加密市场下跌承压",
+      "url": "https://www.chaincatcher.com/article/2311664",
+      "summary": "ChainCatcher 消息，据市场消息，近期加密市场下跌损害了稳定币发行商 Tether 所持资产的价值，其超额资本缓冲受到挤压。",
+      "publish_time_ts": 1796843383,
+      "guid": "4b041fa328504bb1199ce7998f247d5a696e584176b40d64b9eec985ad7fb71b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储官员预计明年底前再加息 50 个基点，2028 年开始降息",
+      "url": "https://www.chaincatcher.com/article/2311663",
+      "summary": "ChainCatcher 消息，美国联邦储备委员会周三公布的预测显示，美联储政策制定者预计，到明年底，短期借贷成本还将累计上升 50 个基点。预测还显示，随着通胀逐步回落，美联储官员预计将在 2028 年底前撤销此前的加息举措，转而降息。而在 9 月的预测中，官员们预计 2027 年不会加息，并将在 2028 年开始降息。\n\n美联储 19 名政策制定者中，有 18 人提交了利率前景预测。这表明，美",
+      "publish_time_ts": 1796843285,
+      "guid": "1ec21ccd28cfc99f08f7ea88700d72cafad678bb51c00e6089c4510a513b3fd8"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储点阵图中值预测 2027 年将再加息 50 个基点",
+      "url": "https://www.chaincatcher.com/article/2311662",
+      "summary": "ChainCatcher 消息，美联储 10 日宣布加息 25 个基点，为今年第二次加息。美联储点阵图预测中值显示，2027 年将再加息 50 个基点，而 9 月预测中值显示明年维持利率不变。",
+      "publish_time_ts": 1796843247,
+      "guid": "343494d0428876fa3b1d21802503ca6fc87da9fbd728f7bc8fefb0cf9a889190"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储点阵图显示，至少 17 位官员认为 2027 年应继续加息",
+      "url": "https://www.chaincatcher.com/article/2311661",
+      "summary": "ChainCatcher 消息，美联储点阵图显示，以本次会议后的利率水平为基准，18 名美联储官员中，有 9 位认为到 2027 年底应至少加息两次，有 8 位认为到 2027 年底应至少加息三次，有 1 位认为到 2027 年底应至少降息两次。",
+      "publish_time_ts": 1796843218,
+      "guid": "de28377e48a49f9533632ac0941799b08f2227b1ecb025cf8b108dd93f6fdd49"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储：经济活动以强劲步伐扩张",
+      "url": "https://www.chaincatcher.com/article/2311660",
+      "summary": "ChainCatcher 消息，美联储 FOMC 声明指出，经济活动正以“强劲步伐”扩张。",
+      "publish_time_ts": 1796843149,
+      "guid": "ab27b5666a796774d315485d8f66d9a57df9f5c6a192aaf4c6314f1fabbf9e2d"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Aave Labs 提议将 Aave App 金库最多 80% 配置为 USAT",
+      "url": "https://www.chaincatcher.com/article/2311659",
+      "summary": "ChainCatcher 消息，Aave Labs 提出一项新提案，计划将 Aave App 金库资产中最多 80% 配置为 USAT。USAT 是由 Anchorage Digital 发行、并由美国国债储备支持的稳定币，此次提案旨在让 Aave App 金库在保持流动性的同时获取美债收益。根据提案内容，配置上限设为 80%，剩余部分将继续持有其他稳定币等资产。Aave Labs 表示，USAT",
+      "publish_time_ts": 1796843134,
+      "guid": "b800d6ffe719bd14aa2dcc6e52a5c96327525b1f9aa9ebbe90999ea4e09047dc"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：BTC 跌破 50000 美元",
+      "url": "https://www.chaincatcher.com/article/2311658",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据，BTC/USDT 现报 $49996.1，24 小时涨幅 4.93%。",
+      "publish_time_ts": 1796843121,
+      "guid": "7c0e0d77bca49b788d8d17c518ade0e64095a60067045b291ec226c3020d8fbd"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储公布利率决议后美油与布油短线波动不大",
+      "url": "https://www.chaincatcher.com/article/2311657",
+      "summary": "ChainCatcher 消息，美联储公布利率决议后，美、布两油短线波动暂不大，现分别报 82.27 美元/桶和 89.9 美元/桶。",
+      "publish_time_ts": 1796843102,
+      "guid": "e4d460e5cd4014ee73203abb0602d833944fa379e8ca059bb292283c7db3dc03"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储将继续维持银行体系储备充足",
+      "url": "https://www.chaincatcher.com/article/2311656",
+      "summary": "ChainCatcher 消息，美联储 FOMC 声明表示，将继续维持银行体系储备充足的政策。",
+      "publish_time_ts": 1796843065,
+      "guid": "5c0f781a1b9a3ddc90bba94a308c90e14b38f9f343d03c8cae65c3fec05e115e"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储 FOMC 声明：就业增长与劳动力同步",
+      "url": "https://www.chaincatcher.com/article/2311655",
+      "summary": "ChainCatcher 消息，美联储 FOMC 声明指出，就业增长与劳动力保持同步，失业率变化不大。",
+      "publish_time_ts": 1796843053,
+      "guid": "e79b63332701ad1e7654ad001a62a965951edea4c18f9bb35800245910565d67"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储 FOMC 声明：资本投资强劲",
+      "url": "https://www.chaincatcher.com/article/2311654",
+      "summary": "ChainCatcher 消息，美联储 FOMC 声明指出，资本投资“强劲”，生产率增长稳健。",
+      "publish_time_ts": 1796843033,
+      "guid": "bde286f35d6d7619cb4c4f827e9057900e2ecd0d2fce733ba520aff2952fb59a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储上调 2026 至 2029 年 GDP 增速预期",
+      "url": "https://www.chaincatcher.com/article/2311653",
+      "summary": "ChainCatcher 消息，美联储 FOMC 经济预期显示，2026 年至 2029 年实际 GDP 增速预期中值分别为 2.9%、2.5%、2.2%、2.3%，相比 9 月预期有所上调。",
+      "publish_time_ts": 1796843021,
+      "guid": "c897e6b09ccf8fa054991bb11f9c073e72b03fbbf8e74a9d8923ddccd4c1cb37"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储预测 2027 年加息 50 个基点",
+      "url": "https://www.chaincatcher.com/article/2311652",
+      "summary": "ChainCatcher 消息，美联储预测中值显示，2027 年将加息 50 个基点。",
+      "publish_time_ts": 1796842966,
+      "guid": "2f1a21473ccb63e9bedf7ccb89c3237a10968631342f75e7c0a30b06eaa097b8"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：Tron 链上稳定币市值过去一年增 105 亿美元",
+      "url": "https://www.chaincatcher.com/article/2311651",
+      "summary": "ChainCatcher 消息，据 Token Terminal 监测，Tron 链上稳定币市值在过去一年增长 105 亿美元。HyperEVM 与 Arc 紧随其后，稳定币市值分别增加 55 亿美元和 19 亿美元。",
+      "publish_time_ts": 1796842917,
+      "guid": "508a45d9455afba3c3a1ef98ffa0f8af740936cf571032e0ae25f0e568d9c123"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美联储加息 25 个基点至 4%-4.25%",
+      "url": "https://www.chaincatcher.com/article/2311650",
+      "summary": "ChainCatcher 消息，美联储加息 25 个基点，将联邦基金利率目标区间上调至 4%-4.25%。",
+      "publish_time_ts": 1796842847,
+      "guid": "f1c1bee6ac93e7e51a918960ecbea6e19aa1df052a6f1e17dc4bf71609682038"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Magic 退出 Frontier AI 竞赛，转向 AI 对齐研究",
+      "url": "https://www.chaincatcher.com/article/2311649",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，AI 模型研究机构 Magic 宣布退出前沿 AI 模型竞赛，将业务重心转向 AI 对齐（alignment）领域。",
+      "publish_time_ts": 1796842837,
+      "guid": "b38ffd97285dd514d20eee6d6dfc24bcd85115ba4d004ed1cafec79f55d4eec2"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Ansem：若 SOL 重返 75 美元上方将买回",
+      "url": "https://www.chaincatcher.com/article/2311648",
+      "summary": "ChainCatcher 消息，Ansem 表示，如果 Solana 价格重返约 75 美元上方，他将买回。",
+      "publish_time_ts": 1796842482,
+      "guid": "6a632481928e83566b0e8a104848825b8f5e465cb71622cc3d7f803f8c2b3348"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "金十整理：美联储主席沃什新闻发布会看点前瞻",
+      "url": "https://www.chaincatcher.com/article/2311647",
+      "summary": "ChainCatcher 消息，金十整理指出，美联储主席沃什新闻发布会将关注加息节奏、加息幅度及金融条件。沃什可能暗示明年 1 月连续加息，并讨论加息 50 个基点的可能性。此外，近期股市调整和美债收益率上升是否替代美联储紧缩行动也是关注重点。",
+      "publish_time_ts": 1796842122,
+      "guid": "57c2a0bbd81a568862743be3eaf2ed7cb12da33d9e0dc3d336b95179df2edfe7"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "金十整理：美联储12月利率决议看点前瞻",
+      "url": "https://www.chaincatcher.com/article/2311646",
+      "summary": "ChainCatcher 消息，市场普遍预计美联储将在 12 月加息 25 个基点至 4%-4.25%，为今年第二次加息。若意外加息 50 个基点或维持利率不变，将构成重大政策意外。关注投票比例是否重回全票通过，以及政策声明是否释放超预期鹰派信号。",
+      "publish_time_ts": 1796842068,
+      "guid": "8c06035ad4c9d6f30f2949b45d4e98f00b48ed976f4097acfd0a8362e805c403"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国 401（k）向另类资产开闸：为什么钱先流向私募，而不是比特币？",
+      "url": "https://www.chaincatcher.com/article/2311645",
+      "summary": "美国劳工部发布 401（k）终稿规则，允许超 10.8 万亿美元养老金配置私募股权、加密货币等另类资产。但受风控评审、估值机制与华尔街提前布局影响，资金将优先流向私募巨头，比特币短期难获增量。不过，数字资产首次进入联邦合规清单，对比特币仍是长期制度性利好。",
+      "publish_time_ts": 1796841625,
+      "guid": "ec41e796fd110a0de288b3f604d650b92b368eccf30eeba3255a4f3fe78c9934"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "AI 工具普及推动 Microsoft Copilot 用户数快速增长",
+      "url": "https://www.chaincatcher.com/article/2311644",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，企业支出管理平台 Ramp 发布的数据显示，2025 年 11 月企业在 AI 工具上的人均支出出现下降。Ramp 指出，这一变化并不意味着企业削减 AI 投入，而是反映 AI 工具在企业内部的渗透率上升，更多员工开始使用 AI 产品，从而摊薄了人均支出。Ramp 的数据同时显示，Microsoft 的 Copilot 在企业 AI",
+      "publish_time_ts": 1796841336,
+      "guid": "f4dbf43bd1ad27f207a0cf5f9b16e8f0ede97206332d4f8f48148e1b24976f28"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：若 ETH 跌破 1,436 美元，主流 CEX 累计多单清算强度将达 4.07 亿美元",
+      "url": "https://www.chaincatcher.com/article/2311643",
+      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，若 ETH 跌破 1,436 美元，主流 CEX 累计多单清算强度将达 4.07 亿美元。反之，若 ETH 突破 1,584 美元，主流 CEX 累计空单清算强度将达 2.96 亿美元。",
+      "publish_time_ts": 1796841030,
+      "guid": "911df04204aa544a232ba25f0bb9bb64de8a858adb409f9d609ff48dd5f290fb"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：若 BTC 跌破 48,325 美元，主流 CEX 累计多单清算强度将达 10.58 亿美元",
+      "url": "https://www.chaincatcher.com/article/2311642",
+      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，若 BTC 跌破 48,325 美元，主流 CEX 累计多单清算强度将达 10.58 亿美元。反之，若 BTC 突破 53,309 美元，主流 CEX 累计空单清算强度将达 5.79 亿美元。",
+      "publish_time_ts": 1796841027,
+      "guid": "8e97f8027ea2eb9d303dd8cf1b8f928fc39cb6ac1ae6f93c79c9237771a97898"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：Glassnode：比特币 5.2 万美元附近存在 6100 万美元卖单",
+      "url": "https://www.chaincatcher.com/article/2311641",
+      "summary": "ChainCatcher 消息，Glassnode 数据显示，比特币 5.15 万至 5.275 万美元区间约有 6100 万美元卖单，美联储利率决议前该区域形成阻力。",
+      "publish_time_ts": 1796840863,
+      "guid": "a3e97ec4b5b0426d3fc7aa08aa47f8c564546ebc496d478147c8c3590ac20c2a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "SEC 员工就 Fiat Chain 的 WIT 代币发出不采取行动函",
+      "url": "https://www.chaincatcher.com/article/2311640",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，美国证券交易委员会（SEC）工作人员已就 Fiat Chain 的 WIT 代币出具不采取行动函（no-action letter），意味着 SEC 工作人员不会就该代币的发行与相关安排建议采取执法行动。该信函由 SEC 工作人员回应相关方的请求而发出。不采取行动函属于工作人员层面的立场表达，并不构成委员会层面的正式规则或具有约束力",
+      "publish_time_ts": 1796840745,
+      "guid": "1ca1294754cfdb74b249d3baef32025324afb914b76a7f973faf13d78776ce6b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "AI 智能体占 OpenRouter 近 80% Token 消耗",
+      "url": "https://www.chaincatcher.com/article/2311639",
+      "summary": "ChainCatcher 消息，AI 模型聚合平台 OpenRouter 发布年度报告称，11 月被判定为具备智能体特征的 API 密钥消耗了平台 79% 的 Token，而 2025 年 12 月这一比例仅为 19%。该报告覆盖 12 个月内 3.13 千万亿枚 Token 与 2090 亿次请求，OpenRouter 已于 11 月被支付公司 Stripe 收购。今年 2 月 6 日，智能体密",
+      "publish_time_ts": 1796840435,
+      "guid": "1f7428aa22a17a4e95c55cb7855865c781da1b0e37192b5175ba474a4eec0026"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Solana：ZetaLabs 在 Solana 上线，提供市场私密 AI 服务",
+      "url": "https://www.chaincatcher.com/article/2311638",
+      "summary": "ChainCatcher 消息，Solana 表示，ZetaChain 已在 Solana 上线，并为市场私密 AI 产品 ZetaLabs 提供支持，产品可提供实时价格及来源。",
+      "publish_time_ts": 1796840385,
+      "guid": "1c411575079aefb9194249f43c5b145ab7fb8d7211c5ada0f5bb9a8f7b3cfaa1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Cloudflare 永续合约 24 小时成交量达 8770 万美元",
+      "url": "https://www.chaincatcher.com/article/2311637",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，Cloudflare 永续合约 24 小时成交量达到 8770 万美元。",
+      "publish_time_ts": 1796839885,
+      "guid": "c56a361f7576752c27737c3922ef0984e56282011cf0381deace99c27b31a38f"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Rivian 与 Uber 合作推出 D2 无人驾驶车辆",
+      "url": "https://www.chaincatcher.com/article/2311636",
+      "summary": "ChainCatcher 消息，美国电动汽车公司 Rivian 宣布与 Uber 合作推出 D2 无人驾驶车辆。",
+      "publish_time_ts": 1796839728,
+      "guid": "0401793813c5941a2bdf71036fd96edf354cb9334333af00c5cdd9e2a19676d0"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国四季度 GDP 增长预估大幅下调至 1.6%",
+      "url": "https://www.chaincatcher.com/article/2311635",
+      "summary": "ChainCatcher 消息，亚特兰大联储的 GDPNow 模型显示，美国第四季度实际 GDP 增长率预估在 12 月 8 日降至 1.6%，较 12 月 1 日的 3.1% 大幅下调。实际消费支出增速预估从 3.3% 降至 2.5%，私人国内总投资增速预估从 15.6% 降至 11.1%。分析师 Greg Michalowski 指出，消费支出是最值得关注的指标。",
+      "publish_time_ts": 1796839184,
+      "guid": "ad49bfed1d24ba3cb643442ddd8010daa384b73f80cc7e7aad22ae54e4d04984"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Stripe 将稳定币支付扩展至 51 种法币出金",
+      "url": "https://www.chaincatcher.com/article/2311634",
+      "summary": "ChainCatcher 消息，支付公司 Stripe 宣布扩展其稳定币相关服务，将稳定币转银行账户的出金通道覆盖至 51 种法币，允许企业以稳定币收款后直接向合作银行账户完成法币结算。该功能面向使用 Stripe 处理跨境收付款的商户，收款方可在支持的币种范围内选择本地银行入账，减少传统跨境电汇的中间环节与到账时间。Stripe 此前已支持以稳定币进行收付款，此次扩展主要覆盖出金端的法币种类。S",
+      "publish_time_ts": 1796838943,
+      "guid": "2ea63edc72325e0527a30b7c919156d662f9b7e660a5b4d8ccc2f18b9b76a431"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Extended 的 XTEN 发行方设定 625 万美元回购与销毁预算",
+      "url": "https://www.chaincatcher.com/article/2311633",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，去中心化永续合约协议 Extended 的 XTEN 代币发行方已设定 625 万美元的回购与销毁预算，用于在公开市场回购并销毁 XTEN 代币。该预算的规模与执行方式由发行方确定，回购与销毁将按既定安排推进。XTEN 为 Extended 生态代币，此次安排涉及代币流通量的调节。",
+      "publish_time_ts": 1796838926,
+      "guid": "019a4a5f3778aec1cfb0ea60e91698521981b582cb1641739e57a72101e6c127"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国货币监理署署长 Gould 称机构正恢复公信力",
+      "url": "https://www.chaincatcher.com/article/2311632",
+      "summary": "ChainCatcher 消息，据 The Block 报道，美国货币监理署（OCC）署长 Jonathan Gould 表示，该机构正在重建其作为银行业监管者的公信力，并强调对民主监督的重视。Gould 的表态出现在 OCC 近期一系列政策调整之后，涉及银行与加密资产相关的监管口径。他在讲话中强调，监管机构需要在独立性与问责制之间取得平衡。OCC 此前在数字资产托管、稳定币发行以及银行参与加密业",
+      "publish_time_ts": 1796838649,
+      "guid": "435bdd9017506ceb2ab454bd43baa3cd3687802469e71fa8c17b8dd13bbcd13c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "摩根士丹利：SpaceX 与特斯拉市值需差 1 万亿才可能合并",
+      "url": "https://www.chaincatcher.com/article/2311631",
+      "summary": "ChainCatcher 消息，摩根士丹利分析师表示，SpaceX 与特斯拉的合并谈判结束后，两家公司将专注于各自核心业务。分析师指出，双方市值需拉开 1 万亿美元差距，合并才可能实现，这可能需要数个季度甚至数年。尽管存在政治不确定性，略过半数客户预计未来 12 个月内可能重新推动合并。",
+      "publish_time_ts": 1796838524,
+      "guid": "032f5751b68480278d0d3650d0973ceda62c587e7bab12dffffb3650de35df3a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "特朗普称美国“没有通胀”，10 月通胀率为 3.8%",
+      "url": "https://www.chaincatcher.com/article/2311630",
+      "summary": "ChainCatcher 消息，据《独立报》12 月 9 日报道，美国总统特朗普在 Truth Social 发文称美国“没有通胀”，并称当前 3.75% 的利率高于中国、韩国、加拿大和日本。报道同时称，特朗普的白宫助理 Natalie Harp 周末代表他致信美联储董事会，要求将美国利率降至全球最低水平。报道援引美国政府数据称，美国通胀率自 3 月以来一直高于 3.3%，5 月升至 4%，为三年",
+      "publish_time_ts": 1796837450,
+      "guid": "ab8177cc15af13424b126c8319f6a22fe13dc2dd138e3caf161410beefa72f77"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Venice AI 计划将 VVV 代币年发行量削减一半",
+      "url": "https://www.chaincatcher.com/article/2311629",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，去中心化 AI 平台 Venice AI 计划将其 VVV 代币的年发行量削减一半。该平台通过代币发行机制向质押者分发 VVV，此次调整将降低代币的通胀速度。Venice AI 是一个强调隐私保护的 AI 推理平台，用户可在无需上传数据至中心化服务器的前提下调用模型能力，VVV 为其生态代币。该代币此前以向 Venice 平台质押者",
+      "publish_time_ts": 1796837430,
+      "guid": "52bdd3fd9256eb1cb00ab6c20b9f94ee3190df22ade65671787ccbd04c9e93ac"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国参议员霍利提议禁建 AI 数据中心一年",
+      "url": "https://www.chaincatcher.com/article/2311628",
+      "summary": "ChainCatcher 消息，据 NBC 新闻，美国参议员霍利将提议禁止新建人工智能数据中心，为期一年。",
+      "publish_time_ts": 1796836784,
+      "guid": "093a3b26f36661b731e93383675f6c337b2011377745721378b825ddb2b26a26"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Ideogram 开放 4.6 版本开发者权重，附带商业使用限制",
+      "url": "https://www.chaincatcher.com/article/2311627",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，AI 图像生成公司 Ideogram 宣布开放其 4.6 版本模型的开发者权重（developer weights），允许外部开发者下载并在自有环境中运行该模型，但附带商业使用限制条款，未完全采用开源许可。此次开放使开发者可在本地部署与微调模型，降低对 Ideogram 托管 API 的依赖，但商业场景下的使用范围、营收门槛与再分发",
+      "publish_time_ts": 1796836548,
+      "guid": "5e7250ec6a54c03853948f4ce37b577de4d2ea958c78787d67e7bafad6fba40c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：BTC 突破 51000 美元",
+      "url": "https://www.chaincatcher.com/article/2311626",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据，BTC/USDT 现报 $51011，24 小时涨幅 9.97%。",
+      "publish_time_ts": 1796836302,
+      "guid": "2aafee6656b9a3e85a466b0b13ee6d1ac9d61f7cdda5520214069b37796712e9"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：CME FedWatch 显示加息 25 个基点概率为 94.9%",
+      "url": "https://www.chaincatcher.com/article/2311625",
+      "summary": "ChainCatcher 消息，Coinbase Markets 表示，根据 CME FedWatch 数据，交易员预计美联储将在今日加息 25 个基点，相关概率为 94.9%。若加息，联邦基金利率目标区间将升至 4.00%—4.25%。",
+      "publish_time_ts": 1796835260,
+      "guid": "01f4a5bb1bc7074f3e75ce2feed3d111544ced3184f3f4be0e127cc5023a0b4b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "惠誉：AI 融资结构复杂化提升金融风险隐患",
+      "url": "https://www.chaincatcher.com/article/2311624",
+      "summary": "ChainCatcher 消息，惠誉评级指出，AI 基础设施投资热潮对股市风险大于信贷体系风险，特征更接近互联网泡沫。尽管大型科技公司现金流是主要缓冲，但复杂融资安排使杠杆水平和债务风险难评估。私人信贷或成风险传导渠道，影响保险公司、养老基金及主权财富基金。",
+      "publish_time_ts": 1796834745,
+      "guid": "85d30ea6006b2f628643edd11b873301c202de3c9de31e90c57d614724348441"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "甲骨文与 Palantir 推进北约技术创新",
+      "url": "https://www.chaincatcher.com/article/2311623",
+      "summary": "ChainCatcher 消息，市场消息显示，甲骨文 (ORCL.N) 与 Palantir (PLTR.N) 正在加速推进北约作战技术创新。",
+      "publish_time_ts": 1796834445,
+      "guid": "058c1e2cab654bdd0bddf1b538328fc467b30e9cbe34c3fc769f2fed155cbe66"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "两名美联储官员或主张加息 50 个基点",
+      "url": "https://www.chaincatcher.com/article/2311622",
+      "summary": "ChainCatcher 消息，Barron’s 报道称，美联储官员克里斯托弗·沃勒和克利夫兰联储主席贝丝·哈马克可能在 12 月议息会议上提出将利率上调 50 个基点。市场预期此次会议加息 25 个基点。",
+      "publish_time_ts": 1796834063,
+      "guid": "08f955f62f28a053cdabdf6d8c3cfda2593a1fbb832a6343742b6e208a1a43b2"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "OpenAI 与马自达达成 AI 应用协议",
+      "url": "https://www.chaincatcher.com/article/2311621",
+      "summary": "ChainCatcher 消息，OpenAI 与马自达达成协议，将人工智能应用于车辆工程。",
+      "publish_time_ts": 1796832521,
+      "guid": "754897ce20f5e829559de8f0c43e8eb037612092488fcfaed5a84c57aa099bfe"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Amadeus Protocol 累计完成 800 万美元融资，Fundamental Labs 等参投",
+      "url": "https://www.chaincatcher.com/article/2311620",
+      "summary": "ChainCatcher 消息，据 Be In Crypto 报道，为管理资金的 AI 代理构建的 Layer 1 区块链 Amadeus Protocol 已在 pre-seed 和种子轮融资中筹集 800 万美元，当前私募轮对其完全稀释估值（FDV）为 4000 万美元，投资方包括 Fundamental Labs、Lyrik Ventures、Figment Capital 和 CodeCr",
+      "publish_time_ts": 1796831032,
+      "guid": "50d575c4579f89d2c77d5fa9187a568fe9474fcdeca43792fef0a71086866f7a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "AI 数据基础设施公司 LatentWorlds 完成 3100 万美元种子轮融资，Northzone 领投",
+      "url": "https://www.chaincatcher.com/article/2311619",
+      "summary": "ChainCatcher 消息，据 EU-Startups 报道，荷兰物理 AI 数据基础设施公司 LatentWorlds 已完成 2800 万欧元（约合 3100 万美元）种子轮融资，由风投机构 Northzone 领投，Forward One、Graduate Ventures、Inception Fund、Creator Fund、ZeroPrime、DCG 和 Illusian 参投，本",
+      "publish_time_ts": 1796831023,
+      "guid": "7854fd06797c7c354e4b529e47d69dceeca103b88d40f9b19d7eda9b1f148181"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美股交易员聚焦美国 11 月 CPI，期权市场预计标普 500 周四波动幅度或超过美联储议息日",
+      "url": "https://www.chaincatcher.com/article/2311618",
+      "summary": "ChainCatcher 消息，市场已基本消化美联储本次加息 25 个基点的预期，交易员正将关注重点转向即将公布的美国 11 月 CPI 数据。期权定价显示，标普 500 指数周四 CPI 公布日的隐含单日涨跌幅约为 1.2%，高于周三美联储议息日的 1.1%，若数据偏离预期，实际波动可能进一步扩大。\n\n芝商所 FedWatch 数据显示，市场预计美联储本次加息 25 个基点的概率约为 95%，若",
+      "publish_time_ts": 1796830071,
+      "guid": "6e30156d6e7a272e4f3b5e501611fb84f32faf12f4602ddc9711026821b8989b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Fireblocks 公布后量子路线图，2027 年底前完成平台与钱包迁移",
+      "url": "https://www.chaincatcher.com/article/2311617",
+      "summary": "ChainCatcher 消息，Fireblocks 公布后量子准备路线图，计划从当前至 2027 年底分阶段将平台基础设施与钱包签名迁移至后量子密码学。其中，针对“先窃取、后解密”攻击的 API 密钥等高风险组件将于 2027 年第一季度率先升级，全部内部系统、通信及客户端软件将于 2027 年底前完成迁移。\n\n钱包密码学迁移将分两阶段推进：第一阶段依据不同公链支持硬件或软件 HSM、客户端可信",
+      "publish_time_ts": 1796829437,
+      "guid": "ff804e107f15e7792c09b4c56620b107954e1b5bbdd228687a96d6d6459c4fac"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Volatility Shares 将推出 3 倍杠杆比特币和以太坊 ETP",
+      "url": "https://www.chaincatcher.com/article/2311616",
+      "summary": "ChainCatcher 消息，据加密记者 Eleanor Terrett 报道，Volatility Shares 旗下 VS Trust 将于 12 月 10 日在 Cboe BZX 交易所推出六只 3 倍日内杠杆 ETP，其中包括比特币（BITH）和以太坊（ETHK）3 倍杠杆产品，以及黄金（GLDU）、白银（SLVK）、原油（OILY）和天然气（NATX）3 倍杠杆产品。\n\n与属于金融机构",
+      "publish_time_ts": 1796829284,
+      "guid": "783f0d31ff493e497c33f089b52a63d32b740b31ffab04f09de6be871250701a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "高盛：美联储点阵图影响美股走势",
+      "url": "https://www.chaincatcher.com/article/2311615",
+      "summary": "ChainCatcher 消息，高盛表示，美联储议息会议后的股市反应将取决于“点阵图”。John Flood 称，若 2027 年利率预测中值仅加息一次，标普 500 指数将上涨约 1%。若美联储预计明年加息两次，标普 500 指数可能下跌 0.5% 至 0.75%。高盛预计 2027 年利率中值将显示加息一次或两次并降息一次，达到 4.375%。",
+      "publish_time_ts": 1796828684,
+      "guid": "cb79f42fcbdbadbd9f0f4bbb28b29eee54653ab3068b1c3d310d669e0771d18b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Coinbase CEO：Coinbase 目标通过 MCP 接入几乎所有应用功能",
+      "url": "https://www.chaincatcher.com/article/2311614",
+      "summary": "ChainCatcher 消息，Coinbase 首席执行官 Brian Armstrong 发文表示，Coinbase 的目标是成为全球最充分运用 AI 的金融账户，让用户能够通过 MCP 访问应用中几乎所有功能。他表示，可能会有少数例外。",
+      "publish_time_ts": 1796828537,
+      "guid": "8625f2320efad730ece9321ce71abbb2f76bc12d8065a9ecc1751e12301c8429"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "谷歌推出 Gemini 智能体全球访问权限",
+      "url": "https://www.chaincatcher.com/article/2311613",
+      "summary": "ChainCatcher 消息，谷歌 (GOOG.O) 面向各种规模的组织机构推出 Gemini 智能体的全球访问权限，并扩展相关功能。",
+      "publish_time_ts": 1796828456,
+      "guid": "22a543605738696fc93fe8f724271f111b449e8d5bebeeb6d7edc20e6a422cd1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "费城半导体指数涨超 2%，美光科技领涨",
+      "url": "https://www.chaincatcher.com/article/2311612",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，费城半导体指数涨超 2%，美光科技涨幅超 8%，微芯科技、迈威尔科技涨超 3%，英特尔、英伟达涨约 1.6%。",
+      "publish_time_ts": 1796828441,
+      "guid": "5ed26fe66940a477a4c7e14580950c7d2c98630514e963e4668c3d8e04ac0878"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "何一：加密货币进入退休账户，“加密才刚刚开始”",
+      "url": "https://www.chaincatcher.com/article/2311611",
+      "summary": "ChainCatcher 消息，币安联合创始人何一发文表示，加密货币进入退休账户在几年前几乎无人相信，如今“加密才刚刚开始”。该帖转引了美国劳工部的最新公告。\n\n据美国劳工部公告，该部已发布 401(k) 另类资产规则，旨在降低雇主的诉讼风险。劳工部称，这是首次向普通美国人开放此前仅养老基金可参与的私募市场投资机会。不过，所引用的公告内容未明确提及加密货币。",
+      "publish_time_ts": 1796828084,
+      "guid": "fecd329ee6a8d59ca6cfcf2c99299d7c7ef04d0a0636b2535a9c7848900cdfb5"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "京东科技选择 Avalanche 构建供应链与物流等企业应用",
+      "url": "https://www.chaincatcher.com/article/2311610",
+      "summary": "ChainCatcher 消息，据 Avalanche 博客，京东集团旗下京东科技（JD Technology）已选择 Avalanche 构建供应链生态企业应用，目前将从供应链与物流领域起步，开发并测试利用可验证记录、访问控制及安全信息共享提升业务流程效率的区块链应用。\n\nAvalanche 表示，京东科技在 Avalanche 上的相关探索未来还可能拓展至跨境贸易等领域。",
+      "publish_time_ts": 1796828007,
+      "guid": "0de18b5d9079268f94c5c688a74123744f88875934519eeaadf5dd4a382953ec"
+    },
+    {
+      "source_name": "PANews",
+      "title": "predict.fun将于12月11日17:00进行PREDICT TGE并开放第一季空投申领",
+      "url": "https://www.panewslab.com/zh/articles/01a25b45-54a3-74a3-b3ed-53ef671b3394",
+      "summary": "PANews 12月9日消息，预测市场 predict.fun 发文表示，PREDICT 代币将于 12 月 11 日 17:00 进行 TGE 并开放第一季空投申领。目前用户仍可在两种领取方案中二选一：即时解锁，在 TGE 时获得分配额度的 35%；线性释放，获得 100% 分配额度，在 12 个月内按月分批发放。申领方式的选择窗口将于空投申领开启前两小时关闭。若届时尚未确认选择，系统将默认采用",
+      "publish_time_ts": 1796827600,
+      "guid": "2916c67e1e664198bce5aadb5ebe8b9acc99bb0d478588e4a5a5c8b55f261659"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：ETH 突破 1500 美元",
+      "url": "https://www.chaincatcher.com/article/2311609",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据，ETH/USDT 现报 $1500.36，24 小时涨幅 4.42%。",
+      "publish_time_ts": 1796827349,
+      "guid": "ef884bec537344bee23874b5fa13da81bf2781199474a9381886460d53b93539"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：ETH 全网合约持仓量 24h 增长 5.14%",
+      "url": "https://www.chaincatcher.com/article/2311608",
+      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，ETH 全网合约持仓量在过去 24 小时增长 5.14%，当前总持仓量为 189.5 亿美元。其中 Binance 持仓量为 65.84 亿美元，OKX 持仓量为 12.13 亿美元，Bybit 持仓量为 12.61 亿美元，Gate 持仓量为 11.43 亿美元。",
+      "publish_time_ts": 1796827329,
+      "guid": "289ef2f88bafb21c750a7c86adfb2c6d975f7ecbdc27531e33e0b57349012594"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：BTC 全网合约持仓量 24h 增长 5.7%",
+      "url": "https://www.chaincatcher.com/article/2311607",
+      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，BTC 全网合约持仓量在过去 24 小时增长 5.7%，当前总持仓量为 380.83 亿美元。其中 Binance 持仓量为 80.05 亿美元，OKX 持仓量为 22.6 亿美元，Bybit 持仓量为 41.05 亿美元，Gate 持仓量为 35.55 亿美元。",
+      "publish_time_ts": 1796827325,
+      "guid": "aa7bca79a0f29194edf6e00be96256c97b558f65ba2e68cd874533a2bfe51845"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "英伟达短线拉升，涨幅扩大至 3%",
+      "url": "https://www.chaincatcher.com/article/2311606",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，英伟达 (NVDA.O) 短线拉升，涨幅扩大至 3%。",
+      "publish_time_ts": 1796827240,
+      "guid": "582cea9069c73c728eb122ee67c97b3bcb2b8aaaea6d2585192dba342cefd535"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "英伟达计划按时提交延迟的 10-Q 季报",
+      "url": "https://www.chaincatcher.com/article/2311605",
+      "summary": "ChainCatcher 消息，据美国财经媒体 Semafor 报道，英伟达计划在美东时间 12 月 9 日下午 5:30 的截止期限前提交其延迟的 10-Q 季报。",
+      "publish_time_ts": 1796827182,
+      "guid": "dbba9afbf53f66f2250f1c942dedb8843426198a18339d654870815bf9d99e20"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：BTC 突破 50000 美元",
+      "url": "https://www.chaincatcher.com/article/2311604",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据，BTC/USDT 现报 $50018.5，24 小时涨幅 5.7%。",
+      "publish_time_ts": 1796827155,
+      "guid": "80fbfcac87a7da4323bf7c14419bd603773a2f2a3c77482eca968f96349a5bf7"
+    },
+    {
+      "source_name": "PANews",
+      "title": "BTC突破50000美元，日内涨幅 7.90%",
+      "url": "https://www.panewslab.com/zh/articles/01a25b3e-8b64-77a8-b6ec-85c8b32d0482",
+      "summary": "PANews 12月9日消息，欧易OKX行情显示，BTC刚刚突破50000美元，现报50047.00美元/枚，日内涨幅 7.90%。",
+      "publish_time_ts": 1796827154,
+      "guid": "bb886e48e62cf98a2c5ebd6f6cff55ebc90f47599162551349c2e74d19b98b2b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Anchorage Digital 与 ADI 基金会合作发行美元稳定币 adiUSD，预计 2027 年初上线",
+      "url": "https://www.chaincatcher.com/article/2311602",
+      "summary": "ChainCatcher 消息，Anchorage Digital 与 ADI 基金会达成合作，将在 ADI Chain 上发行符合美国《GENIUS Act》要求的美元支付稳定币 adiUSD，预计于 2027 年初上线。\n\nAnchorage Digital Bank 将负责部署和管理 adiUSD 智能合约，并为符合条件的客户提供铸造与赎回服务；ADI 基金会将负责其在 ADI Chain ",
+      "publish_time_ts": 1796826750,
+      "guid": "1dcf2353a28085cdf4a386f2b6be382f32dc368e142750bd3f1b3d60104a37d2"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美国参议院国防法案拟将美联储 CBDC 禁令延长至 2031 年 6 月",
+      "url": "https://www.chaincatcher.com/article/2311601",
+      "summary": "ChainCatcher 消息，据加密记者 Eleanor Terrett 报道。美国参议院昨日发布的国防法案将美联储发行央行数字货币 CBDC 的禁令从 2030 年 12 月 31 日延长至 2031 年 6 月 12 日。该法案还将允许五角大楼测试区块链是否可以帮助追踪库存，并将加密货币交易列为国务院关注的领域之一。",
+      "publish_time_ts": 1796826673,
+      "guid": "3c05f842940363ce8e7f3f9c892c8821a460d0b4e92cf033fe03696fe06c9e49"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美股盘中科技股普跌，Adobe 跌 3.7%，微软跌 2.1%",
+      "url": "https://www.chaincatcher.com/article/2311599",
+      "summary": "ChainCatcher 消息，据 RootData 行情数据，美股盘中科技股普跌：Adobe (ADBE.O) 下跌 3.7%，微软 (MSFT.O) 下跌 2.1%，ServiceNow (NOW.N) 下跌 1.7%，Salesforce (CRM.N) 下跌 1.6%。",
+      "publish_time_ts": 1796826652,
+      "guid": "df925d434e4b0c6c307743c729f1f45a37fcb58e10ad0b5a02d1745a34ed15e1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美股开盘三大指数下跌，科技股普遍低开",
+      "url": "https://www.chaincatcher.com/article/2311598",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，美股开盘，道指跌 0.21%，标普 500 指数跌 0.26%，纳指跌 0.44%。明星科技股多数低开，SpaceX、微软、阿斯麦跌超 2%，特斯拉跌超 1%；台积电、英伟达微涨。",
+      "publish_time_ts": 1796826643,
+      "guid": "ad6093162542ee64dff856c315d81ef1dba5a6240f68556d920019322457d9b1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：TFUEL 涨超 14%，多个代币出现冲高回落",
+      "url": "https://www.chaincatcher.com/article/2311597",
+      "summary": "ChainCatcher 消息，据币安现货数据显示，市场出现大幅波动。TFUEL 24 小时涨幅达 14.37%，并出现探底回升状态。与此同时，GTC、IOTX、FIDA、AGLD、ENA、SAGA、HEI 和 BMT 均出现“冲高回落”状态，分别跌幅 6.3%、13.91%、16.4%、5.57%、7.8%、17.8%、39.5% 和 13.72%。",
+      "publish_time_ts": 1796826615,
+      "guid": "c86e181d86df6f281f576d1e1fb357b4fe9fb82e8ee860eb9ad9636bc908162b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "模块化数据中心初创公司 Giga Energy 以 19.3 亿美元估值完成 4.65 亿美元 B 轮融资，CIV 领投",
+      "url": "https://www.chaincatcher.com/article/2311596",
+      "summary": "ChainCatcher 消息，据彭博社报道，由比特币矿企转型而来的模块化数据中心初创公司 Giga Energy 已获得 4.65 亿美元新融资。这笔 B 轮融资包括 1.55 亿美元股权和 3.1 亿美元债务，股权部分由风险投资机构 CIV 领投，Spark Capital 等参投。据知情人士透露，本轮融资后公司估值达 19.3 亿美元。\n\nGiga Energy 现专注于为 AI 项目建设模",
+      "publish_time_ts": 1796826462,
+      "guid": "7e8314a9d0422a66c62dc5e381449d46a328e82b636750bb3301835d015d65b4"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "德国交通部长：对特斯拉 FSD 名称和速度能力表示关切",
+      "url": "https://www.chaincatcher.com/article/2311595",
+      "summary": "ChainCatcher 消息，德国交通部长已就特斯拉 (TSLA.O) FSD 名称和速度能力提出关切。",
+      "publish_time_ts": 1796826283,
+      "guid": "01099303d6d4cea8198e4dc79b5be603eb5eef06215c059a1b40bc4b50349c7c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "去中心化研究中心 DRC 获以太坊基金会和 Bitmine 对 2027 年的资金支持承诺",
+      "url": "https://www.chaincatcher.com/article/2311594",
+      "summary": "ChainCatcher 消息，据 The Block 报道，去中心化研究中心 DRC 已获得以太坊基金会和 Bitmine 对 2027 年的资金支持承诺，还获得以太坊生态 20 多家组织的公开支持。相关支持将用于推进人工智能、数字资产和数字身份领域的研究及政策倡导。DRC 是一家根据美国《国内税收法典》第 501(c)(4) 条设立的社会福利类非营利组织，致力于推动新兴技术领域的去中心化；该组",
+      "publish_time_ts": 1796826054,
+      "guid": "cf200d465fca36de717be2309339a13002cd5264a314d40df9ef7222d2c86467"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "摩根大通加码 AI 量化交易，挑战华尔街顶级机构",
+      "url": "https://www.chaincatcher.com/article/2311593",
+      "summary": "ChainCatcher 消息，摩根大通正通过一项人工智能项目，向华尔街新一代交易机构发起竞争，开发基础模型预测资产价格走势。由纽约大学教授 Xi Chen 领导的 AI Market Lab 正在开发大型机器学习模型，摩根大通希望通过招聘 AI 科学家和高频交易专业人才缩小技术差距。",
+      "publish_time_ts": 1796825861,
+      "guid": "756e53ceed5033e70af3180c78605aa25a18bf37577b59818833ed1d9869cb20"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "币安合约将调整 CYPHUSDT U 本位永续合约的合约数额",
+      "url": "https://www.chaincatcher.com/article/2311592",
+      "summary": "ChainCatcher 消息，币安合约将于 2026 年 12 月 11 日 09:00 调整 CYPHUSDT U 本位永续合约的合约数额 (Contract Size)，预计于 10:30 完成。调整完成后，该合约将进入长达至 15 分钟的仅限于取消阶段，交易功能将于 10:45 恢复。",
+      "publish_time_ts": 1796825759,
+      "guid": "089beed395743585e1d26767b2d408ee1c06163408374ae207fb4212dc7071c6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Solana 基金会成立后量子工作组，拟于 2027 年 3 月底前实现主网资产抗量子安全",
+      "url": "https://www.chaincatcher.com/article/2311591",
+      "summary": "ChainCatcher 消息，Solana 基金会宣布成立 Solana 后量子工作组（Post-Quantum Working Group），联合开发者、密码学专家、钱包团队、基础设施提供商及机构，共同推进 Solana 生态向后量子密码学迁移。\n\nSolana 核心开发团队自 2025 年起已着手推进量子安全升级，目前计划加速相关工作，目标是在 2027 年 3 月 31 日前实现主网资产的",
+      "publish_time_ts": 1796825657,
+      "guid": "28e053c9045b5fe7be9f45e156b60e4806904c4a0edb827adb79ae97b6ef3497"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Solana成立后量子工作组，目标2027年完成主网升级",
+      "url": "https://www.panewslab.com/zh/articles/01a25b26-9c25-704e-be91-adce50882182",
+      "summary": "PANews 12月9日消息，Solana 基金会宣布成立 Solana 后量子工作组，联合开发者、密码学家、钱包团队、基础设施提供商及机构，共同推进后量子密码迁移。目标于 2027 年 3 月 31 日前在主网实现后量子资产安全，并于 2027 年底前在主网实现后量子共识。 首批工作组成员包括 Coinbase、OKX、Circle、Ledger、Phantom、Tether、Mastercar",
+      "publish_time_ts": 1796825586,
+      "guid": "72dda5584804738b5919d5bb9f845794ebb3055c4cb9f73d865c0d98987634c2"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "富国银行：CPI 才是美股真正考验",
+      "url": "https://www.chaincatcher.com/article/2311590",
+      "summary": "ChainCatcher 消息，富国银行表示，美联储加息预期已被市场消化，但即将公布的消费者价格指数（CPI）才是美股真正的考验。预计标普 500 指数在 CPI 公布后将波动 1.2%，高于此前预期的 1.1%。首席股票策略师 Ohsung Kwon 指出，若通胀数据偏离预期，市场波动可能因负 Gamma 头寸状态而进一步扩大。",
+      "publish_time_ts": 1796825503,
+      "guid": "5c0bf6b34836c2bade1dc105686e9e7847208d3782837b6fda06a5983763380c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：某巨鲸从币安提取 14865 枚 ETH，约合 2160 万美元",
+      "url": "https://www.chaincatcher.com/article/2311589",
+      "summary": "ChainCatcher 消息，据 Lookonchain 监测，某巨鲸 (0x70c...68acd) 过去两天从币安提取 14,865 枚 ETH，价值约 2,160 万美元，并持续增持 ETH。",
+      "publish_time_ts": 1796825446,
+      "guid": "08d879807df86c71b5a4e0984abd92a0dfbb994912586083a038971426f17dda"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "加通贝祥给予英伟达买入评级，目标价 180 美元",
+      "url": "https://www.chaincatcher.com/article/2311588",
+      "summary": "ChainCatcher 消息，加通贝祥对英伟达 (NVDA.O) 启动覆盖研究，给予买入评级，目标价为 180 美元。",
+      "publish_time_ts": 1796825442,
+      "guid": "0136b2b00f4cd2f0caed982724f848acde830c10206cc63d3d01b5d501572187"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：疑似 Loopring 创始人 Daniel Wang 再次提出 2850 枚 ETH，约合 421 万美元",
+      "url": "https://www.chaincatcher.com/article/2311587",
+      "summary": "ChainCatcher 消息，据链上分析师 ai_9684xtpa 监测，疑似 Loopring 创始人 Daniel Wang 7 分钟前再次提出 2850 枚 ETH，价值 421 万美元。目前这 15771.18 ETH 的提出均价为 1476.66 美元，已接近回本。",
+      "publish_time_ts": 1796825215,
+      "guid": "3d7caa0ee6af3af22455c86bfe950b59e4c0d596ebb3000b0dbca02a5d1bce51"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Avalanche：京东科技正基于Avalanche区块链开发并测试各类企业级应用",
+      "url": "https://www.panewslab.com/zh/articles/01a25b1e-1f1e-77ec-94f1-8602375b3eff",
+      "summary": "PANews 12月9日消息，Avalanche 发文表示，京东科技正在基于 Avalanche 区块链进行开发。该公司将开发并测试各类企业级应用，这些应用涵盖可验证记录、访问控制以及安全的信息共享功能。其目标是解决供应链生态系统中的实际商业难题，包括帮助企业验证信息、实现安全的信息共享，并提升协作效率。",
+      "publish_time_ts": 1796825030,
+      "guid": "8fc268495686c9e4c1b0418d6897a83b5c09097e482ad127a7344346eb1eb394"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "甲骨文财报前市场预期波动达 15%",
+      "url": "https://www.chaincatcher.com/article/2311586",
+      "summary": "ChainCatcher 消息，甲骨文即将公布财报，期权交易员预计其股价可能出现 15% 的波动幅度，为 2011 年以来最大。甲骨文是英伟达人工智能产业链的核心参与者，市场认为此次财报对其未来融资能力至关重要。",
+      "publish_time_ts": 1796824846,
+      "guid": "ed7b6f1d2575daaaf3f6d5df0f379295489ad158fabffc1a1e42056823e44dd9"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "分析：预计美联储将在 2027 年上半年完成两次加息",
+      "url": "https://www.chaincatcher.com/article/2311585",
+      "summary": "ChainCatcher 消息，期货市场数据显示，交易员预计美联储今天将加息 25 个基点，并在明年年初再进行一到两次同等幅度的加息。\n\nCME“美联储观察”工具显示，市场预计美联储明年 1 月加息的概率接近三分之二，4 月还会加息的概率高于 50%。私人财富管理和投资公司 Glenmede 预计，美联储将在 2027 年上半年加息两次，随后暂停加息。\n\n该公司分析师本周在一份研究报告中表示：“要",
+      "publish_time_ts": 1796824725,
+      "guid": "d5dda79007bc30c8be1ac2c8dc29ca50e03c3f9f71c6338fc6b3ee8cefc1713f"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "THORChain 将升级以修补 Rujira 相关漏洞",
+      "url": "https://www.chaincatcher.com/article/2311584",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，THORChain 计划于周五实施一次网络升级，以修复与 Rujira 相关的安全问题。此次升级旨在增强协议的稳定性和安全性，相关验证节点需配合完成版本更新。\n\n目前，THORChain 官方尚未披露漏洞的具体细节及受影响范围，升级内容和风险修复进展仍待进一步观察。",
+      "publish_time_ts": 1796824554,
+      "guid": "10539e52f716f5b5815fa5c417816836823782e1e08c261e6101eac2ca503b99"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "OpenWorld 宣布与 BeyondAI 签署约束性条款书，推进 1.3 亿美元链上私募信贷",
+      "url": "https://www.chaincatcher.com/article/2311583",
+      "summary": "ChainCatcher 消息，首批融资预计于 2026 年底前与链上 RWA 私募信贷协议 TownSquare 合作交割，以 townRWA 代币形式发行，可用于链上借贷；交割需满足最终文件、董事会批准及募资到位等条件。TownSquare 已在 Base、Robinhood、Monad 等链上部署逾 4 亿美元私募信贷资产。",
+      "publish_time_ts": 1796824003,
+      "guid": "935afb55fb2dc51aba62062fbef979126dc59cf0679f8c12dd1c075c5ba1aebb"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "比特币开发者 Jeremy Rubin 提出后量子脚本方案 RegScript",
+      "url": "https://www.chaincatcher.com/article/2311582",
+      "summary": "ChainCatcher 消息，比特币开发者 Jeremy Rubin 发推提出面向后量子与 AI 时代（PQAI）的比特币脚本替代方案 RegScript（Register Script），支持钱包自主选择保护资产的签名方案。\n\n该方案支持开箱即用的 SLH-DSA-128s、SHRINCS、secp256k1、P-521、自定义曲线及 Bram Cohen 新提出的 RING 签名等多种算法，",
+      "publish_time_ts": 1796823652,
+      "guid": "6b2bc9d8649b6fdaabf7fc44e19338c4546b58b34150f2ea4481df4b05ab7b39"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：Clifton Collins 关联钱包再度将 500 枚 BTC 转入 Coinbase Prime，累计转入 3000 枚",
+      "url": "https://www.chaincatcher.com/article/2311581",
+      "summary": "ChainCatcher 消息，据 Lookonchain 监测，Clifton Collins 的钱包于 1 小时前再有 500 枚 BTC 转入 Coinbase Prime。目前，已有 3000 枚 BTC 转入 Coinbase Prime，平均价格为 69945 美元，价值 2.0984 亿美元；钱包中还剩 3000 枚 BTC。\n\n爱尔兰毒贩 Clifton Collins 于 201",
+      "publish_time_ts": 1796823557,
+      "guid": "60f6dec916c0acd8b452e90c791126a72186b468945115b39a91358abb399d2d"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "AI 智能体搜索引擎 Exa 以 70 亿美元估值完成 5 亿美元 D 轮融资，Menlo Ventures 领投",
+      "url": "https://www.chaincatcher.com/article/2311580",
+      "summary": "ChainCatcher 消息，据 Fortune 报道，为 AI 智能体构建的搜索引擎 Exa 已完成 5 亿美元 D 轮融资，估值达 70 亿美元。本轮由 Menlo Ventures 领投，TCV、Tiger Global、Evantic Capital 和 Sa…。",
+      "publish_time_ts": 1796823522,
+      "guid": "368156aa707f3179d2cf908aa06049e9a31d43ec936bb178a1f1ac16323c2f92"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Starknet：已公开 Starknet L1 代码，测试网将于 40 天后上线",
+      "url": "https://www.panewslab.com/zh/articles/01a25b05-a47a-7070-b386-b26507456b84",
+      "summary": "PANews 12月9日消息，Starknet 发文表示，已公开 Starknet L1 代码，测试网将于 40 天后上线。Starknet L1 是一个面向数字资产的、具备抗量子能力且支持 AI 的基础层。目前其仍处于早期阶段，尚未经过审计，其设计也可能会持续演变。",
+      "publish_time_ts": 1796823426,
+      "guid": "c63f13ab44de87c8698c43de8ad669cd6f96f9696ec3876ec6dedb44697a560e"
+    },
+    {
+      "source_name": "PANews",
+      "title": "MetaDAO 代币暴跌 72% 后，创始人揭秘为何转向“非加密应用”融资",
+      "url": "https://www.panewslab.com/zh/articles/01a25a60-c1fe-7153-a1fc-938d184c822c",
+      "summary": "MetaDAO 代币自 9 月以来回撤 72%，创始人 Proph3t 复盘后认为核心假设已动摇：发币意愿与代币买盘双降。团队转向非加密消费应用融资，已考察超 300 位创业者，并以 50 万美元估值向植物养护应用 Gardenly 投资 5 万美元。",
+      "publish_time_ts": 1796823360,
+      "guid": "5ba1d9a8c575ea68aac190f112f42715fa03804a466c1e6731d2558c27b282a9"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Starknet：L1 代码已公开，测试网将于 40 天后上线",
+      "url": "https://www.chaincatcher.com/article/2311579",
+      "summary": "ChainCatcher 消息，Starknet 在 X 平台发文表示，Starknet L1 代码现已公开，测试网将于 40 天后上线。",
+      "publish_time_ts": 1796823289,
+      "guid": "f21cf566b0cdf3852c94f0af59728dc379c96a4e4f0ad58d91f9f9dab8a41151"
+    },
+    {
+      "source_name": "PANews",
+      "title": "涉案达6200万美元的加密诈骗案主谋认罪，曾戴假发伪装与投资者通话",
+      "url": "https://www.panewslab.com/zh/articles/01a25b00-3667-77f5-86c8-b68157fb24df",
+      "summary": "PANews 12月9日消息，据 Decrypt 报道，据美国德克萨斯北区联邦检察官办公室，国际加密货币及二元期权诈骗案主谋 Kristijan Krstic 已认罪，承认合谋实施电汇欺诈，将面临最高 20 年监禁。 该诈骗集团运营超过 20 个虚假交易与比特币挖矿平台，骗取投资者约 6200 万美元（其中美国受害者损失超 2500 万美元）。Krstic 等人使用多个化名，并在与投资者的视频通话",
+      "publish_time_ts": 1796823070,
+      "guid": "fe0937ae5b4449098c05f318c26a80d44e31000e0f0bff7c7ce39c0caa60dcf0"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "我国将建立全国统一数字人身份标识体系",
+      "url": "https://www.chaincatcher.com/article/2311578",
+      "summary": "ChainCatcher 消息，据人民日报报道，我国元宇宙领域首个强制性国家标准——《元宇宙 分类与标识 数字人身份标识要求》正式立项，这意味着我国将建立全国统一的数字人身份标识体系。\n\n据了解，数字人是用户在元宇宙中的交互入口与身份载体，是元宇宙的重要组成部分；元宇宙为数字人提供存在空间、规则、社交环境和经济体系。\n\n专家指出，人工智能生成、虚拟仿真、三维重建等技术在推动元宇宙产业发展的同时，也",
+      "publish_time_ts": 1796822839,
+      "guid": "97f240b05611981612d1c43ce0b5db01032ca198fce47a9c15f605d94baef2e6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Manhattan Venture Partners 新基金目标募集 10 亿美元",
+      "url": "https://www.chaincatcher.com/article/2311577",
+      "summary": "ChainCatcher 消息，投资过 Anthropic、OpenAI 和 SpaceX 的风险投资机构 Manhattan Venture Partners 正寻求为新基金募集 10 亿美元，计划投资于高增长科技公司的一级和二级融资轮次。\n\n管理合伙人 Jared Carmel 表示，新基金 MVP All-Star Fund VI 的规模将是上一只基金的两倍，上一只基金于 2024 年完成募",
+      "publish_time_ts": 1796822502,
+      "guid": "b70b658130c1f393233d8588a94e8fcc5af87d71872235e7be8a6aa464dee2fd"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "分析：未平仓合约总量创 2025 年 3 月以来新低，BTC 以币本位计算则仍处高位",
+      "url": "https://www.chaincatcher.com/article/2311576",
+      "summary": "ChainCatcher 消息，DWF Labs 发文表示，全网未平仓合约总量已降至 909 亿美元，创 2025 年 3 月以来新低。\n\n但以币本位计算的比特币期货未平仓合约量在 12 月 5 日达到 78 万枚 BTC，较 11 月 23 日的阶段低点 63.2 万枚增长 23%，距离 79.7 万枚的历史高点仅差 2%。目前该数据为 74.2 万枚 BTC，仍高于 8 月 20 日以来的任何",
+      "publish_time_ts": 1796822279,
+      "guid": "0551a18fdcc8216f6c23c7faaa694ae097749f9c5eff4342cd0ef004bb181d0c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "现货白银日内涨幅达 1%",
+      "url": "https://www.chaincatcher.com/article/2311575",
+      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，现货白银日内涨幅达 1%，现报 45.54 美元/盎司。",
+      "publish_time_ts": 1796822202,
+      "guid": "392eb7c0fa586498de2c733bc95a90d0c973dcc9198f8c7a575ccd68f5360e6c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "高盛维持闪迪买入评级，将目标价从 250 美元下调至 180 美元",
+      "url": "https://www.chaincatcher.com/article/2311574",
+      "summary": "ChainCatcher 消息，高盛维持闪迪（SNDK）买入评级，将目标价从 250 美元下调至 180 美元，但看好 NAND 闪存相较 DRAM 的增长潜力。\n\n高盛认为，AI 推理需求将推动高带宽非易失性存储器（NVM）发展，而 DRAM 持续高价也将促使客户转向高性能 NAND。闪迪通过 NBM 协议已锁定 FY2027 和 FY2028 年 NAND 位出货量的 50% 和 67%，若按",
+      "publish_time_ts": 1796821715,
+      "guid": "661cc1c02d1abbfd4234aa6965cf1b8a5fba13e6dceade68ec5cbde4fb3187c6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "IBM 与 AWS 成立新集团推动 AI 部署",
+      "url": "https://www.chaincatcher.com/article/2311573",
+      "summary": "ChainCatcher 消息，IBM 与亚马逊云服务 (AWS) 成立新转型集团，助力企业规模化部署经认证的 AI 智能体，并防范量子风险。",
+      "publish_time_ts": 1796821419,
+      "guid": "746220ee1eb9db548b552c9efefc5be4445c52cf0e1746736dcf7545914aa6de"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Wintermute 在 Hyperliquid 的做市账户暂停报价，仍持有 6880 万美元未平仓头寸",
+      "url": "https://www.chaincatcher.com/article/2311572",
+      "summary": "ChainCatcher 消息，Wintermute 在 Hyperliquid 的做市账户于今日 11:00（UTC）停止活动，并在 11:00:20 一次性撤销全部挂单，此后约 2 小时未再进行报价。\n\n该账户自 11:15（UTC）以来也未收到任何资金转入。目前，该账户没有未成交挂单，但仍持有约 6,880 万美元的未平仓头寸，总权益约为 8,130 万美元。",
+      "publish_time_ts": 1796821260,
+      "guid": "da710187b78c7ce58f57575d15d88a0886f8c9f1b7f10b20d3ff7eb4a8545c19"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "BNB Chain 发布面向稳定币和 RWA 的代币标准 CAS20",
+      "url": "https://www.chaincatcher.com/article/2311571",
+      "summary": "ChainCatcher 消息，BNB Chain 发布面向稳定币和现实世界资产（RWA）的开源 EVM 等效代币标准 CAS20（Compliant Asset Standard），与现有 BEP-20 标准并行，目前处于上线前阶段并正与首批创始发行方合作推进。\n\nCAS20 将可选黑名单或白名单、角色权限、支付备注、每日重估、签名授权及区块专属预留通道等功能内置于代币标准中，支持在单笔交易内完",
+      "publish_time_ts": 1796821258,
+      "guid": "88071221f6e01478aea32bb6b25778ca743a86576cfe67af4c48aa8d613b0c9f"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "密码学不存在了",
+      "url": "https://www.chaincatcher.com/article/2311570",
+      "summary": "不存在一种可以只靠数学难度、不需要任何人维护就自动成立的密码学。存在的只有持续检验、持续迁移、持续定最后期限，而这件事一直是有人在做的。",
+      "publish_time_ts": 1796821146,
+      "guid": "f7ab3ce756241169e762d95a2025d87a442bb3d617202976627e928febbbd539"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "法国议员提议对匿名加密交易处以最高 5 年监禁",
+      "url": "https://www.chaincatcher.com/article/2311569",
+      "summary": "ChainCatcher 消息，法国国民议会议员 Nicolas Sansu 等人提出一项加密资产监管法案，拟对使用具有匿名功能的加密资产，或使用可匿名化、隐藏加密资产交易的账户或技术进行交易的行为，处以最高 5 年监禁和 37.5 万欧元罚款。\n\n提案还要求，纳税人直接持有的自托管钱包中，加密资产总值在申报年度任何时候超过 5 万欧元时，申报钱包信息。该提案于 12 月 8 日登记，已交由国民议",
+      "publish_time_ts": 1796820585,
+      "guid": "1253087c6519c0e14f6262e1ef3baefb0f05e6dd2887378accd65189fefb0ac3"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "今晚，美股迎来最关键时刻",
+      "url": "https://www.chaincatcher.com/article/2311568",
+      "summary": "每轮先进产业的泡沫回撤，本质是一次资产的重新分配——从追故事的人手里，转到看得懂周期的人手里。",
+      "publish_time_ts": 1796820558,
+      "guid": "96a14c002910fa953821995d5a61b4a346510b11f03b6dc199364f08066868a6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美监管部门将 MegaSpeed 与 Nvidia 芯片走私案关联",
+      "url": "https://www.chaincatcher.com/article/2311567",
+      "summary": "ChainCatcher 消息，据 The Defiant 报道，美国监管机构在针对 Nvidia 芯片走私的调查中，将 MegaSpeed 列为关联方。该案聚焦于受出口管制的高性能芯片流向问题，MegaSpeed 被指与 Nvidia 芯片走私链条存在联系。目前案件的具体指控细节、涉及交易规模及调查进展尚未完全公开，Nvidia 与 MegaSpeed 方面亦未就相关指控作出回应。该事件凸显美国",
+      "publish_time_ts": 1796820341,
+      "guid": "c0ecc6778ada695dbd01275a8e611124cbe480a79bb6c0272ad2676fdbcedba0"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "赵长鹏回应获中国央视网报道：团结就是力量",
+      "url": "https://www.chaincatcher.com/article/2311566",
+      "summary": "ChainCatcher 消息，关于“中国央视网公众号今日刊文称，加密货币交易平台币安创始人赵长鹏在社交媒体平台发文表示已为梁杰财的家属捐款”事件，赵长鹏回应表示，“团结就是力量。”\n\n赵长鹏此前发文称，“Liang Jie Cai 本应平安回家。我将以他的名义捐款，帮助他留下的妻子、11 岁的儿子和 75 岁的母亲。他们一直依靠他生活。我希望所有对他的死亡负有责任的人都能受到彻底追责。”马斯克随",
+      "publish_time_ts": 1796820176,
+      "guid": "d17dbecab016289af74d9f98b84b7e291049e8dcb5bacbc09480e268b211637e"
+    },
+    {
+      "source_name": "PANews",
+      "title": "10x Research：过去一周BTC长期持有者向交易所转入量创历史第二高",
+      "url": "https://www.panewslab.com/zh/articles/01a25ad2-b488-7505-9f80-e9b39af9c62b",
+      "summary": "PANews 12月9日消息，据 10x Research 分析，过去一周，比特币长期持有者向交易所转入量创下该资产历史上第二高纪录。12 月 3 日和 4 日，分别转入 40,448 枚和 39,025 枚 BTC。截至 12 月 5 日的三天内，累计转入接近 10 万枚 BTC，价值约 48 亿美元。 历史上唯一更高的单日转入发生在 2021 年 7 月 17 日，当时交易所收到 49,454",
+      "publish_time_ts": 1796820087,
+      "guid": "d57741bba9d56fa32589f9361c073dd02d7d059ad398f2b71586deba8db1f583"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Arthur Hayes：AI 破解加密只是幌子，比特币已筑底",
+      "url": "https://www.panewslab.com/zh/articles/01a25a58-0df9-7548-b7ae-b22f0ebcdad3",
+      "summary": "AI 破解加密算法的传闻实为尚未盈利的头部 AI 实验室制造的恐惧叙事，意在推动美联储重启降息与 QE。他判断比特币已在 41,000 美元附近筑底，并已通过 TWAP 策略增持 Zcash。",
+      "publish_time_ts": 1796819100,
+      "guid": "b4e5b6dc579454a653d52e3f28fbacc8fbcb80f24eaf4b1f6e0c444ff8974d8e"
+    },
+    {
+      "source_name": "PANews",
+      "title": "谷歌论文：破解比特币私钥需13台互联量子计算机，目前无实际威胁",
+      "url": "https://www.panewslab.com/zh/articles/01a25aac-a2de-7155-a426-8cfe89834cf2",
+      "summary": "PANews 12月9日消息，据 unfolded 报道，谷歌的一篇论文指出，若要在大约 21 秒内破解比特币密钥，需要 13 台相互连接的量子计算机，而目前这类计算机尚不存在。 谷歌量子人工智能（Google Quantum AI）团队的一篇理论论文估算，通过量子网络连接 13 台容错量子计算机，可以在约 21 秒内还原出 secp256k1 私钥，从而将拦截待确认交易的成功率从 61% 提升至",
+      "publish_time_ts": 1796817593,
+      "guid": "a43fc31dd43c7c2509c933edd61156ffb1e51367888fa729ad45fd45ae6172bf"
     },
     {
       "source_name": "Odaily",
-      "title": "别再拿USDT了",
-      "url": "https://www.odaily.news/zh-CN/post/5214333",
-      "summary": "原创 | Odaily 星球日报&#xff08;&#64;OdailyChina&#xff09;作者&#xff5c;Azuma&#xff08;&#64;azuma_eth&#xff09;<img src=\"https://oss.odaily.top/image/2026/12/09/7f2c2467",
-      "publish_time_ts": 1796787362,
-      "guid": "2e1157125d40cf3a6240d12fc74f736b517490a18ec602672402dcfb63e467b1"
+      "title": "“科技流氓”Cloudflare唱空加密，终被反噬",
+      "url": "https://www.odaily.news/zh-CN/post/5214347",
+      "summary": "原创 | Odaily 星球日报&#xff08;&#64;OdailyChina&#xff09;作者&#xff5c;Golem&#xff08;<",
+      "publish_time_ts": 1796815856,
+      "guid": "473bbd0715b7b45d74966c616bb71b520cd8e18705a9d1704362bd74c74efc4f"
     },
     {
       "source_name": "Odaily",
-      "title": "多头撤退、空头集结：高盛与野村双重预警，美股年底反弹面临「买家罢工」",
-      "url": "https://www.odaily.news/zh-CN/post/5214346",
-      "summary": "原文作者&#xff1a;杨宸原文来源&#xff1a;华尔街见闻美股市场的抄底交易正在失去动力。此前每逢市场回调便积极买入的期货投资者&#xff0c;近期开始减少多头敞口&",
-      "publish_time_ts": 1796787270,
-      "guid": "e052efa87a231b1f7d0f82bc8486fd75e54804ac667cf0cef23425ac5c4a4a93"
+      "title": "比大银行升级更快？Galaxy Digital揭秘比特币与Zcash的“抗量子保卫战”",
+      "url": "https://www.odaily.news/zh-CN/post/5214353",
+      "summary": "视频标题&#xff1a;Crypto Faces Off With AI, Bitcoin’s Dramatic Drop视频来源&#xff1a;Bloomberg Television《Bloomberg Crypto》嘉宾&#xff1a;Neha Narula、Alex Thorn、Kathleen Wrynn、Kristin Smith、Joris Dela",
+      "publish_time_ts": 1796815800,
+      "guid": "5edbe4203d73d7ff1f5707e97957c9738e5931b717afbe8489416e94f1dfa064"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "加密赌场 Stake 将于 12 月 11 日停止美国新用户注册",
-      "url": "https://www.chaincatcher.com/article/2311457",
-      "summary": "ChainCatcher 消息，加密赌场运营商 Stake 将于 12 月 11 日停止其美国业务实体 Stake.US 的新用户注册。此前数月，该公司受到美国多个州地方当局审查。",
-      "publish_time_ts": 1796787267,
-      "guid": "3d833ae47f7273d4c2f9664089647a84578fd9f8092f70b6cc3e7d1b02e802e6"
+      "source_name": "PANews",
+      "title": "比特币熊市最温和？Plan C：波动率调整后，本轮惨烈程度位列历史第二",
+      "url": "https://www.panewslab.com/zh/articles/01a25a5b-8c17-7001-a715-614bc502c8db",
+      "summary": "Plan C指出，比特币本轮熊市日收盘最大跌幅66%，看似史上最温和，但以波动率调整后，其惨烈程度在五轮中排第二，仅微弱落后2018年，11种算法下均进前三。",
+      "publish_time_ts": 1796815800,
+      "guid": "a02cb0cb49465024f92989f58c97d484eaf5d6b4aafd4651c543ad563e4f9849"
     },
     {
       "source_name": "Odaily",
-      "title": "以太坊基金会进入“战争模式”，PQAI升为全员最高优先级",
-      "url": "https://www.odaily.news/zh-CN/post/5214345",
-      "summary": "原文来自以太坊基金会&#xff0c;作者Fredrik编译&#xff5c;速递侠&#64;Odaily星球日报近期密码分析与前沿 AI ",
-      "publish_time_ts": 1796787158,
-      "guid": "288eff3b19bcdc0e401e2b73390a557d53e7e6fa178daef4e26793043cb2e850"
+      "title": "SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成",
+      "url": "https://www.odaily.news/zh-CN/post/5214352",
+      "summary": "原文作者&#xff1a;许超原文来源&#xff1a;华尔街见闻<p clas",
+      "publish_time_ts": 1796813766,
+      "guid": "f05a014f1be269f2d92531a90b4d5ca4c7b7c7f3a252a590530f56b6f395bc03"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "数据：PORTAL 涨超 58%，多个代币触及今日新低",
-      "url": "https://www.chaincatcher.com/article/2311456",
-      "summary": "ChainCatcher 消息，据币安现货数据显示，市场出现大幅波动。PORTAL 24 小时涨幅达 58.83%，并出现探底回升状态。同时，AXTIB、MUUB、DASH、BEB、CRDOB、XNO、EWZSB 和 ALGO 等多个代币均触及今日新低，分别录得跌幅 8.04%、11.39%、5.78%、9.72%、8.97%、6.7%、7.9% 和 14.56%。",
-      "publish_time_ts": 1796787015,
-      "guid": "f26a8ea8812ecb843c7cbd40f3af52c13760ebfe1d6fd909b6b9448444057aa5"
+      "source_name": "PANews",
+      "title": "Nic Carter：比特币面临“加密三难困境”，后量子迁移为何如此艰难？",
+      "url": "https://www.panewslab.com/zh/articles/01a25a5e-4830-73dc-a2d2-1d76e370d818",
+      "summary": "Nic Carter 认为比特币因依赖 secp256k1 面临“加密三难困境”：防伪造花费、固定历史花费规则、持有者无需行动三者最多只能满足两项。他援引 12 月 7 日开发者提出的 P-521 与 SHRINCS 双路径方案作为解法，并指出约 720 万枚比特币仍暴露于 ECC256 风险。",
+      "publish_time_ts": 1796812380,
+      "guid": "ef18ea8a36f8686c35a3dda48ffe909ec9e31a4d5b714ed2ee1be31b6cedc131"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "Arthur Hayes 近两日买入约 59.1 万美元 ENA 和 50.4 万美元 HYPE",
-      "url": "https://www.chaincatcher.com/article/2311455",
-      "summary": "ChainCatcher 消息，据 Lookonchain 监测，Arthur Hayes 约 2 小时前买入 529 万枚 ENA，金额约 59.1 万美元。约一个月前，他曾以均价 0.196 美元卖出 2800 万枚 ENA，套现约 549 万美元，此次以更低价格买回部分 ENA。过去两天，除上述 ENA 买入外，Hayes 还买入 8607 枚 HYPE，金额约 50.4 万美元。",
-      "publish_time_ts": 1796786519,
-      "guid": "d360e5839bed808eaebf9b193a4e262c10af25c305e9ee9d1533c6395c95f1f3"
+      "source_name": "PANews",
+      "title": "华尔街2027展望汇总：德银预测标普再涨23%，另类资产获12家机构一致看多",
+      "url": "https://www.panewslab.com/zh/articles/01a25a56-4313-735a-87db-53c50f8914c1",
+      "summary": "PANews 12月9日消息，PANews 梳理高盛、摩根士丹利、瑞银、汇丰等 19 家国际金融机构发布的 21 份 2027 年度展望发现，华尔街对 2027 年的主流配置是增配股票和债券、低配现金： 股票：14 个标普 500 年底目标点位中 13 个高于现价，区间 7,000 至 9,000 点，中位数 8,450 点； 债券：谈到债券的 13 家机构中 9 家看多，主要理由是锁定约 6% ",
+      "publish_time_ts": 1796811932,
+      "guid": "d504e00e6756100fb97d5caa1356248aff8614bd873e0c6a7133aea55ae1eed3"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Conflux发布后量子密码迁移路线图，完成全面迁移的目标时间设定为2029年",
+      "url": "https://www.panewslab.com/zh/articles/01a25a43-1f1e-7429-ac48-7815f36bedf9",
+      "summary": "PANews 12月9日消息，Conflux Network 发布后量子密码迁移路线图，将完成全面迁移的目标时间设定为 2029 年。Conflux 将推出一个专门的后量子测试网，用于评估多种签名方案。预计到 2027 年年中，支持后量子安全的智能合约钱包即可投入使用，且无需进行主网硬分叉。原生账户系统和权益证明（PoS）共识机制的升级计划将持续推进至 2028 年。Conflux 计划在 202",
+      "publish_time_ts": 1796810678,
+      "guid": "2b6f8ef7b2e2ee69a361257c1f9ceb4427ccf19dc5ca6267434f4408206a6c96"
+    },
+    {
+      "source_name": "PANews",
+      "title": "交易时刻：量子阴霾暂散，ETF资金两日回流，BTC在5万美元关口下静待美联储“宣判”",
+      "url": "https://www.panewslab.com/zh/articles/01a25a2d-dfbb-7213-ab20-1cbaa5ac056c",
+      "summary": "BTC ETF两日净流入6.32亿美元、Anthropic禁止使用Claude破解加密技术、加密货币被纳入美国养老金体系带动BTC在议息会议前反弹。但5万美元上方套牢盘压制仍在，以太坊ETF连续17日净流出，ENA因Tether拟战略入股涨16.2%。",
+      "publish_time_ts": 1796808900,
+      "guid": "2e6c98864b6d3fe73e833bb4789e095322583682cf737b2b08efa7e3e817cd8f"
+    },
+    {
+      "source_name": "PANews",
+      "title": "PA日报 | 比特币现货ETF昨日净流入4.18亿美元；Cloudflare CEO否认做空比特币，称加密行业必须正视量子安全风险",
+      "url": "https://www.panewslab.com/zh/articles/01a25a0a-6509-70d3-9ca6-5184adf7b192",
+      "summary": "Amber Group寻求出售，买家报价或远低于此前10亿美元估值；AI机器人数据初创公司Mecka完成1.26亿美元C轮融资，估值达14亿美元；Tether计划对Ethena Labs进行战略投资。",
+      "publish_time_ts": 1796807434,
+      "guid": "eb780d4b7987e65e81aba3e0502a6469697212f4e3e4ec3d95c22afacdb52dbe"
     },
     {
       "source_name": "Odaily",
-      "title": "沃什与“救市”",
-      "url": "https://www.odaily.news/zh-CN/post/5214344",
-      "summary": "原文作者&#xff1a;龙玥原文来源&#xff1a;华尔街见闻市场正在期待&#xff0c;曾经批评美联储“托市”的现任美联储主席沃什&#xff0c;会不会亲自为美股兜底&",
-      "publish_time_ts": 1796786438,
-      "guid": "1546fbea2e21639fe5f0fb370a6e09899d8638ded4d2e5d36d3e0bb71ec89947"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：Uniswap 生态相关实体疑似抛售 39.3 万枚 UNI，价值 152.8 万美元",
-      "url": "https://www.chaincatcher.com/article/2311454",
-      "summary": "ChainCatcher 消息，据链上分析师监测，Uniswap 生态相关实体 (0xBf261f...C4AcBC7) 时隔一周再次充值 39.3 万枚 UNI，价值 152.8 万美元，疑似抛售。该实体曾于 2026 年 1 月至 10 月间收到 UNI Timelock 合约转入的 2,000 万枚 UNI，价值最高达 1.08 亿美元，并与 a16z 关联实体有资金往来，接收均价为 5.4",
-      "publish_time_ts": 1796786148,
-      "guid": "d5ec0e904f30ac2897e762c531fb3a4ec7f315784a8dfece2dc64b19f31e65a7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Anthropic 被曝正自研机器人，年薪超 40 万美元招聘安全研究员",
-      "url": "https://www.chaincatcher.com/article/2311453",
-      "summary": "ChainCatcher 消息，据 Business Insider 报道，根据一份已被撤下的招聘启事，人工智能公司 Anthropic 正在内部研发机器人。该招聘信息显示，Anthropic 愿支付超过 40 万美元的年薪，聘请一名安全研究员与机器人团队合作，保护硬件免受外部供应商威胁，并防范内部机器人程序构建带来的风险。招聘启事并未说明自研机器人的具体用途或自主设计硬件的比例，但提到模型正在走",
-      "publish_time_ts": 1796785905,
-      "guid": "d8ec0d7697a5b01ab553595d7045d2fe6646cba3de1d7e957dd9cf61f15bdd49"
+      "title": "火币HTX发布11月成绩单：新增用户环比增长超三成，美股代币现货上线22天交易额突破6亿USDT",
+      "url": "https://www.odaily.news/zh-CN/post/5214351",
+      "summary": "“顺境中的认可很珍贵&#xff0c;逆境中的信任更难得。”12 月 1 日&#xff0c;火币 HTX 发言人、HT",
+      "publish_time_ts": 1796806800,
+      "guid": "81be926ff156774efb6a249bd67322a9457df5a311728b57c1417254fdd28482"
     },
     {
       "source_name": "PANews",
-      "title": "Anthropic被曝正自研机器人，年薪40万美元招聘安全研究员",
-      "url": "https://www.panewslab.com/zh/articles/01a258c5-9cd8-7517-a406-03330140e5da",
-      "summary": "PANews 12月9日消息，据Business Insider报道，根据一份已被撤下的招聘启事，Anthropic正在内部研发机器人。该招聘信息显示，Anthropic愿支付超过40万美元的年薪，聘请一名安全研究员与机器人团队合作，保护硬件免受外部供应商威胁，并防范“内部机器人程序构建”带来的风险。 招聘启事并未说明自研机器人的具体用途或自主设计硬件的比例，但提到“模型正在走出数据中心”，运行在",
-      "publish_time_ts": 1796785675,
-      "guid": "e01cd75120803c3d87f26795bbd86f6387d8c649f862b6e9e011a09fe5eb36f3"
+      "title": "CZ打光子弹，Saylor和Tom Lee亏麻仍加仓，谁在逆势抄底？",
+      "url": "https://www.panewslab.com/zh/articles/01a25a02-9c99-7475-8c89-455185b02255",
+      "summary": "加密市场持续回调，CZ称定投BTC已打光子弹，Saylor、Tom Lee等在巨额浮亏下仍逆势加仓，Cathie Wood、Arthur Hayes、萨尔瓦多与韩国投资者亦逢跌买入。",
+      "publish_time_ts": 1796806440,
+      "guid": "737096e55ac8aee41faea50cee9187935d61165400a017a48831fc9bf5c93a3b"
+    },
+    {
+      "source_name": "PANews",
+      "title": "否认做空比特币的 Cloudflare，正在做多全行业的恐慌",
+      "url": "https://www.panewslab.com/zh/articles/01a259f1-76bb-749a-988e-832241ca86f1",
+      "summary": "Cloudflare CEO Matthew Prince 借闭门简报暗示AI威胁现有加密体系、否认做空比特币，引发社区强烈反弹；同期比特币下挫，Cloudflare股价逆势上涨，部分客户转投AWS。",
+      "publish_time_ts": 1796805300,
+      "guid": "9baed04eb0fcc1eb26babadc8ad2b1ceece599ff7d499d0b8b876f374fecfe5a"
+    },
+    {
+      "source_name": "PANews",
+      "title": "当RWA驶入农业和电力，拿到巨头3000万美元融资的JusToken走出非典型掘金路",
+      "url": "https://www.panewslab.com/zh/articles/01a259de-3259-7182-bc1c-b00190351878",
+      "summary": "JusToken从农业商品代币化起步，将谷物凭证引入商品支付和银行抵押融资，并逐步拓展至能源合同管理、供应链追踪及企业级RWA基础设施。",
+      "publish_time_ts": 1796804063,
+      "guid": "c514e93b0839dfebf0056804894c49043fc50c6adb3b88ebb94fd20b5a72770c"
+    },
+    {
+      "source_name": "PANews",
+      "title": "我国将建立全国统一的数字人身份标识体系，元宇宙领域首个国标立项",
+      "url": "https://www.panewslab.com/zh/articles/01a259d6-f7c2-72a6-bf62-342ff7f4fef4",
+      "summary": "PANews 12月9日消息，据央视新闻报道，记者从中国电子技术标准化研究院了解到，我国元宇宙领域首个强制性国家标准——《元宇宙 分类与标识 数字人身份标识要求》正式立项，这意味着我国将建立全国统一的数字人身份标识体系。据了解，数字人是用户在元宇宙中的交互入口与身份载体，是元宇宙的重要组成部分；元宇宙为数字人提供存在空间、规则、社交环境和经济体系。专家指出，人工智能生成、虚拟仿真、三维重建等技术在",
+      "publish_time_ts": 1796803590,
+      "guid": "b8dbdcec05033d9d8d0708ffbb0c6705534e9d1fb1d5e237d01625e92df6a0ce"
     },
     {
       "source_name": "Odaily",
-      "title": "美股日报｜英伟达五连跌至129.72美元，GameStop比特币亏损20%后清仓，Strategy持仓浮亏高达239亿美元（12月9日）",
-      "url": "https://www.odaily.news/zh-CN/post/5214337",
-      "summary": "一、头条议息前夜美股反弹&#xff0c;微软领涨、半导体掉队。 12/8 纳指涨 0.84% 至 24,026.11 点&#xff0c;标普 500 涨 0.48%&#xff0c;道指涨 0.63%&#xff1b;微软涨 3.98% 至 476.82 美元&#xff0c;为道指与纳指主要贡献。但费城半导体指数跌 0.65% 至 8,933.82 点&#xff0c;",
-      "publish_time_ts": 1796785636,
-      "guid": "c52ca0dac74aacf55d28c9c614e1ffb3b14f63617c29cd78a9f9bd068a9815f5"
+      "title": "英伟达五连跌，MOD却暴涨：AI资金正在换赛道？美联储决议后，大盘会反弹吗？",
+      "url": "https://www.odaily.news/zh-CN/post/5214349",
+      "summary": "12 月 8 日&#xff0c;美股三大指数集体收涨&#xff0c;纳斯达克上涨 0.84%&#xff0c;标普 500 上涨 0.48%&#xff0c;道琼斯上涨 0.63%&#xff0c;但罗素 2000 下跌 0.32%&#xff0c;标普 500 等权指数持平&#xff0c;市场内部下跌家数仍多于上涨家数。指数在涨&#xff0c;多数个股没有跟&#xff0c;这是当天最值得留意的结构",
+      "publish_time_ts": 1796802603,
+      "guid": "95877f88133b98426d1aefca71620dd154306efd313fb53705508f0a0b2f60ea"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "纳指期货跌幅扩大至 1%",
-      "url": "https://www.chaincatcher.com/article/2311452",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，纳指期货跌幅扩大至 1%，标普 500 指数期货跌 0.5%，道指期货跌 0.3%。",
-      "publish_time_ts": 1796785541,
-      "guid": "b2cd2193315e0a80bacbd28ef84a4cda341bcd21fe7b7b40829197cff6b552d0"
+      "source_name": "PANews",
+      "title": "阿里前实习生创业，公司估值超百亿，阿里、腾讯、红杉联手押注！",
+      "url": "https://www.panewslab.com/zh/articles/01a259b4-e956-77b7-ad17-3e03e8c9b929",
+      "summary": "去年8月还是阿里通义的实习生，一年后老东家阿里就掏3亿美金领投，腾讯、红杉同步押注",
+      "publish_time_ts": 1796801358,
+      "guid": "99d03b3978ca1ed95a3d63805c184e284506b948bcc6ce7b8b28254bf9633a58"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "特朗普助手施压美联储要求降息",
-      "url": "https://www.chaincatcher.com/article/2311451",
-      "summary": "ChainCatcher 消息，据 CNBC 报道，美国总统特朗普的助手娜塔莉·哈普向美联储理事会成员发送电子邮件，传达特朗普要求下调利率的信息。此举标志着特朗普施压美联储降息的行动升级，尽管当前通胀率仍高于美联储 2% 的目标。市场预计美联储主席沃什将宣布上调联邦基金利率 25 个基点。",
-      "publish_time_ts": 1796785485,
-      "guid": "ab8c4a4090c10d7f6dafd111eac12b9f67bc37359b83a66dc798aff2a8d81d68"
+      "source_name": "PANews",
+      "title": "Meme日报，一图了解过去24小时热门Meme（2026.12.09）",
+      "url": "https://www.panewslab.com/zh/articles/01a259b3-ca27-77d5-9476-622158887ee2",
+      "summary": "Meme日报：Solana Top10成交额1577.6万美元，RUMORS以321.1万美元居首；BNB Chain Top10达2844.8万美元，FXIon领跑；Robinhood Chain Top10为1087.3万美元。URANUS涨9454.3%，CLAWDE涨10822.9%。",
+      "publish_time_ts": 1796801284,
+      "guid": "c0db0ab6ef7ee26385216d8de065a6495c5011d5e2d24b93c7eed0ea3604989f"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Vitalik提出抗量子签名方案优化思路，建议串行执行多种哈希算法的底层置换函数",
+      "url": "https://www.panewslab.com/zh/articles/01a259a8-b13e-7666-bae3-246ce2eecc14",
+      "summary": "PANews 12月9日消息，针对社区用户提出通过多哈希函数异或组合SHA-2、SHA-3、BLAKE2b和Skein，以提高哈希签名方案的长期安全性，但代价是签名与验证耗时增加约4倍的建议，以太坊联合创始人Vitalik Buterin回应称，若采用这一思路，直接拆解各哈希函数并依次执行其底层置换函数，直觉上可能更加安全。 随后，有社区用户指出，该方案可能无法充分利用x86和ARM处理器针对SH",
+      "publish_time_ts": 1796800557,
+      "guid": "ed0640d6c48ad7e7fbefec20ab620763275d4425ff79c0c379161d098a1ee551"
+    },
+    {
+      "source_name": "PANews",
+      "title": "专访Stand With Crypto执行董事：2027年，加密立法仍有机会",
+      "url": "https://www.panewslab.com/zh/articles/01a259a0-9202-74a6-951f-1c4d7631bc6c",
+      "summary": "Stand With Crypto 执行董事 Mason Lynaugh 表示，民主党掌控国会后，新一届国会支持加密的议员超过300人，加密选民有望在2027年推动建立支持联邦加密立法的两党联盟；CLARITY 法案9月未通过程序性动议，仍需在下一届国会重新提出。",
+      "publish_time_ts": 1796799960,
+      "guid": "20d14faba62e7845e376e5cb5d3e818d6f436dcaf5556c363f391789a1765e55"
+    },
+    {
+      "source_name": "PANews",
+      "title": "马斯克谈 AI 数据：YouTube 是最强训练集，X 的优势在实时",
+      "url": "https://www.panewslab.com/zh/articles/01a25999-8e37-727d-bf35-967a6b750708",
+      "summary": "马斯克称YouTube是最好的AI训练数据集，谷歌还有Gmail，牌面可能强于X；但实时信息仍是X的王牌。他质疑OpenAI每年五六千万美元购买Reddit内容授权，并称收购Twitter时没想过AI数据。",
+      "publish_time_ts": 1796799565,
+      "guid": "23f15ae757bd96eea7fe5d90ee8d167e68b5d7e33a255b25c84d1ce388220f30"
+    },
+    {
+      "source_name": "PANews",
+      "title": "美股开启 23/5 交易，详解代币化股票的十大新机遇",
+      "url": "https://www.panewslab.com/zh/articles/01a25927-dd5d-72dc-b382-70c987cf4f55",
+      "summary": "自12月6日美股主交易所上线23/5交易，代币化股票夜间获得真实对冲渠道。文章拆解其解锁的十大场景，并指出风险已集中到周末，结构性局限仍存。",
+      "publish_time_ts": 1796798580,
+      "guid": "167358a8193b3f0c724df54f147ffb7218a271f68dc65d376fcc51651f2cc4b6"
+    },
+    {
+      "source_name": "PANews",
+      "title": "Gate 发布 2026 年 11 月透明度报告：综合交易量位列全球第三，首创 PoSEC 资金安全证明体系",
+      "url": "https://www.panewslab.com/zh/articles/01a25987-910f-717c-8709-060bd3c3a86d",
+      "summary": "整体来看，Gate 在 TradFi 交易规模、支付服务、机构业务及多链生态等方面取得多项进展，并通过推出 PoSEC 资金安全证明，进一步深化安全透明与全球合规布局，展现出多元业务协同发展的增长态势。",
+      "publish_time_ts": 1796798386,
+      "guid": "0b7a804022b2842dcbfe378ed03408aa5154c1c39721da3e97f2438219a9443c"
     },
     {
       "source_name": "Odaily",
-      "title": "Citadel深度预警：从「石油美元」到「DRAM美元」，全球资产已全线杠杆化绑定AI周期",
-      "url": "https://www.odaily.news/zh-CN/post/5214341",
-      "summary": "原文作者&#xff1a;卜淑情原文来源&#xff1a;华尔街见闻Citadel Securities 宏观策略主管 Frank Flight 在最新研报中",
-      "publish_time_ts": 1796785463,
-      "guid": "d4a7f8c86bf1db0a601c6bd9227c785f2f061978a4aec806758516ebe81a2bcd"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Bitget 新增「AI 资产日报」功能，支持账户盈亏归因与个性化交易复盘",
-      "url": "https://www.chaincatcher.com/article/2311450",
-      "summary": "ChainCatcher 消息，据官方公告，Bitget「AI 资产日报」功能现已上线 App 统一账户资产页，每日 09:00（UTC+8）为用户生成专属日报。日报涵盖收益分析、市场解读及近期事件提醒，可识别账户昨日的主要盈亏来源，梳理爆仓额、未平仓合约等关键市场指标，并结合用户持仓筛选财报、利率决议等相关事件。上述功能对所有符合条件的用户免费开放。此外，VIP 用户可使用「个性化洞察」功能，由",
-      "publish_time_ts": 1796785449,
-      "guid": "1ea8fdff40a113bbc95f305eee8b533aac96e69e1444a8312ea9032af7a194ea"
+      "title": "Arthur Hayes新文：AI恐慌或倒逼美联储重启放水，BTC已在4.1万美元筑底",
+      "url": "https://www.odaily.news/zh-CN/post/5214348",
+      "summary": "原文作者&#xff1a;Arthur Hayes原文编译&#xff1a;深潮 TechFlow导读&#xff1a;近期市场因前沿 AI 实验室可能破解现代加密算法的传闻而出现剧烈波动",
+      "publish_time_ts": 1796798222,
+      "guid": "4d94badad3629d1ad73e284a99a1cd4155bb99c5e93711c1c7822971b6d95d1a"
     },
     {
       "source_name": "PANews",
-      "title": "特朗普助手直接向美联储理事施压，传达其要求降息的指令",
-      "url": "https://www.panewslab.com/zh/articles/01a258c2-19f6-7195-8c76-7de417436d89",
-      "summary": "PANews 12月9日消息，据金十引援CNBC报道，两名知情人士表示，美国总统特朗普的助手娜塔莉·哈普周末向美联储理事会成员发送电子邮件，转达特朗普要求美联储下调利率的信息。这封直接发给美联储最高决策机构成员的不同寻常的电子邮件，发送时间距离美联储议息会议仅数日，标志着特朗普施压美联储降息的行动进一步升级，尽管当前通胀率仍远高于美联储2%的目标。市场普遍预计，美联储主席沃什将宣布将联邦基金利率上",
-      "publish_time_ts": 1796785445,
-      "guid": "ca29ed492e14f0f21cf9122a411fe57422c9a6acbe7a39143dc8bf68001bedc4"
+      "title": "比特币开发者修订密码学升级方案，保留中本聪最初采用的椭圆曲线",
+      "url": "https://www.panewslab.com/zh/articles/01a25974-c582-7433-8f15-a3ed21ca15f2",
+      "summary": "PANews 12月9日消息，Bitcoin News发文称，在社区反对升级方案排除secp256k1椭圆曲线后，参与方案制定的10名比特币开发者已对设计进行修订，新增两种混合签名选项，分别为P-521 + secp256k1，以及SHRINCS + P-521 + secp256k1，以保留比特币自诞生以来一直使用的椭圆曲线。 开发者承认，原方案旨在应对secp256k1安全性信心下降的问题，因",
+      "publish_time_ts": 1796797154,
+      "guid": "496f94e47f37653c2ad3c31a3058ef3fdc94dc6a16965d53e722582d68e34e4b"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "慢雾警告：随着 AI 攻击能力提升，全球或出现大规模数据泄露和勒索软件事件",
-      "url": "https://www.chaincatcher.com/article/2311449",
-      "summary": "ChainCatcher 消息，慢雾首席信息安全官 23pds 在 X 平台发文称，他预计，随着借助 AI 发起的攻击越来越强，数据泄露和勒索软件事件可能在全球范围内大规模出现。",
-      "publish_time_ts": 1796785440,
-      "guid": "98a0601ac8a2da096932c978745c7dac4fdecae84164882d252121e43e6592f6"
+      "source_name": "PANews",
+      "title": "IoTeX称对BN254的经典攻击速度较此前提升约30倍，呼吁相关项目尽快升级",
+      "url": "https://www.panewslab.com/zh/articles/01a25954-3c62-75d9-a1bf-3f50cf65bc12",
+      "summary": "PANews 12月9日消息，IoTeX官方发文称，其团队将针对BN254密码曲线的经典攻击计算难度推进至约68位，较此前最佳结果快约30倍。团队还估算，在完成共享预计算表后，伪造采用BN254的Groth16证明所需的GPU租赁成本约为4.8万美元。团队表示，已在参数缩小的相关曲线MNT4-126上使用英伟达B200 GPU完成攻击流程验证，并恢复公开挑战密钥。IoTeX建议仍使用BN254验证",
+      "publish_time_ts": 1796795022,
+      "guid": "28a813898a46d42f1027c0af84f9200848dcfc1ec0405b9dfb5307b8db0123aa"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "RootData：VANA 将于一周后解锁价值约 153 万美元的代币",
-      "url": "https://www.chaincatcher.com/article/2311448",
-      "summary": "ChainCatcher 消息，据Web3资产数据平台 RootData 代币解锁数据，vana（VANA）将于北京时间 12 月 16 日 19 时解锁约 257 万枚代币，价值约 153 万美元。",
-      "publish_time_ts": 1796785210,
-      "guid": "016ff7dc2b601e4a81e066167e5372de1d161dbb979f69eee83913043c3aa69a"
+      "source_name": "PANews",
+      "title": "Amber Group寻求出售，买家报价或远低于此前10亿美元估值",
+      "url": "https://www.panewslab.com/zh/articles/01a25943-9794-765e-a58a-4aa4c6894ecd",
+      "summary": "PANews 12月9日消息，据CoinDesk报道，新加坡加密交易公司Amber Group正在寻求买家，并考虑接受远低于此前10亿美元估值的报价。据两位知情人士透露，该公司已探索以低于上一轮融资估值的价格出售。CoinDesk看到的出售文件显示，Amber Group拥有约10亿美元的财富管理资产、超过130份活跃做市业务委托，并持有覆盖迪拜、新加坡和香港的监管牌照。 Amber Group尚",
+      "publish_time_ts": 1796793931,
+      "guid": "ca8fa0d034366b90558b95fa83846ec807bbd8390740e04ca5b932ae34561823"
     },
     {
-      "source_name": "ChainCatcher",
-      "title": "RootData：ARB 将于一周后解锁价值约 1261 万美元的代币",
-      "url": "https://www.chaincatcher.com/article/2311447",
-      "summary": "ChainCatcher 消息，据Web3资产数据平台 RootData 代币解锁数据，Arbitrum（ARB）将于北京时间 12 月 16 日 9 时解锁约 12353 万枚代币，价值约 1261 万美元。",
-      "publish_time_ts": 1796785207,
-      "guid": "ba41cc5ea4caaa3fc71f288e1a3c32ab758f6dddf63efd63f424605a4fe1d193"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "RootData：AGT 将于一周后解锁价值约 337 万美元的代币",
-      "url": "https://www.chaincatcher.com/article/2311445",
-      "summary": "ChainCatcher 消息，据Web3资产数据平台 RootData 代币解锁数据，Alaya（AGT）将于北京时间 12 月 16 日 0 时解锁约 8194 万枚代币，价值约 337 万美元。",
-      "publish_time_ts": 1796785203,
-      "guid": "d0cacbb7318da2d1a850d858c5dda6e9d26acd9834c0f5206ea9c834e347cc38"
+      "source_name": "PANews",
+      "title": "BTC 多空大分歧：12 位大佬的最新观点，谁在买入，谁在卖出？",
+      "url": "https://www.panewslab.com/zh/articles/01a25924-db9f-70fb-a46c-e36ecb788e21",
+      "summary": "比特币持续下跌叠加AI与量子计算安全恐慌，市场多空分歧扩大。Biteye梳理12位行业人物动向：Saylor连续三周增持、CZ每日定投，而Willy Woo已卖出约80%持仓，Kiyosaki清空全部加密货币。",
+      "publish_time_ts": 1796793720,
+      "guid": "62a7a12e5c9c5c464d7e590698659a5c8ef2f2cda66442e3c8a0b18a717119ff"
     },
     {
       "source_name": "Odaily",
-      "title": "Glassnode周报：九大底部信号亮起五盏灯，为何比特币仍难现V型反转？",
-      "url": "https://www.odaily.news/zh-CN/post/5214339",
-      "summary": "原文作者&#xff1a;Glassnode原文编译&#xff1a;深潮 TechFlow导读&#xff1a;近期&#xff0c;有关 AI 发现加密算法漏洞的警告引发了市场对比特币底",
-      "publish_time_ts": 1796785091,
-      "guid": "db55b64dae266e185f6659caa698b56b160632a3017391e268792db1b48c5c24"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元",
-      "url": "https://www.chaincatcher.com/article/2311440",
-      "summary": "ChainCatcher 消息，孙宇晨表示，已向梁杰才的家人捐款 15 万美元。他称，这笔捐款改变不了已经发生的事，只希望这个家在最难的时候能够撑下去，并感谢所有已经捐款的人。孙宇晨还表示，华人在外，彼此照应，并祝梁杰才安息。",
-      "publish_time_ts": 1796785046,
-      "guid": "d7d7d81b41693765be2d27909f90d754cbafa6298fdd655f29773aee86aac50d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "摩根大通：Anthropic 纳入纳指 100 或带来逾 120 亿美元需求",
-      "url": "https://www.chaincatcher.com/article/2311439",
-      "summary": "ChainCatcher 消息，AI 公司 Anthropic 将于 12 月 21 日开盘前纳入纳斯达克 100 指数。美国五州财政官员已联名致函纳斯达克和富时罗素，要求正式审查大型 IPO 快速纳入主要指数的规则，并延长新股纳入前的交易观察期。彭博社看到的信函显示，纽约市审计长马克·莱文也签署了致富时罗素的信函。来自马里兰州、马萨诸塞州、伊利诺伊州、新墨西哥州和华盛顿州的财政官员担忧，快速纳入",
-      "publish_time_ts": 1796784798,
-      "guid": "eddbac2031a63654d2540969a9b806ac3040e22701ce6dbeb981dc03c37b8918"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Arthur Hayes：AI 网络攻击若威胁银行系统，或为美联储大规模印钞铺路",
-      "url": "https://www.chaincatcher.com/article/2311438",
-      "summary": "ChainCatcher 消息，BitMEX 联合创始人 Arthur Hayes 发文称，AI 驱动的网络攻击若威胁银行系统，可能为美联储大规模印钞及政府救助提供理由。他认为，目前市场尚不清楚恶意个人或国家行为体控制的 AI 智能体能够发动何种网络攻击，因此投资者倾向于先抛售受影响资产，再评估实际风险。Hayes 还表示，Anthropic 和 OpenAI 等尚未盈利的前沿 AI 公司可能借助",
-      "publish_time_ts": 1796784646,
-      "guid": "172d3b5e82b2303cc378fa8c0945f0b00306bad0f30dfd30299002d1e2570e1a"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "商汤与昆明呈贡区共建智算中心",
-      "url": "https://www.chaincatcher.com/article/2311437",
-      "summary": "ChainCatcher 消息，商汤科技与云南省昆明市呈贡区签约，共建国产智算中心并探索 Token 工厂运营模式。项目分阶段推进，预计今年内完成一期 4,100P 国产算力建设，后续扩容至 10,000P，打造西南地区高性能智算集群标杆。",
-      "publish_time_ts": 1796784400,
-      "guid": "055d6f4116a6af6889f03966b270d0084ceb7118859c53a7758df94909c0e16f"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "加密板块涨跌互现，DeFi 板块涨超 1%，SocialFi 板块跌近 4%",
-      "url": "https://www.chaincatcher.com/article/2311436",
-      "summary": "ChainCatcher 消息，12 月 9 日，根据 SoSoValue 数据，加密市场板块整体温和上涨，DeFi 板块表现相对突出，24 小时上涨 1.16%。其中，Ethena（ENA）上涨 22.42%，Falcon Finance（FF）上涨 9.17%，Aave（AAVE）、Hyperliquid（HYPE）分别上涨 3.82%、2.71%。同时，Bitcoin（BTC）上涨 1.61",
-      "publish_time_ts": 1796784377,
-      "guid": "023b6605c3ed6847846cee3d338b4eec02663b1acd948c052d15d121d2f817d4"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美国 HYPE 现货 ETF 单日总净流入 134.50 万美元",
-      "url": "https://www.chaincatcher.com/article/2311435",
-      "summary": "ChainCatcher 消息，根据 SoSoValue 数据，昨日（美东时间 12 月 8 日）HYPE 现货 ETF 单日总净流入 134.50 万美元。昨日仅 Bitwise Hyperliquid ETF（BHYP）净流入，单日净流入 134.50 万美元，目前历史总净流入达 1.05 亿美元。截至发稿前，HYPE 现货 ETF 总资产净值为 2.66 亿美元，HYPE 净资产比率 1.8",
-      "publish_time_ts": 1796784299,
-      "guid": "f1202ecf238fae38a4837ef40dbdce0e2167989ea1d02eb109d1a4050be2fe76"
-    },
-    {
-      "source_name": "Odaily",
-      "title": "BE Trust： 数字资产如何连接现实生活？",
-      "url": "https://www.odaily.news/zh-CN/post/5214336",
-      "summary": " 数字资产行业经过多年的发展&#xff0c;已经建立起相对丰富的交易、托管及链上金融基础设施。然而&#xff0c;对于许多数字资产持有者而言&#xff0c;如何将链上财富有效连接至现实生活&#xff0c;仍然是一个值得关注的问题。资产能够交易&#xff0c;并不代表资产能够被高效使用。从资产持有到资",
-      "publish_time_ts": 1796784235,
-      "guid": "672ede534e7b68eab188b011a54551224b1d83db4b45b4c053cbf90ed0cf69b0"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美国 ZEC 现货 ETF 单日总净流出 522.33 万美元",
-      "url": "https://www.chaincatcher.com/article/2311434",
-      "summary": "ChainCatcher 消息，根据 SoSoValue 数据，昨日（美东时间 12 月 8 日）ZEC 现货 ETF 单日总净流出 522.33 万美元。昨日仅 Zcash ETF（ZCSH）净流出，单日净流出 522.33 万美元，目前历史总净流入达 2.05 亿美元。截至发稿前，ZEC 现货 ETF 总资产净值为 4.36 亿美元，ZEC 净资产比率 3.37%，历史累计净流入已达 2.05",
-      "publish_time_ts": 1796784158,
-      "guid": "db1db7cb44760a0a189bcaf92ac4c1bfc6dc5af4ee63b5f1b1ca4a55973fabd9"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：某巨鲸向 Coinbase 充值 5000 枚 ETH，疑似卖出，价值 719 万美元",
-      "url": "https://www.chaincatcher.com/article/2311432",
-      "summary": "ChainCatcher 消息，据链上分析师 Ai 姨监测，5 小时前，某巨鲸向 Coinbase 充值价值 719 万美元的 5000 枚 ETH，疑似卖出。该巨鲸于 2025 年 6 月向交易所转移 5000 枚 ETH 时，ETH 价格为 2422.89 美元；本次转移资产价值较当时缩水 40.67%。该巨鲸持有成本低至 12 美元。",
-      "publish_time_ts": 1796784048,
-      "guid": "75f18cb5ff9f7274daebbd374e74ad9a9befbb8464a6a8569865c2580c9448e8"
-    },
-    {
-      "source_name": "Odaily",
-      "title": "Gate 研究院：全球证券融资市场扩张，Gate TradFi 拓展信用交易",
-      "url": "https://www.odaily.news/zh-CN/post/5214335",
-      "summary": "摘要• 2026 年前十个月&#xff0c;全球证券融资收入达到 158.61 亿美元&#xff0c;全球平均借贷余额达到 4.17 万亿美元。亚洲股票证券融资收入同比增长 72% 至 5.99 亿美元&#xff0c;区域市场活跃度显著提升。• 证券机构通过抵押品折扣率、初始保证金、维持保证金及强制平仓机制控制信用风险。美国、",
-      "publish_time_ts": 1796784011,
-      "guid": "dadf9ee00c9b4aa82e73f3602c5b4b7938f5b99d0e0911cc5a0df4e3985fde4e"
+      "title": "比特币公钥暴露：5类BTC地址中2类为何直面量子风险？",
+      "url": "https://www.odaily.news/zh-CN/post/5214342",
+      "summary": "概述比特币公钥暴露&#xff08;Bitcoin Public Key Exposure&#xff09;是指控制未花费交易输出&#xff08;UTXO&#xff09;的原始或调整后椭圆曲线公钥已在比特币区块链或内存池中公开可见的状态&#xff1b;在比特币五大主流脚本与地址类型&#xff08;P2PK、P2PKH、P2WPKH、P2WSH、P2TR&#xff09;中&#xf",
+      "publish_time_ts": 1796793300,
+      "guid": "bbff4af306a084a62c0aa8766c3789a3f45909145785f077c10042386ab9f33c"
     },
     {
       "source_name": "PANews",
-      "title": "Arthur Hayes：AI网络攻击若威胁银行系统，或为美联储大规模印钞铺路",
-      "url": "https://www.panewslab.com/zh/articles/01a258ab-0fbc-707f-b60a-2be9de9f952a",
-      "summary": "PANews 12月9日消息，Arthur Hayes发文称，AI驱动的网络攻击若威胁银行系统，可能为美联储大规模印钞及政府救助提供理由。他认为，目前市场尚不清楚恶意个人或国家行为体控制的AI智能体能够发动何种网络攻击，因此投资者倾向于先抛售受影响资产，再评估实际风险。 Hayes还表示，Anthropic和OpenAI等尚未盈利的前沿AI公司可能借助网络安全恐慌，为自身商业模式争取政府救助。他认",
-      "publish_time_ts": 1796783935,
-      "guid": "6af6c197ff1530d5d160c91177ecb32337b7c4737c863e0b833c410f64469127"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "CFTC 主席：计划为区块链软件开发者提供监管保护框架",
-      "url": "https://www.chaincatcher.com/article/2311431",
-      "summary": "ChainCatcher 消息，CFTC 正制定一项提案，为区块链软件开发者提供监管保护，避免仅提供技术开发服务的人员被要求注册为经纪商等受监管中介机构。CFTC 计划将此前针对自托管钱包服务商的监管豁免框架正式纳入规则，并明确区分运营交易所或经纪业务的主体与仅提供技术服务的开发者。相关框架旨在实现《数字资产市场清晰法案》原本希望提供的开发者保护，但该法案未将相关内容写入法律。",
-      "publish_time_ts": 1796783806,
-      "guid": "73410bb134cdc168c6092189bfbf25db629f38e9b80835f089bb24083bf4c617"
+      "title": "Cyber L2将于2027年1月11日停止运行",
+      "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792",
+      "summary": "PANews 12月9日消息，Cyber官方发文宣布，经过两年多运营，将逐步关闭Cyber L2。CYBER代币在Cyber L2上的最终快照已于12月9日区块高度41,678,300完成，用户可自12月11日起在BNB Chain按1:1比例领取，无需在Cyber L2进行任何操作。ETH、WETH、USDT、USDC及ALT则需在2027年1月5日前通过官方跨链桥提现至以太坊。 Cyber L",
+      "publish_time_ts": 1796793137,
+      "guid": "0e47d9c8c9ac2bfa6b75720aa80991b39b2667ad4ec79ecc4eaf863c5a496afa"
     },
     {
       "source_name": "PANews",
-      "title": "美CFTC主席：计划为区块链软件开发者提供监管豁免框架",
-      "url": "https://www.panewslab.com/zh/articles/01a258a6-31c0-72cb-9ba8-2aa0669c206e",
-      "summary": "PANews 12月9日消息，据CoinDesk报道，美国商品期货交易委员会（CFTC）主席Michael Selig表示，该机构正制定一项提案，为区块链软件开发者提供监管保护，避免仅提供技术开发服务的人员被要求注册为经纪商等受监管中介机构。 Selig表示，CFTC计划将此前针对自托管钱包服务商的监管豁免框架正式纳入规则，并明确区分运营交易所或经纪业务的主体与仅提供技术服务的开发者。他称，相关框",
-      "publish_time_ts": 1796783616,
-      "guid": "b332154a465cb46115bf3fc46b33caa26a5282106acfc30a3d5958cdcbb31d63"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "BRT.Fit 将与邵艾伦于 12 月 11 日举办 X Space",
-      "url": "https://www.chaincatcher.com/article/2311430",
-      "summary": "ChainCatcher 消息，运动健康应用 BRT.Fit 将于北京时间 2026 年 12 月 11 日 13:00 与薄肌理论创始人邵艾伦举行 X Space。BRT.Fit 创始人 Kevin Huang 与邵艾伦将围绕运动、健康、自律及 Web3 展开对话。活动信息提及，BRT.Fit 计划赠送 100 个 Lean Club 限量版智能手环。参与者需转发并点赞活动推文、下载注册 BRT",
-      "publish_time_ts": 1796783606,
-      "guid": "2e24e02ae67f4d4e8115f44beb83197b96f3633870bc8d11fe90e51a8a5c8721"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：监测到 1 亿 USDT 转出 Binance",
-      "url": "https://www.chaincatcher.com/article/2311429",
-      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，12 月 09 日 10:31 监测到 1 亿 USDT 从 Binance 转出至未知钱包。",
-      "publish_time_ts": 1796783585,
-      "guid": "80d5c76a829f43c9ece07ec3153ef7b1626a8f78d5dacbe6a6717efdb36e84e7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "RootData 数据：近 7 日 Gate 代币化资产现货成交额达 2.16 亿美元，头部产品成交集中度小幅上升",
-      "url": "https://www.chaincatcher.com/article/2311428",
-      "summary": "ChainCatcher 消息，据 RootData 代币化资产面板数据，近 7 日，Gate 代币化资产现货成交额达 2.16 亿美元。具体产品方面，NVDAG、MUG 和 SNDKG 位居代币化资产现货成交额前三，成交额分别达 1023 万美元、984 万美元和 739 万美元。其中，SNDKG 成交额较此前 7 日增长约 90%。\n\n近 7 日前三大产品成交额合计占比由此前 7 日的 11.",
-      "publish_time_ts": 1796783578,
-      "guid": "447cfc56cfc24f3a7428ef4003fa095e4d3c27ddc3b7da6eede87eb4547d76ed"
+      "title": "比特币现货 ETF 昨日总净流入 4.18 亿美元，富达 ETF FBTC 净流入 2.98 亿美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a25936-38e0-7696-aa95-ef0a9234cf30",
+      "summary": "PANews 12月9日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 8 日）比特币现货 ETF 总净流入 4.18 亿美元。 昨日单日净流入最多的比特币现货 ETF 为富达 (Fidelity） ETF FBTC，单日净流入为 2.98 亿美元，目前 FBTC 历史总净流入达 103.37 亿美元。 其次为贝莱德 (Blackrock） ETF IBIT，单日净流入为 1.36",
+      "publish_time_ts": 1796793055,
+      "guid": "f054a60dfc615f14227b65e56c5643abfa28f1c2f7e17a1d03820b54983f4198"
     },
     {
       "source_name": "PANews",
-      "title": "昨夜今晨重要资讯（12月8日-12月9日）",
-      "url": "https://www.panewslab.com/zh/articles/01a25887-6e85-72b3-b9ff-123b89a0fe49",
-      "summary": "刘亦菲为在美遇害的中国厨师梁杰财捐款6万美元‌，捐款额已超600万美元据极目新闻，中国公民梁杰财在纽约地铁遇害后，其表弟吴先生于11月30日在GoFundMe平台发起募款。截至北京时间12月8日中午12点，为梁杰财家属发起的募捐活动已累计筹得超过600万美元，捐款笔数超过9万笔。著名演员刘亦菲为梁杰财捐款6万美元，约合人民币40万元。目前，刘亦菲也是为梁杰财捐款最多的人。 此前消息，赵长鹏、杜均捐",
-      "publish_time_ts": 1796782779,
-      "guid": "ea3a85207505c3ece716d401d1b3da1f9c8df6e2069b5dbca21ccefc6ec0e729"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "《经济学人》称密码学突破或威胁比特币，社区嘲讽",
-      "url": "https://www.chaincatcher.com/article/2311427",
-      "summary": "ChainCatcher 消息，《经济学人》发表题为《Is bitcoin dead, for real this time?》的文章，称密码学突破可能成为压垮比特币的最后一根稻草。文章回顾称，自 2010 年以来，比特币已被宣告“死亡”477 次，但此次有关 AI 技术可能威胁比特币底层加密安全性的警告有所不同。美国国家安全局及其他联邦网络安全官员此前已敦促系统运营商尽快替换现有标准加密技术，文",
-      "publish_time_ts": 1796782565,
-      "guid": "d87e85efb5ffd180b572fb5e32a7a23baa4631331ffa403589e2fdf3e5f4925a"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "沙特财团正探索收购曼联：估值或达 100 亿美元",
-      "url": "https://www.chaincatcher.com/article/2311426",
-      "summary": "ChainCatcher 消息，路透援引媒体报道称，沙特财团正探索收购曼联，估值为 80 亿至 100 亿美元，曼联股价上涨 12%。",
-      "publish_time_ts": 1796782422,
-      "guid": "4403d137a39afebe6aa537f831e1674487a97937d6d4a96fb5c0cc2bc596f3e1"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：某鲸鱼再次从 Coinbase 提取约 14 万枚 LINK，过去一年累计囤积 144 万枚",
-      "url": "https://www.chaincatcher.com/article/2311425",
-      "summary": "ChainCatcher 消息，据 Onchain Lens 监测，某鲸鱼再次从 Coinbase 提取 141,929 枚 LINK（约 103 万美元）。过去一年内，该鲸鱼已累计囤积 144 万枚 LINK（约 1,046 万美元）。",
-      "publish_time_ts": 1796782198,
-      "guid": "76ac7b538e4014dc944ed669f192fbcb3bdc15b83e43f1052944197ac2e54e35"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Hyperliquid 永续 BTC 在 47,681 美元挂出约 776 万美元买单，距现价约 0.00%",
-      "url": "https://www.chaincatcher.com/article/2311424",
-      "summary": "ChainCatcher 消息，据盘口情报平台 Liquid247.xyz 监测，Hyperliquid 永续 BTC 在 47,681 美元一档挂出约 162.84 枚买单，名义约 776 万美元，距离当时中间价约 47,682 美元回撤约 0.00%。 同所近端盘口买盘合计约 896.79 万美元，卖盘约 254.3 万美元，买盘净多出约 642.49 万美元，占总深度的 55.82%。",
-      "publish_time_ts": 1796781770,
-      "guid": "9914010755d585ad49a319bcb8158d38d6f1b276ae7fcfd10137faf5050bc1c6"
-    },
-    {
-      "source_name": "PANews",
-      "title": "穿越周期：Benjamin Cowen 拆解底层逻辑，提醒别在黎明前习惯了当空头",
-      "url": "https://www.panewslab.com/zh/articles/01a25508-2e58-7082-aee1-3cd1ef627ce3",
-      "summary": "Benjamin Cowen在ITC Conference 2026演讲指出，比特币自12.6万美元高点回撤约50%，而M2创新高、美股仍近高位，说明市场按周期而非直线运行。他认为美债长端利率、全球净流动性25万亿美元低于2021年30万亿、AI资本开支与美元走强共同压制比特币，并警示山寨币风险。",
-      "publish_time_ts": 1796781480,
-      "guid": "90dc1863e11903647e83606a5c2e3d77b5fd15dfbc640d4f0d88de467224c23f"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "矿企 Ionic Digital 清仓全部 2,991 枚 BTC 套现 1.75 亿美元，Twenty One Capital 斥资千万美元增持比特币",
-      "url": "https://www.chaincatcher.com/article/2311423",
-      "summary": "ChainCatcher 消息，据 BBX 数据，昨日及近日比特币矿企与上市财库公司在比特币储备管理上呈现“一卖一买”分化态势。比特币矿企 Ionic Digital 宣布已出售其剩余持有的全部 2,991 枚 BTC，扣除交易成本后的平均售价为 58,446 美元，获得净收入约 1.75 亿美元。截至 12 月 7 日，该公司资产负债表上持有 5.61 亿美元的现金、现金等价物及短期投资，且无任",
-      "publish_time_ts": 1796781428,
-      "guid": "078978e223b1d999457713fdddc21c8f7f00aaaadba85268a285e9bb0cbdf9c6"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "加密政策每日观察：美 SEC 拟修订经纪交易商财务责任规则，打通非证券加密资产混合托管路径",
-      "url": "https://www.chaincatcher.com/article/2311422",
-      "summary": "2026 年 12 月 9 日发布。美国传统金融券商与加密资产融合迎来重磅监管突破。美国证券交易委员会（SEC）主席 Paul Atkins 正式宣布，SEC 提出修订经纪交易商（Broker-Dealer）财务责任规则，旨在为经纪交易商代表客户托管非证券加密资产提供清晰、合规的制度路径。一旦落地，传统注册实体将获准在同一屋檐下同时持有传统证券、代币化证券以及非证券类加密资产。",
-      "publish_time_ts": 1796781318,
-      "guid": "9e7ea0060a0cbf85b5ed66d2983dc53d5829315b090402700711da95eb210b43"
-    },
-    {
-      "source_name": "PANews",
-      "title": "警惕AI破解加密技术：Anthropic更新政策，禁止相关研究",
-      "url": "https://www.panewslab.com/zh/articles/01a25882-1e4a-756c-9f2c-2deb9285dd7b",
-      "summary": "Anthropic 12月8日更新Claude使用政策，禁止客户用其开发或改进密码破解方法、求解保障广泛应用的密码数学问题，新规已上线三款模型，预计影响不到0.006%的Opus会话。",
-      "publish_time_ts": 1796781180,
-      "guid": "61022e92511422f22b0caa40321b71d66889c17403c5e549d0783cfba9baa2bd"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "X 算法更新，屏蔽软色情推荐，新增主页停留权重",
-      "url": "https://www.chaincatcher.com/article/2311421",
-      "summary": "ChainCatcher 消息，日本开发者 StudioYebisu 在 X 发文解读称，12 月 4 日至 8 日 X 公开算法代码库 xai-org/x-algorithm 迎来较大更新，主要涉及三项变化。一是平时不浏览 NSFW 内容的用户，其推荐页将默认排除未关注账号发布的软色情内容，该设置已于 12 月 8 日生效，关注者及常看此类内容的用户不受影响。二是带有诱导回复、转发、点击等标签的",
-      "publish_time_ts": 1796781161,
-      "guid": "22f4b8a9ee186da1a9569709eef9741fa76d50311f9d4bebd5abc6067f7b3f11"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Bitget UEX 日报｜美联储今夜公布利率决议；新思科技财报后涨约7%；SEC拟更新加密资产券商规则（2026年12月9日）",
-      "url": "https://www.chaincatcher.com/article/2311420",
-      "summary": "",
-      "publish_time_ts": 1796781123,
-      "guid": "7077f5d0a18fafdb153c040acd3956a5178ddd9025abfd27c1c65a2b125dac13"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "ARK Invest 增持 Coinbase、Robinhood 和 Circle，合计买入约 299 万美元",
-      "url": "https://www.chaincatcher.com/article/2311419",
-      "summary": "ChainCatcher 消息，据 Ark Invest Tracker 披露，ARK Invest 旗下 ARKF 增持 10,139 股 Coinbase（COIN），价值约 100.04 万美元；增持 14,429 股 Robinhood（HOOD），价值约 100.11 万美元；增持 21,272 股 Circle（CRCL），价值约 98.74 万美元。此外，ARKW 及 ARKF 分别",
-      "publish_time_ts": 1796781106,
-      "guid": "0e35583e2c86724e6168bba49fc0ce0c5598d2f2c4c0db01465ad7c2e35dc3ce"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Alliance 创始合伙人 Qiao Wang 称已做空 Cloudflare，或跌 80%",
-      "url": "https://www.chaincatcher.com/article/2311418",
-      "summary": "ChainCatcher 消息，加密孵化器 Alliance 创始合伙人 Qiao Wang 在 X 发文称，已建立 Cloudflare（NET）空头头寸。他列出的理由包括：Cloudflare 自 IPO 以来每个季度均为 GAAP 净亏损，且逐年恶化；前九个月自由现金流仅约 2.22 亿美元，不及股权激励费用的一半；毛利率同比下降 3%；公司依靠面值 45 亿美元的可转换票据融资。他还指出，",
-      "publish_time_ts": 1796780876,
-      "guid": "f3870e092d766265c5cf6423bf99d2a82f2437227efc712789da20ea26cb6b61"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "AI 机器人数据初创公司 Mecka 完成 1.26 亿美元 C 轮融资，估值达 14 亿美元",
-      "url": "https://www.chaincatcher.com/article/2311416",
-      "summary": "ChainCatcher 消息，据 Techcrunch 报道，AI 机器人数据初创公司 Mecka 宣布完成 1.26 亿美元 C 轮融资，估值达到 14 亿美元，由 Lightspeed Ventures 领投。此次融资距离公司完成上一轮融资仅约两个月。Mecka 此前于今年 10 月完成 6000 万美元 B 轮融资，由红杉资本领投。Mecka 成立于 2025 年 4 月，主要为人形机器人",
-      "publish_time_ts": 1796780215,
-      "guid": "a9d0db57f4faa53a8b0612eb7fa7a2711a51ebcb5265ceb83b2179df400ae1db"
-    },
-    {
-      "source_name": "PANews",
-      "title": "AI机器人数据初创公司Mecka完成1.26亿美元C轮融资，估值达14亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a25871-7a0e-764d-acb1-5da5fa068ddf",
-      "summary": "PANews 12月9日消息，据Techcrunch报道，AI机器人数据初创公司Mecka宣布完成1.26亿美元C轮融资，估值达到14亿美元，由Lightspeed Ventures领投。此次融资距离公司完成上一轮融资仅约两个月。Mecka此前于今年10月完成6000万美元B轮融资，由红杉资本领投。 Mecka成立于2025年4月，主要为人形机器人和工业机械提供模型训练数据。其数据主要来自大量第一",
-      "publish_time_ts": 1796780161,
-      "guid": "93b35b8d93a363f0762e0002b74b59d2df3f00589250ea0b5c4085e90a60113d"
-    },
-    {
-      "source_name": "Odaily",
-      "title": "Pump.fun再撒100万美元，给Meme大佬们发圣诞礼",
-      "url": "https://www.odaily.news/zh-CN/post/5214331",
-      "summary": "原创 | Odaily 星球日报&#xff08;&#64;OdailyChina&#xff09;作者 | Asher&#xff08;<a hre",
-      "publish_time_ts": 1796780021,
-      "guid": "9da959fb696f2b08d2d913467773a86c3cd39c96b07d757b861462a9ee2bb86b"
-    },
-    {
-      "source_name": "PANews",
-      "title": "Cloudflare CEO否认做空比特币，称加密行业必须正视量子安全风险",
-      "url": "https://www.panewslab.com/zh/articles/01a2586c-b417-7286-bb75-5696a1ac3e49",
-      "summary": "PANews 12月9日消息，Cloudflare首席执行官Matthew Prince发文称，自己从未做空比特币、其他加密货币或相关证券，也从未做空过任何资产。他表示，加密行业有大量项目是Cloudflare的客户，公司希望这些客户取得成功。但他同时指出，回避加密系统底层密码学协议面临的严重问题并非解决方案，能够长期发展的行业领导者应着手制定分叉升级计划，迁移至不受新攻击影响的后量子算法。",
-      "publish_time_ts": 1796779848,
-      "guid": "ae70e6e46d7d4b7cb98176b89af81718dcaf257722f1f8732ed3f1b0e1964dc2"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：某巨鲸再次从 Binance 提取 500 枚 BTC，五天累计囤积 2500 枚 BTC",
-      "url": "https://www.chaincatcher.com/article/2311415",
-      "summary": "ChainCatcher 消息，据链上分析师余烬监测，某巨鲸 8 小时前再次从 Binance 提取 500 枚 BTC（2319 万美元）。其 5 天内累计囤积 2500 枚 BTC（1.21 亿美元），均价约 48540 美元。",
-      "publish_time_ts": 1796779612,
-      "guid": "174082c62943c31074e9edf968fa3ce2243d9fb5a0f25443b2e5b8abc9e3c275"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：处于清算流程中的 FTX / Alameda Research 地址向币安转入 25.845 万枚 SOL，价值 1565 万美元",
-      "url": "https://www.chaincatcher.com/article/2311414",
-      "summary": "ChainCatcher 消息，据链上分析师余烬监测，处于清算流程中的 FTX / Alameda Research 地址 (9uyD...tVKcX) 于 5 小时前向币安转入 25.845 万枚 SOL，价值 1565 万美元。",
-      "publish_time_ts": 1796779126,
-      "guid": "619b32b9a1645a7d646d49622f1abfacdb67c979b8f7c4d375c4354995a47855"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "摩根大通戴蒙、 高盛所罗门将出席特朗普 AI 工作组圆桌会",
-      "url": "https://www.chaincatcher.com/article/2311412",
-      "summary": "ChainCatcher 消息，摩根大通首席执行官杰米·戴蒙和高盛首席执行官大卫·所罗门等商界人士，计划于周三出席与美国总统唐纳德·特朗普人工智能工作组举行的圆桌会议。",
-      "publish_time_ts": 1796778899,
-      "guid": "0e54e6ebd9954015a176e494178bc51b12d9a9ad05c415702fbc98e538befb75"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "韩国 KOSPI 综合盘中涨 0.6%，报 5274.40 点",
-      "url": "https://www.chaincatcher.com/article/2311411",
-      "summary": "ChainCatcher 消息，据 RootData 行情数据，韩国 KOSPI 综合盘中报 5274.40 点，较今开 5241.31 点上涨 0.6%。",
-      "publish_time_ts": 1796778652,
-      "guid": "9601d260d24f9a8aeb9d766f5fbfebe7ccf9ac7c476f6ba1fee99db3de3b4105"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "现货白银日内跌超 1%，报 44.64 美元/盎司",
-      "url": "https://www.chaincatcher.com/article/2311410",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，现货白银日内跌超 1%，现报 44.64 美元/盎司。",
-      "publish_time_ts": 1796778638,
-      "guid": "5ccfbe5b05b98c0aa3145ab0edfa47da9d084f80a87ce6974b1d5718dcea4cd3"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "现货黄金失守 3,750 美元/盎司",
-      "url": "https://www.chaincatcher.com/article/2311409",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，现货黄金失守 3,750 美元/盎司，日内跌幅为 0.26%。",
-      "publish_time_ts": 1796778584,
-      "guid": "5e73c2e2dd17a58527dcf9161bc006a0eb73ec2abfa05c544fcdd6e3bff56f62"
-    },
-    {
-      "source_name": "PANews",
-      "title": "Unlock DAO治理攻击波及8个用户钱包，约1208枚USDC被盗",
-      "url": "https://www.panewslab.com/zh/articles/01a25858-7af8-703e-a826-33c8bad5c08e",
-      "summary": "PANews 12月9日消息，据The Defiant报道，Unlock DAO遭治理攻击后，攻击者利用用户此前授予会员合约的代币支出权限，从Base网络上的8个用户钱包中转走约1,208枚USDC，涉及7笔交易，最大单笔转账约585枚USDC。Sandworm Labs调查发现，攻击者在取得DAO控制权后，修改了7个Unlock会员合约（Locks）的代码，并利用16至31个月前获得的USDC授",
-      "publish_time_ts": 1796778523,
-      "guid": "9e515c0d3743d8976f69110413cac4474ffa518b75a29b287fb5905caa60f8af"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "音乐平台 Tidal 将下架全 AI 生成音乐，约 2700 万首被标记",
-      "url": "https://www.chaincatcher.com/article/2311408",
-      "summary": "ChainCatcher 消息，音乐流媒体平台 Tidal 计划自 2026 年 12 月 9 日起，移除其认定为完全由人工智能生成的曲目，并拒绝接收此类新曲目。Tidal 称，平台曲库中约有 2700 万首此类曲目，占现有音乐的 6.3%；过去 90 天内，平台接收的全部曲目中有 43% 被识别为完全由 AI 生成，相关曲目中 96% 在此前三个月零播放。Tidal 表示，使用 AI 辅助制作、",
-      "publish_time_ts": 1796778371,
-      "guid": "d767ac2e7c1e34eac74e912290c1af70b31374afe93a2872803cc9a84d4b4ea3"
-    },
-    {
-      "source_name": "PANews",
-      "title": "数据：GameStop在BTC上总亏损超过1.48亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a25854-6887-7403-ad2c-ae0e91f79cea",
-      "summary": "PANews 12月9日消息，据链上分析师余烬监测，GameStop财报显示其今年三季度清仓卖出3858枚BTC（3.287亿美元），卖出价格约85200美元。但该公司去年5月以5亿美元买入4710枚BTC，均价106157美元。加上期权亏损，其在BTC上总亏损超过1.48亿美元。",
-      "publish_time_ts": 1796778256,
-      "guid": "3fb833da773920d775aa54830fdd7fad7ef49cf18188815f112846cac4bf097e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Fluid 创始人：USDC Lite 金库将逐步平仓释放资金",
-      "url": "https://www.chaincatcher.com/article/2311407",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，DeFi 协议 Fluid 旗下 USDC Lite 金库出现流动性短缺。截至 12 月 8 日美国东部时间 18:27，该金库总资产约 2950 万美元，但界面显示可立即提现的资金仅剩 0.47 USDC。Fluid 创始人兼 CEO Samyak Jain 表示，近期市场下跌引发大量提现，协议需要在未来数天至数周内逐步平仓部分头",
-      "publish_time_ts": 1796778114,
-      "guid": "debb07484cd86a2dfdb4b46d3f98ba3c315ae28b8b632190ba9c890a7eb1b436"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "XRP 的量子防御可能依赖于已有的钱包功能",
-      "url": "https://www.chaincatcher.com/article/2311406",
-      "summary": "ChainCatcher 消息，XRP Ledger 基金会称，XRP Ledger 测试网络 AlphaNet 于 12 月 7 日完成一次采用 Falcon-512 签名方式的测试支付。该支付由新创建的钱包发起，时间为 18:38 UTC。测试期间，AlphaNet 启用实验性升级 QuantumFalcon，6 个验证节点分阶段从 secp256k1 切换至 Falcon-512，账本持续正",
-      "publish_time_ts": 1796778109,
-      "guid": "932fc18620c6ef4d0619ef63d1244ebae4f374bdc3a9c36e59d8c778cd24ee8d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Stripe 允许 AI 代理用 Link 余额支付工具费用",
-      "url": "https://www.chaincatcher.com/article/2311405",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，支付公司 Stripe 已开放开发者集成，使 AI 代理可通过用户的 Link 余额实时购买工具服务，无需为每个服务提供商单独注册账户。该功能接入由 Tempo Labs 构建的工具路由平台 Mercator。Mercator 支持购买网页搜索、图像生成等服务，单笔任务最低收费 1 美分。用户可为授权应用设置单笔自动审批额度，符合条",
-      "publish_time_ts": 1796778027,
-      "guid": "8e2ee18ab5eb65c4def294ec0d82f80703594e37009e5817eec947611b34f36a"
-    },
-    {
-      "source_name": "PANews",
-      "title": "Hyperliquid 将赶在 2029 年前抢滩美国",
-      "url": "https://www.panewslab.com/zh/articles/01a25637-bde4-77d6-ba83-a3f8339470e4",
-      "summary": "Hyperliquid借Payward与ICE两条合作路径切入美国受监管市场，计划在2029年前落地；链上永续合约、HIP-3部署与HYPE质押分成机制，将决定其能分得多少交易收入。",
-      "publish_time_ts": 1796777700,
-      "guid": "300d92e8ae2df7886e5d88efa24a4cd19bfeaefabe4ab441a1c4c16c59d11822"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Gemini 联创称 Winklevoss Capital 网站已迁至 AWS",
-      "url": "https://www.chaincatcher.com/article/2311404",
-      "summary": "ChainCatcher 消息，加密交易平台 Gemini 联创 Cameron Winklevoss 表示，旗下风投机构 Winklevoss Capital 的网站已从 Cloudflare 迁移至 AWS，并称 Gemini 接下来也将进行迁移。他将迁移原因归于 Cloudflare CEO 持续发布悲观言论以博取关注。此前，Winklevoss 曾表示，团队已开始评估将 Gemini 服务",
-      "publish_time_ts": 1796777698,
-      "guid": "6171e88178d1de48270c07c86ec2a75a6caf0d0fe238772786214e585a24a51d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Fundstrat 联合创始人 Tom Lee：抗量子区块链正在到来",
-      "url": "https://www.chaincatcher.com/article/2311403",
-      "summary": "ChainCatcher 消息，Fundstrat 联合创始人、BitMine 董事会主席 Tom Lee 表示，抗量子区块链正在到来。预测市场平台 Kalshi 同日称，以太坊已启动 pq-devnet-2，并将其称为迄今规模最大的量子证明测试。该测试由 ethPandaOps 于 12 月 8 日协调上线，65,536 名验证者自创世区块起使用基于哈希的 leanXMSS 签名，节点规模为 1",
-      "publish_time_ts": 1796777646,
-      "guid": "0408f409b5513dea3ceacca54428c86a23210148b4bd568a651f222e1a32d0e7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "OpenAI：Codex 协助发现微软严重漏洞，微软已完成修复",
-      "url": "https://www.chaincatcher.com/article/2311402",
-      "summary": "ChainCatcher 消息，OpenAI 官方发文表示，网络安全公司 Searchlight Cyber 利用 Codex 和 OpenAI 的 Daybreak 模型发现了 Windows 平台 .NET Framework 中的一项严重安全漏洞，微软目前已发布修复补丁。",
-      "publish_time_ts": 1796777261,
-      "guid": "c05bccabc7e519c6aa63a7c8413df5b3edcc65f1b0e0e7ea990284ba525bdec5"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "刚刚！Anthropic封杀Claude破解全网密码",
-      "url": "https://www.chaincatcher.com/article/2311401",
-      "summary": "Anthropic给Claude划了道红线：不准搞密码破解。",
-      "publish_time_ts": 1796777134,
-      "guid": "31d70ad97b362128531ee3387a0450b0fe659d90bb47038128a75218f4bd5fef"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美股盘后多只个股普涨，超微电脑涨 2.7%，英伟达涨 0.5%",
-      "url": "https://www.chaincatcher.com/article/2311399",
-      "summary": "ChainCatcher 消息，据 RootData 行情数据，美股盘后多只个股普涨：超微电脑 (SMCI.O) 上涨 2.7%，英伟达 (NVDA.O) 上涨 0.5%，Arista (ANET.N) 上涨 0.4%。",
-      "publish_time_ts": 1796776971,
-      "guid": "46bf87e79ccdcd6ab69a698392edba89cbda0c72a544c75afa6e497d71e44a64"
-    },
-    {
-      "source_name": "PANews",
-      "title": "美联储决议公布前，特朗普发长文呼吁降息",
-      "url": "https://www.panewslab.com/zh/articles/01a25840-0e06-7381-9371-fcd726b8edaa",
-      "summary": "PANews 12月9日消息，据金十报道，在美联储公布利率决议前夕，美国总统特朗普向美联储理事会发长文表示，美国理应支付全球最低的利率，过去我们曾经做到这一点。每当我们公布良好的经济数据、创造财富时，这些财富就会立即因为加息而被抵消。情况本应恰恰相反。当经济表现良好时，我们的信用状况就应该更好，利率理应下降，而不是上升。仅这一点就足以让美国创造巨额财政盈余，并利用这些盈余迅速偿还我们高达40万亿美",
-      "publish_time_ts": 1796776922,
-      "guid": "cdb34decbdfd7415c714c9de75848194a8f9736c44a984866e50c6bba12fa2c4"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Cloudflare 发生大规模宕机：CZ 借此回应其 CEO 此前对比特币的担忧",
-      "url": "https://www.chaincatcher.com/article/2311398",
-      "summary": "ChainCatcher 消息，据 DownDetector 数据，Cloudflare 出现大规模服务故障，用户报告问题数量呈指数级上升，Downdetector 显示相关报告在短时间内急剧攀升。CZ 转发相关消息并评论称：“他们的 CEO 之前还担心比特币……”，回应 Cloudflare CEO Matthew Prince 此前关于比特币密码学风险的警告。",
-      "publish_time_ts": 1796776918,
-      "guid": "b2c88025e00d35adb5dd32de9bd5e82a7a88156ddb4058adee458127b807eb6e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "CryptoQuant 创始人称比特币现货和期货交易笔数激增",
-      "url": "https://www.chaincatcher.com/article/2311397",
-      "summary": "ChainCatcher 消息，链上数据平台 CryptoQuant 创始人 Ki Young Ju 在 X 发文称，比特币现货和期货市场的交易笔数都出现激增，「散户回到了比特币」。他还提到，散户在熊市回归，和在牛市回归「感觉不一样」。其配图显示，比特币价格从高位回落的过程中，按交易频率衡量的散户活跃度标记，已从「较少」升至「较多」。",
-      "publish_time_ts": 1796776565,
-      "guid": "5457484a2a084a3415e1a3902fa98290fdbd405a8ca838430fb6b6dfbe9c6e74"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "方程式新闻创始人 Vida：盈亏平衡点降至约 3.83 万美元，披露 BTC 看跌期权交易",
-      "url": "https://www.chaincatcher.com/article/2311396",
-      "summary": "ChainCatcher 消息，方程式新闻创始人 Vida 于个人频道表示，自己目前已盈亏平衡，在本轮 BTC 下跌中获利不多。BTC 约为 5.2 万美元时，Vida 卖出 100 枚 BTC 看跌期权；BTC 跌至约 4.6 万美元时，又卖出 130 枚 BTC 看跌期权，将盈亏平衡点降至约 3.83 万美元。\n\nBTC 跌至 4 万美元时，期权隐含波动率上升，Deribit 保证金率最高约为",
-      "publish_time_ts": 1796776491,
-      "guid": "35459a8e5e11f09231409bc9293a30d08f009fe8aaad80f0ff3e739ac347578d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "前 OpenAI 首席运营官正为其新公司 Exponential Technologies 洽谈约 3 亿美元融资",
-      "url": "https://www.chaincatcher.com/article/2311395",
-      "summary": "ChainCatcher 消息，据彭博社报道，知情人士透露，前 OpenAI 首席运营官 Brad Lightcap 正在为其新公司 Exponential Technologies Inc. 洽谈约 3 亿美元的融资，估值约为 13 亿美元。本轮融资预计将由 OpenAI 的主要投资方 Thrive Capital 领投，OpenAI 的创业基金和 Iconiq 也计划参与。\n\nExponent",
-      "publish_time_ts": 1796776257,
-      "guid": "2b8023fdf0b4e225c45a33a7838352e6a5924bcb0b27a30e4b22331bc151cba7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：1.7716 亿美元比特币转入某地址，来源为 FalconX",
-      "url": "https://www.chaincatcher.com/article/2311394",
-      "summary": "ChainCatcher 消息，据 Onchain Lens 监测，某地址刚从 FalconX 收到 3,738 枚比特币，价值 1.7716 亿美元。该交易疑似为大规模场外累积。",
-      "publish_time_ts": 1796776008,
-      "guid": "14a84dd0031dab895979f6e0e2c62d243b3fb71bd365729e31eaea9e1fcf0ee4"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "CIA 与 AI 实验室共享绝密情报，引发安全担忧",
-      "url": "https://www.chaincatcher.com/article/2311393",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，有报告显示美国中央情报局（CIA）正在与人工智能实验室共享绝密情报。此举引发外界对敏感数据流向私营 AI 企业的关注。报道指出，相关合作涉及将高度机密的情报信息提供给 AI 研究机构，用于模型训练或分析用途。目前尚不清楚具体涉及哪些实验室以及共享数据的范围。该动向出现在各国政府日益寻求借助 AI 能力处理情报分析的背景下，同时也加剧",
-      "publish_time_ts": 1796775941,
-      "guid": "9df226bf3dc83f5180ccf7356b919c26b10ada73e82a7b9fae0da9d93495235f"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "英国央行与 FCA 批准 USDC 和 EURC 作为数字证券沙盒结算资产",
-      "url": "https://www.chaincatcher.com/article/2311392",
-      "summary": "ChainCatcher 消息，据 Circle 官方博客公告，英国央行与金融行为监管局（FCA）已批准数字证券沙盒（Digital Securities Sandbox）参与者将 USDC 和 EURC 用作结算资产。相关批准将根据各参与者提出的具体用例逐案评估，并非一揽子授权。该消息发布于英国“代币化路线图”（Tokenisation Roadmap）公布之后。路线图整合了 18 项举措，并设",
-      "publish_time_ts": 1796775900,
-      "guid": "71437e9c2217bf7884d020f8be921ca3dcc72ec6e0693c62cb63bc55ecf7f7a7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：沉睡 15.6 年的 500 枚 BTC 地址被激活",
-      "url": "https://www.chaincatcher.com/article/2311391",
-      "summary": "ChainCatcher 消息，Whale Alert 数据显示，一个持有 500 枚 BTC 的沉睡地址在沉寂 15.6 年后被激活。该批 BTC 当前价值约 2371.7 万美元。Whale Alert 称，这批 BTC 在 2011 年时价值约 4105 美元。",
-      "publish_time_ts": 1796775642,
-      "guid": "327801e99e16c332298f7aaab7cdc89b7fd8ba55d30b8933dc5eb981955f58c3"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "以太坊基金会进入战争模式，支持 2027 年 Q1 发布 Hegotá",
-      "url": "https://www.chaincatcher.com/article/2311390",
-      "summary": "ChainCatcher 消息，以太坊基金会发文表示，近期密码分析及前沿 AI 能力进展大幅提高了以太坊实现后量子与后 AI 安全的紧迫性。在以太坊主网实现后量子之前，基金会已进入“战争模式”，全体人员无论角色都将把相关工作作为首要任务，即使因此放缓其他路线图和内部计划。路线图方面，基金会支持在 2027 年第一季度于主网发布 Hegotá 升级，以在执行层为用户提供完整的协议内后量子与后 AI ",
-      "publish_time_ts": 1796775480,
-      "guid": "13cd9a0467efa413ff00c94c178f26512198f9e90ec6d5aa31e467b4915893f1"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "微软总裁：AI 智能体让个人具备国家级能力",
-      "url": "https://www.chaincatcher.com/article/2311389",
-      "summary": "ChainCatcher 消息，微软总裁 Brad Smith 在接受 Yahoo Finance 采访时表示，AI 智能体正在将国家层级的能力交到个人手中。Smith 还表示，微软希望政府在最先进的 AI 模型发布前对其进行测试。",
-      "publish_time_ts": 1796775438,
-      "guid": "6b81156d11891a6f8744e4778f70a7fbb24bde3781b3698f4831577cbd6787e5"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "日经 225 低开 0.8%，报 59556.19 点",
-      "url": "https://www.chaincatcher.com/article/2311388",
-      "summary": "ChainCatcher 消息，据 RootData 行情数据，日经 225 开盘报 59556.19 点，较前收盘 60012.33 点下跌 0.8%。",
-      "publish_time_ts": 1796775354,
-      "guid": "e151b1a573b5a502e4ccef2d7471eb84675bfa3101545d1d28b72e402b512d1e"
-    },
-    {
-      "source_name": "PANews",
-      "title": "以太坊基金会将后量子及后AI工作列为最高优先事项，支持2027年Q1实施Hegotá升级",
-      "url": "https://www.panewslab.com/zh/articles/01a25827-c3ab-7164-8367-e6e8a62158f8",
-      "summary": "PANews 12月9日消息，以太坊基金会（EF）发文表示，由于近期密码分析及前沿AI能力的进展大幅增加了以太坊实现后量子与后AI（PQAI）安全的紧迫性，以太坊基金会（EF）已进入“战争模式”。在以太坊主网实现后量子之前，EF全体人员无论角色，都将把PQAI相关工作作为首要任务，即使牺牲其他路线图和内部计划的进展。 路线图显示，EF支持在2027年第一季度于主网发布Hegotá升级，这将在执行层",
-      "publish_time_ts": 1796775330,
-      "guid": "dcec9867a6a11e6a72ba26a5ef0c04d443cb52904d633d93f19f13c16a291f16"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美股三大股指集体收涨，加密概念股涨跌不一",
-      "url": "https://www.chaincatcher.com/article/2311387",
-      "summary": "ChainCatcher 消息，12 月 9 日，美股三大股指集体收涨。纳指收涨 0.9%，标普 500 收涨近 0.5%，道指收涨超 0.6%。SpaceX（SPCX）涨 5.4%。存储方面，希捷（STX）涨超 0.8%，西部数据（WDC）跌 0.1%，闪迪（SNDK）跌近 1.4%。光通信方面，Lumentum（LITE）涨近 0.9%，应用光电（AAOI）跌超 0.6%，Ciena（CIEN",
-      "publish_time_ts": 1796775080,
-      "guid": "364e8c80a31ec4ef654cb2dad096affcee8e8b4aa1f7ec0f9321fe140e8fdcd5"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Anthropic 禁止使用 Claude 开发密码破解技术",
-      "url": "https://www.chaincatcher.com/article/2311386",
-      "summary": "ChainCatcher 消息，Anthropic 宣布禁止用户利用 Claude AI 模型开发新的或改进现有的密码破解方法，并扩大网络安全防护措施，以防止相关模型被用于破解广泛使用的加密算法。Anthropic 表示，此举旨在应对先进 AI 模型数学推理能力快速提升带来的潜在安全风险。相关限制已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 模型上生效，适用于",
-      "publish_time_ts": 1796774867,
-      "guid": "a444780d61c68f0f765a682067c740e794490ed368e18e73bce2ab3eb4c56376"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Anthropic CEO：欢迎州级 AI 安全法案",
-      "url": "https://www.chaincatcher.com/article/2311385",
-      "summary": "ChainCatcher 消息，Anthropic 首席执行官 Dario Amodei 表示，公司欢迎新的州级 AI 安全法案，并计划在未来几周直接与立法者沟通相关法案。",
-      "publish_time_ts": 1796774779,
-      "guid": "e6e76167ef36ef1fac2c698ac97a26c98d0a1bb2766ab9e1e61d3f79921740d7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "韩国 KOSPI 综合低开 1.6%，报 5241.31 点",
-      "url": "https://www.chaincatcher.com/article/2311384",
-      "summary": "ChainCatcher 消息，据 RootData 行情数据，韩国 KOSPI 综合开盘报 5241.31 点，较前收盘 5328.41 点下跌 1.6%。",
-      "publish_time_ts": 1796774572,
-      "guid": "0ad132a04365b24c278fe6a0f495ff7c26652d80b40ab55c8284471052419301"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,561.93 万美元，比买盘多 571.66 万美元",
-      "url": "https://www.chaincatcher.com/article/2311383",
-      "summary": "ChainCatcher 消息，据盘口情报平台 Liquid247.xyz 监测，BTC 现价 47,387 美元。当前最厚的是 Binance 永续：卖盘 2,561.93 万美元，买盘 1,990.28 万美元，卖盘多出 571.66 万美元。 Binance 现货、Coinbase 现货卖盘也厚于买盘，但规模远小于永续。如果突然出现大额买卖，盘口更薄的交易所会先被带动，价格波动也会更明显。",
-      "publish_time_ts": 1796774542,
-      "guid": "f7501f054d15dc506b59e2de118361b144fdde8e516117a86857b050a63086d5"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "早报｜以太坊过去 24 小时下跌 1%；Paxos 为 USDG 和代币化黄金推出自有跨链桥",
-      "url": "https://www.chaincatcher.com/article/2311382",
-      "summary": "12 月 8 日 市场重要事件一览",
-      "publish_time_ts": 1796774410,
-      "guid": "9febeb42068958e7acef5ff0287c02de93cb76a1cadc246cdffc07d248091623"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "高盛预计标普 500 未来 12 个月涨幅超 20%",
-      "url": "https://www.chaincatcher.com/article/2311381",
-      "summary": "ChainCatcher 消息，高盛预测标普 500 指数未来 12 个月涨幅将超 20%，但这一目标离不开人工智能承担主要拉动作用。高盛股票分析师在研报中估算，AI 相关投入大约贡献了当前标普 500 盈利增量的一半。这一判断和其他分析师观点一致，不少机构预计明年标普 500 盈利增长的 40% 至 50% 将来自 AI 企业，主力是英伟达、博通、美光等芯片厂商。高盛策略师对 2027 年维持适",
-      "publish_time_ts": 1796774342,
-      "guid": "b2934448df5559eedf7d41867ee83e5dc867e4a440c5dc4c5e47d1ea34995f21"
+      "title": "华尔街早报：美股V反难掩“买家罢工”，AI资金再次转向网安，英伟达五连跌撞上FOMC大考",
+      "url": "https://www.panewslab.com/zh/articles/01a25929-6f3a-72c7-b224-075dc48a7cd9",
+      "summary": "美股缩量V型反抽，道指涨0.63%，但高盛称机构陷\"买家罢工\"，风控与CTA敞口腰斩。AI资金撤离算力硬件转向网安，飞塔涨9.6%；英伟达五连跌，静待FOMC与10-Q截止日。",
+      "publish_time_ts": 1796792100,
+      "guid": "47ec0aed7518e369d50f468f674992d2a1e1e993ccae19e0b6ef5ffac4a9e52e"
     },
     {
       "source_name": "PANews",
@@ -755,427 +1595,11 @@
     },
     {
       "source_name": "PANews",
-      "title": "Anthropic正式禁止用户利用Claude开发或改进密码破解方法",
-      "url": "https://www.panewslab.com/zh/articles/01a25814-23d1-73e5-9a23-9c70a2012525",
-      "summary": "PANews 12月9日消息，Anthropic(ANT.O)在官网宣布，鉴于先进AI模型的数学能力正在加速提升，公司正式更新使用政策，即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。相关限制涵盖现行标准加密算法、后量子加密算法及安全通信协议，适用于所有客户，包括参与网络安全验证计划的用户。目前，新防护措施已在Claude Opus",
-      "publish_time_ts": 1796774044,
-      "guid": "dbe4f70c83bf98eeeabd971e940e390c7b4a06c3b01338c9a27ba631bddead34"
-    },
-    {
-      "source_name": "PANews",
-      "title": "美SEC或最早于年底假期期间发布加密借贷策略初步监管指引",
-      "url": "https://www.panewslab.com/zh/articles/01a2580b-faf6-732d-aeee-4876995706a8",
-      "summary": "PANews 12月9日消息，据加密记者Eleanor Terrett报道，美SEC高级特别顾问Andy Schoeffler在Blockchain Association政策峰会上称，SEC工作人员可能“最快在年底假期期间”发布加密借贷策略的初步监管指引。这一表态是在行业与该机构就加密资产金库（crypto vaults）的监管待遇进行数月沟通之后作出的。",
-      "publish_time_ts": 1796773509,
-      "guid": "5ac1a689b9474291f61117da2b6db6076f4fe29e036000b12539283dfa71408e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "纳指期货跌 0.5%，Anthropic 盘后跌超 2%",
-      "url": "https://www.chaincatcher.com/article/2311380",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，纳指期货下跌 0.5%，Anthropic (ANT.O) 盘后跌幅超过 2%。",
-      "publish_time_ts": 1796773239,
-      "guid": "e8a279efe0d25c888742aa624c03e5e56d726fa5e7168fb9fff9e5f841f2be54"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "三星电子拟以约 145 亿美元收购 Modexus Solutions",
-      "url": "https://www.chaincatcher.com/article/2311379",
-      "summary": "ChainCatcher 消息，三星电子已达成协议，拟以约 145 亿美元现金收购 Modexus Solutions。",
-      "publish_time_ts": 1796772942,
-      "guid": "bf96c6b168740260d851fbbaf5a77d16cb3a29508380b0848e390eab65f14ad5"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数字信用协议 Saturn 推出 STRN，TGE 定于 12 月 9 日",
-      "url": "https://www.chaincatcher.com/article/2311378",
-      "summary": "ChainCatcher 消息，数字信用协议 Saturn 宣布推出代币 STRN，并将代币生成事件（TGE）安排在 2026 年 12 月 9 日。Saturn 表示，项目围绕数字信用与数字货币构建储蓄和借贷服务，STRN 面向社区。",
-      "publish_time_ts": 1796771026,
-      "guid": "cd8a02bdae95eb4a238e065a625cebce8a64b85da7eb98553056519ce0271dc7"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Keeta Network 计划于 12 月底实施后量子密码学",
-      "url": "https://www.chaincatcher.com/article/2311377",
-      "summary": "ChainCatcher 消息，Keeta Network 正在推进后量子密码学部署，目标是在 12 月底前完成实施。该安排自 Keeta Network 原始白皮书发布时已纳入计划。",
-      "publish_time_ts": 1796770888,
-      "guid": "d782a69a627b1ead94903d978c31a5eaadf3189353145cc5243c552147e9a4a3"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Coinbase 将于 2027 年 1 月 7 日暂停五资产交易",
-      "url": "https://www.chaincatcher.com/article/2311376",
-      "summary": "ChainCatcher 消息，Coinbase Assets 表示，平台会定期监测所上线资产是否符合上币标准。根据近期审查结果，Coinbase 将于 2027 年 1 月 7 日美国东部时间下午 2 时左右，暂停 Goldfinch（GFI）、Aergo（AERGO）、Voxies（VOXEL）、00 Token（00）以及 Inverse Finance（INV）的交易。上述交易暂停将覆盖 ",
-      "publish_time_ts": 1796770463,
-      "guid": "e7b3841052eb3526bab44f7c4bb8b372636a89031ad9232dd683c5712c44bd5d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Ankr 将停止 ETH、BNB 等资产的流动性质押",
-      "url": "https://www.chaincatcher.com/article/2311375",
-      "summary": "ChainCatcher 消息，Ankr 将逐步停止 ETH、BNB、GNO、FTM、POL、AVAX、DOT 和 ANKR 的流动性质押服务。12 月 10 日起停止接受质押；用户可在 2027 年 2 月 10 日前自行提取资产。此后仍可提取，但需联系 Ankr 客服协助。持有 ankrPOL、ankrAVAX 或 ankrDOT 的用户，提取安排将另行公布。ankrFLOW 不受此次调整影响",
-      "publish_time_ts": 1796770397,
-      "guid": "fd37abcb8bfa6ded4c68fc452a833057b8b5d688c71a51883e381dcda2480a5c"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "两枚稀有 100 BTC Casascius 金条被兑换，含近 940 万美元比特币",
-      "url": "https://www.chaincatcher.com/article/2311374",
-      "summary": "ChainCatcher 消息，据市场消息，两枚稀有 100 BTC Casascius 金条本月被兑换，含近 940 万美元比特币。",
-      "publish_time_ts": 1796769227,
-      "guid": "ff5a4f8e06dd7fe08a44af25c64055a22412192036a73219961592dccad83bde"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "GameStop 第三季度末已出售所持有比特币，所得 3.287 亿美元",
-      "url": "https://www.chaincatcher.com/article/2311373",
-      "summary": "ChainCatcher 消息，游戏零售商 GameStop 在最新财报中披露，截至第三季度末其资产负债表上的比特币持仓已归零，公司已将此前购入的比特币全部处置。GameStop 曾于 2025 年早些时候宣布将比特币纳入公司储备资产，并完成多笔购入。该季度财报同时显示，GameStop 第三季度营收约为 8.21 亿美元，低于上年同期水平，净利润亦出现下滑。公司在报告中未说明减持比特币的具体时间",
-      "publish_time_ts": 1796768889,
-      "guid": "918b5124a06a85eec43f7f8e4acee08048c33703afa1da3ad7bd85b53cc9b0b2"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Mizuho：比特币抗量子迁移最快或于 2027 年二季度末完成",
-      "url": "https://www.chaincatcher.com/article/2311372",
-      "summary": "ChainCatcher 消息，Mizuho 援引 Strategy 管理层观点称，紧急情况下抗量子机制或在数周内达成共识，但交易所、钱包和硬件迁移最快需至 2027 年第二季度末。",
-      "publish_time_ts": 1796768502,
-      "guid": "6b25c17e9d51a8711dc871b3c0f2ec6661d2b2404ce7a1d3bd6106cb93d52341"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "ARK Invest 旗下 ARKK 买入 61,024 股 SpaceX",
-      "url": "https://www.chaincatcher.com/article/2311371",
-      "summary": "ChainCatcher 消息，追踪账号 ArkkDaily 称，ARK Invest 旗下旗舰 ETF ARKK 买入 61,024 股 SpaceX。",
-      "publish_time_ts": 1796767902,
-      "guid": "74554538b6a01912ae84efda6137df8b8375e3e855295f3008d41b44f230a5da"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "法院驳回医疗科技公司追回 100 万 USDC 转账失误款项的请求，Circle 胜诉",
-      "url": "https://www.chaincatcher.com/article/2311370",
-      "summary": "ChainCatcher 消息，据 The Block 报道，美国一地方法院驳回了医疗科技公司对 Circle 的索赔请求。该公司此前因输入错误，将约 100 万枚 USDC 转至无法访问的钱包地址，随后起诉 Circle 要求协助追回。法院认为，Circle 在此事中并无义务返还或冻结相关资产，用户的转账操作由其自行承担风险。判决指出，USDC 转账一旦在链上完成即不可逆转，Circle 作为发",
-      "publish_time_ts": 1796767858,
-      "guid": "c3a236f314f9f969814391434131149439bc11f1f6edad9062bbb2b903b7f154"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Wealthsimple 选择 Tempo 发行加元稳定币",
-      "url": "https://www.chaincatcher.com/article/2311369",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，加拿大金融科技公司 Wealthsimple 已选择由 Stripe 与 Paradigm 支持的 Tempo 网络发行其加元稳定币。----",
-      "publish_time_ts": 1796767265,
-      "guid": "83cfee1bf9523cb2794146e93e4c6fde5a3710a900ab1f9d53c31094e3b00116"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Cloudflare CEO 称攻破比特币无需量子计算机，遭业内人士批评",
-      "url": "https://www.chaincatcher.com/article/2311368",
-      "summary": "ChainCatcher 消息，12 月 8 日，Cloudflare 首席执行官 Matthew Prince 转发 X 用户 Sami Ferahi 批评比特币投资者低估量子计算风险的帖子，并评论称攻破比特币的密码学「甚至不需要量子计算机」，但未给出进一步技术说明。两人的帖子随后均被平台添加社区注释：Prince 帖子下的注释指出，没有公开证据证实针对比特币所用特定数学曲线的实际攻击；Fera",
-      "publish_time_ts": 1796767248,
-      "guid": "21f31ca339b8ef61a563359b71623af9f26f598bffa9bfee12d78a21a403712e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "惠誉评级：AI 资本支出增长惠及半导体和 IT 硬件",
-      "url": "https://www.chaincatcher.com/article/2311367",
-      "summary": "ChainCatcher 消息，惠誉评级表示，人工智能资本支出的增长将惠及半导体和 IT 硬件行业。",
-      "publish_time_ts": 1796766879,
-      "guid": "4872a902e73d686a602b5e0f39175a6cc0e80d0b7ddbd1e492fc81cca0608887"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美国五州官员呼吁推迟 Anthropic 纳入股指",
-      "url": "https://www.chaincatcher.com/article/2311366",
-      "summary": "ChainCatcher 消息，美国马里兰州、马萨诸塞州等五州财政官员敦促富时罗素和纳斯达克重新审查新股纳入指数规则，延长上市观察期。官员们警告此举可能导致指数基金在市场未充分评估前买入高波动性股票，危及投资。Anthropic 预计将于本周五收盘后纳入富时罗素指数，一周后纳入纳斯达克 100 指数。",
-      "publish_time_ts": 1796765920,
-      "guid": "64bf7e90d2ce6b5d1a500ccdacb036c627736085315b897ff0fa15c037ab3a5a"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Figure Markets 发行 1.92 亿美元债券，以代币化汽车贷款为支撑",
-      "url": "https://www.chaincatcher.com/article/2311365",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，Figure Markets 发行了一支规模 1.92 亿美元的债券，该债券以代币化汽车贷款为底层资产支撑。此举将传统资产证券化流程与链上资产结构相结合，底层资产为经过代币化处理的汽车贷款组合。Figure Markets 是 Figure Technology Solutions 旗下的数字资产交易平台，此前已在房屋净值信贷等资产",
-      "publish_time_ts": 1796765818,
-      "guid": "8abb4230bc128eee114cf6bd8eeca6f677be82abbb18e6088b19eab61095e94b"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Canton 网络将于 12 月 19 日进行后量子签名升级",
-      "url": "https://www.chaincatcher.com/article/2311364",
-      "summary": "ChainCatcher 消息，Canton Network 宣布将于 12 月 19 日进行升级，为其签名方案引入后量子（post-quantum）能力。此次升级的核心是替换或增强现有签名机制，以应对量子计算对现有公钥密码体系的潜在威胁。该升级定于 12 月 19 日实施，节点运营方需在截止时间前完成相应准备。后量子签名方案旨在使网络的交易授权在量子计算机具备实际攻击能力之前获得抗量子攻击的密码",
-      "publish_time_ts": 1796765126,
-      "guid": "d95d578baafe53b4649904e0376fae14429efc3249054c45c3f2cd735a58514c"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：监测到 3,500 万 USDT 转出 Binance",
-      "url": "https://www.chaincatcher.com/article/2311363",
-      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，12 月 09 日 05:23 监测到 3,500 万 USDT 从 Binance 转出至未知钱包。",
-      "publish_time_ts": 1796765044,
-      "guid": "6f078a0b9f7fc7741072fa6496e27b11f1ffda7c7f6817d85686d5e5a0be5a51"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Nexo 拟在年底前收购两家加密交易平台",
-      "url": "https://www.chaincatcher.com/article/2311362",
-      "summary": "ChainCatcher 消息，加密借贷机构 Nexo 正寻求在年底前收购两家加密交易平台，目标为拥有现有用户和基础设施的业务。",
-      "publish_time_ts": 1796764962,
-      "guid": "fb5f52eecb6ee6c0d8d45222a42867f60c9b0f9f16ba2fbb645226d9941cde76"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Broadridge 将普通股代币化：成首家标普 500 公司",
-      "url": "https://www.chaincatcher.com/article/2311361",
-      "summary": "ChainCatcher 消息，据 The Block 报道，Broadridge 宣布已成为首家将自身普通股代币化的标普 500 指数成分公司，启动试点项目允许符合条件的员工将现有持股转换为代币，并计划逐步向全体登记股东开放。该发行人发起的代币按 1:1 比例对应登记股份发行，Broadridge 仍为官方股东名册记录方，并在链上保留股东的治理与投票权。Broadridge 是一家总部位于纽约的",
-      "publish_time_ts": 1796764376,
-      "guid": "2f9ba1ac4b5dbf7d61ed6c052d70ef474a322f825cb44bbcdf8bf26a20c5f874"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美股三大指数全线上涨，道指涨 318 点",
-      "url": "https://www.chaincatcher.com/article/2311360",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，道琼斯指数 12 月 8 日收盘上涨 318.01 点，涨幅 0.63%，报 50,738.62 点；标普 500 指数收盘上涨 34.43 点，涨幅 0.48%，报 7,256.97 点；纳斯达克综合指数收盘上涨 200.07 点，涨幅 0.84%，报 24,026.1 点。",
-      "publish_time_ts": 1796764060,
-      "guid": "11d954c619a8dae539068180cd01d46e795c3c79e26e28abebd9b9f3ef53da07"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美股量子计算概念股走势分化",
-      "url": "https://www.chaincatcher.com/article/2311359",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，美股量子计算概念股走势分化，昆腾收涨 7%，IBM 涨 6.7%，Quantum X Labs 跌 29%，SEALSQ 跌 21%。",
-      "publish_time_ts": 1796763947,
-      "guid": "959ff9300ac4a32a5a6e6f30a71bb29de62cc74f5b5d80dc2bc96e58e9ebf20e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "SpaceX 逾千亿美元股票即将解禁，抛售规模或有限",
-      "url": "https://www.chaincatcher.com/article/2311358",
-      "summary": "ChainCatcher 消息，SpaceX 将于美东时间周二美股收盘后迎来最多 7.976 亿股股票解禁，按周一收盘价计算，价值约 1,022 亿美元。瑞穗证券分析师指出，解禁规模并不等同于实际抛售规模。SpaceX 股价略高于 135 美元的 IPO 发行价，低迷股价可能削弱股东套现意愿，但员工资金需求及机构调仓仍可能带来额外抛售压力。",
-      "publish_time_ts": 1796763282,
-      "guid": "98e26883a32fe694df2e7d4f73a55c0f2251ec4ad35c214e6e9a422adf673498"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "——",
-      "url": "https://www.chaincatcher.com/article/2311357",
-      "summary": "ChainCatcher 消息，——",
-      "publish_time_ts": 1796763084,
-      "guid": "2777aa122abff2d7747a2976a05d6bec04d9617b0dcd3eee9eb6e54e9758824c"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美元指数上涨 0.1% 收于 104.744",
-      "url": "https://www.chaincatcher.com/article/2311356",
-      "summary": "ChainCatcher 消息，衡量美元对六种主要货币的美元指数上涨 0.1%，在汇市尾市收于 104.744。1 欧元兑换 1.0864 美元，1 英镑兑换 1.301 美元，1 美元兑换 160.8 日元，0.8556 瑞士法郎，1.4248 加元，10.3468 瑞典克朗。",
-      "publish_time_ts": 1796762920,
-      "guid": "2a43001401bc3a8ad807b725e744ec67a8eb02f929638f2245b584f2925cc234"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：约 3.38 亿美元加密资产流入 BlackRock 旗下 ETF 钱包，涉及 7071.733 枚 BTC 和 753.465 枚 ETH",
-      "url": "https://www.chaincatcher.com/article/2311355",
-      "summary": "ChainCatcher 消息，据 Onchain Lens 监测，过去一小时，BlackRock 旗下 ETF 钱包收到价值约 3.38 亿美元的加密资产，包括 7071.733 枚 BTC，价值约 3.37 亿美元；以及 753.465 枚 ETH，价值约 108 万美元。",
-      "publish_time_ts": 1796762808,
-      "guid": "c9208485ad174678ccedd1a1139e13069862dc7fb511b41f33d418810f0a34f9"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "AI 智能体公司 Concept 完成 1800 万美元种子轮融资",
-      "url": "https://www.chaincatcher.com/article/2311354",
-      "summary": "ChainCatcher 消息，Concept 完成 1,800 万美元种子轮融资，由 Andreessen Horowitz 领投，并推出面向企业工作的 AI 智能体 Operator。",
-      "publish_time_ts": 1796762141,
-      "guid": "005174c19419ebb2b2f3b6aec429a02e6f615f430b7169e5ba23814a435e1b73"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美国召集会议保障中东能源供应",
-      "url": "https://www.chaincatcher.com/article/2311352",
-      "summary": "ChainCatcher 消息，美国邀请石油贸易商、波斯湾产油国及全球航运企业赴伦敦参加会议，商讨增加受伊朗战争影响的中东能源运输量。会议由美国中央司令部主办，将于周三至周四举行。波斯湾石油出口接近战前水平，但油轮遇袭事件威胁运输路线，美国燃料价格仍处历史高位。",
-      "publish_time_ts": 1796761902,
-      "guid": "8a00ca4d9a1e3e96d302b510f324fc311a6842f1e1d7350400c7d0e9360e6d1f"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：SAPIEN 24 小时跌超 15%，ENA 涨超 10%",
-      "url": "https://www.chaincatcher.com/article/2311351",
-      "summary": "ChainCatcher 消息，据币安现货数据显示，市场出现大幅波动。SAPIEN 24 小时跌幅 15.25%，PROVE 跌幅 13.64%，NIL 跌幅 5.05%，并出现“冲高回落”状态。另一方面，ENA 24 小时涨幅 10.1%，并在过去 2 小时内小幅上涨，SPCXB、IBMB 和 PHA 也分别触及今日新高，涨幅为 5.55%、6.55% 和 6.37%。此外，ZRO 出现“探底回",
-      "publish_time_ts": 1796761815,
-      "guid": "63812d8236fdd16671cd3b22de0cf527e623533c911c692316d781eba3797565"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "苹果计划 2027 年推出 AI 机器人",
-      "url": "https://www.chaincatcher.com/article/2311350",
-      "summary": "ChainCatcher 消息，知情人士透露，苹果正力争在 2027 年底前推出配备机械臂的 HomeView 智能家居设备，并考虑最早于明年 6 月的全球开发者大会上预览该产品。苹果已在操作系统开发和消除机械臂运转噪音方面取得进展，测试中的设备配备约 9 英寸屏幕，底座支持 360 度旋转。该产品的潜在售价为数百至 1,000 美元。",
-      "publish_time_ts": 1796761543,
-      "guid": "29263f150a5a85d7eb2a02b9e6106edc62e16321fe2908c7e9f8fc411146832e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "苹果计划明年推出 AI 桌面机器人",
-      "url": "https://www.chaincatcher.com/article/2311349",
-      "summary": "ChainCatcher 消息，市场消息称苹果 (AAPL.O) 正在推动于明年推出其人工智能桌面机器人。",
-      "publish_time_ts": 1796761000,
-      "guid": "98165d465dff2e1e75c646677e3f5e8388f70d5ce6c97f88deaa62c477e32487"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Jordi Visser 称比特币与加密资产是量子时代的制高点",
-      "url": "https://www.chaincatcher.com/article/2311348",
-      "summary": "ChainCatcher 消息，宏观投资者 Jordi Visser 在 Bitcoin Magazine 的视频访谈中表示，比特币与加密资产是“量子时代的制高点”（the quantum high ground），并将其视为应对技术加速与宏观环境变化的配置方向。Visser 长期关注人工智能、技术创新与宏观流动性之间的关系，此次访谈围绕量子计算进展、货币体系演变与比特币的定位展开。他认为，随着计",
-      "publish_time_ts": 1796760985,
-      "guid": "527f05d5dcc55a61ff53936c42d03b5af577045211632a5ceff30aa27eac9543"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Unlock DAO 治理攻击者窃取八个钱包中的 USDC",
-      "url": "https://www.chaincatcher.com/article/2311347",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，Unlock Protocol 旗下 Unlock DAO 遭遇治理攻击，攻击者通过接管 DAO 治理结构，从八个钱包中转移走 USDC。此次事件被归类为治理层面的攻击，而非智能合约漏洞利用，攻击者取得治理控制权后执行了资金转移操作。Unlock Protocol 是面向会员制与订阅场景的开源链上协议，允许创作者和社区发行可转让的会",
-      "publish_time_ts": 1796760928,
-      "guid": "4ddacf79a6bb6cd4eeeca0c84f3ad1588c4c75637fa4a6bbe89a1518604a998c"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "6200 万美元加密欺诈主谋 Krstic 认罪，最高面临 20 年监禁",
-      "url": "https://www.chaincatcher.com/article/2311346",
-      "summary": "ChainCatcher 消息，据 The Block 报道，6200 万美元国际加密与二元期权欺诈案的主谋 Kristijan Krstic 于周二对共谋实施电信欺诈认罪。据美国检察官办公室发布的新闻稿，Krstic 及其同伙运营了 20 多个欺诈性投资平台，在与投资者视频通话时甚至佩戴假发等伪装。他将面临最高 20 年联邦监禁，并已同意被没收加密货币、遍布欧洲的豪宅、跑车以及数十块高端手表。",
-      "publish_time_ts": 1796759935,
-      "guid": "4d36e1a31f8e1aa965dbf4720293b5c5a5e01cc239b259680287cd73b2f9100f"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "SpaceX 涨幅扩大至 5%",
-      "url": "https://www.chaincatcher.com/article/2311345",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，SpaceX 涨幅扩大至 5%。",
-      "publish_time_ts": 1796759440,
-      "guid": "7a0cb1e7f5f643c24d468033ec1ba981914c7000488f240531691db75ad807fa"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "马斯克：中国太阳能产能远超美国",
-      "url": "https://www.chaincatcher.com/article/2311344",
-      "summary": "ChainCatcher 消息，马斯克表示，中国在太阳能领域的产能远超美国，美国需要在多个领域加大投入。特斯拉和 SpaceX 正朝着每年 100 吉瓦的产能目标迈进，而中国的年产能约为 1,500 吉瓦。",
-      "publish_time_ts": 1796759079,
-      "guid": "2a20940037ec2a3d17aaf599edbea21ed20079ffc0fbe98dfc049241e719362b"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Ethena：计划 2027 年第一季度推出机构 USDT 贷款业务，XAUT 将成黄金基差交易唯一抵押品",
-      "url": "https://www.chaincatcher.com/article/2311343",
-      "summary": "ChainCatcher 消息，Ethena 计划于 2027 年第一季度推出面向机构的超额抵押 USDT 贷款业务，贷款将由比特币、以太坊、Tether Gold（XAUT）及固定收益类现实世界资产支持。Tether Gold 将成为支持 USDe 的黄金基差交易的唯一抵押品。Ethena 表示，其是全球最大的 USDT 持有者之一，也是链上信贷市场最大的 USDT 存款方，并计划在未来数月进一",
-      "publish_time_ts": 1796758667,
-      "guid": "fb7595014d64fd764fba081e9de3b38ea74599c8bc3f35fa2f078fa284f226eb"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "---",
-      "url": "https://www.chaincatcher.com/article/2311342",
-      "summary": "ChainCatcher 消息，---",
-      "publish_time_ts": 1796757633,
-      "guid": "3550b8b70cf94dbfde75f656fe388851c34f9b521fd208cea326888b4448374d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "French Hill：敦促下一届国会跨党派推动加密市场结构法案",
-      "url": "https://www.chaincatcher.com/article/2311341",
-      "summary": "ChainCatcher 消息，Fox Business 加密记者在 X 平台发文表示，即将卸任的众议院金融服务委员会主席 French Hill 认为，下一届国会应跨党派推动加密市场结构法案。他表示，CFTC 和 SEC 的创新豁免具有临时性，受解释和诉讼影响，也存在定义方面的疑虑；他将敦促委员会下一任主席推动法案通过，为创新者和市场参与者提供确定性和长期稳定性。",
-      "publish_time_ts": 1796757166,
-      "guid": "64679730ef08f04038a09c1de0773256205d82f4f9e36fa103c64951ea75753d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Solana：11 月稳定币转账占比升至 27%",
-      "url": "https://www.chaincatcher.com/article/2311340",
-      "summary": "ChainCatcher 消息，Solana 表示，11 月超过四分之一的稳定币转账发生在 Solana 网络，占比为 27%，高于一年前的 16%。",
-      "publish_time_ts": 1796757162,
-      "guid": "b92db659ff826cf11bcb4cb8e1e6d8dd995a6e6e01a8e013c3e5e1e582de3e0e"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美 SEC 官员称 DeFi 借贷池应关注实际控制人",
-      "url": "https://www.chaincatcher.com/article/2311339",
-      "summary": "ChainCatcher 消息，据 The Defiant 报道，美国证券交易委员会（SEC）官员表示，在评估去中心化金融借贷池时，监管重点应放在“谁实际控制”这些借贷池上。该官员指出，DeFi 借贷池即便以去中心化形式运行，仍可能存在对关键参数和资金流向具有实际影响力的主体。该表态出现在 SEC 对 DeFi 领域监管框架持续讨论的背景下。此前 SEC 已就多家 DeFi 相关项目采取执法行动，",
-      "publish_time_ts": 1796757030,
-      "guid": "125515a877b1e4eeb0b0de75715b593bec8113a6a9102b78884cbd224c4151d1"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：Base 上 Coinbase 代币化股票 DEX 交易量 90 天增至超 12 亿美元",
-      "url": "https://www.chaincatcher.com/article/2311338",
-      "summary": "ChainCatcher 消息，据 Token Terminal 监测，过去 90 天内，Base 上由 Coinbase 发行的代币化股票的周度 DEX 交易量从约 4 亿美元增至超 12 亿美元。其中 NVDAc、SNDKc 和 MSTRc 为交易量最大的三项资产，期间各自 DEX 交易量均超过 10 亿美元。",
-      "publish_time_ts": 1796756399,
-      "guid": "f2f432c2a0f42866be535241edf6edfb1861d9600c1994ce65d75eae4391bb97"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Anza CEO：Solana 抗量子升级或早于 2027 年目标完成",
-      "url": "https://www.chaincatcher.com/article/2311337",
-      "summary": "ChainCatcher 消息，Anza CEO Brennan Watt 表示，Solana 抗量子升级的 2027 年目标期限可能较为保守。",
-      "publish_time_ts": 1796756322,
-      "guid": "da8f4619d7104f78636af2fbb836fa72842a927190dbe9717a17c9bcd1a5e143"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "英伟达：与美国政府合作",
-      "url": "https://www.chaincatcher.com/article/2311336",
-      "summary": "ChainCatcher 消息，英伟达 (NVDA.O) 表示正与美国政府和执法部门合作。",
-      "publish_time_ts": 1796756261,
-      "guid": "08869e5e1f30031b63e28135900627c1f22b16111620e7687ee1a7253877d70d"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "Ripio CEO 称本地稳定币将成下一趋势，聚焦免费通道与链上外汇",
-      "url": "https://www.chaincatcher.com/article/2311335",
-      "summary": "ChainCatcher 消息，拉丁美洲加密交易所 Ripio 首席执行官在接受 The Defiant 采访时表示，本地稳定币是下一阶段的发展方向，其应用场景将围绕免费入金通道、DeFi 以及链上外汇展开。该高管认为，与美元稳定币主导跨境结算的现状不同，面向本地货币的稳定币能够更直接地服务区域用户的日常支付与资金流转需求，并降低法币兑换环节的成本。他同时提到，免费入金通道是推动稳定币在拉美普及的",
-      "publish_time_ts": 1796754043,
-      "guid": "314217c711d08d03338529f04dc46fa334506affc2de7248db9fa46f0f569c79"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "数据：Glassnode 本轮比特币暴跌后期货未平仓量上升 9.2%",
-      "url": "https://www.chaincatcher.com/article/2311334",
-      "summary": "ChainCatcher 消息，Glassnode 数据显示，以暴跌前一周为基准，本轮比特币期货未平仓量在暴跌后约 4 天上升 9.2%，此前六次暴跌同期中位数下降 16.3%。",
-      "publish_time_ts": 1796753743,
-      "guid": "a3ed96fa4ae34c986612ed08e2dfa054569407780c8c17c724c73623c7186aa5"
-    },
-    {
-      "source_name": "ChainCatcher",
-      "title": "美股三大指数开盘小幅上涨",
-      "url": "https://www.chaincatcher.com/article/2311297",
-      "summary": "ChainCatcher 消息，据 Gate 行情数据显示，道琼斯指数 12 月 8 日开盘上涨 67.37 点，涨幅 0.13%，报 50,487.98 点；标普 500 指数开盘上涨 10.19 点，涨幅 0.14%，报 7,232.76 点；纳斯达克综合指数开盘上涨 41.7 点，涨幅 0.18%，报 23,867.73 点。",
-      "publish_time_ts": 1796740369,
-      "guid": "ed43985ca5dabfd6fd8e5a84f4f72bbc0ff8dd2b934467b0fc72bd664e141f02"
-    },
-    {
-      "source_name": "PANews",
-      "title": "芯片下南洋，谁替谁付了钱？——百年潮汕钱庄，才是东南亚芯片的大Boss",
-      "url": "https://www.panewslab.com/zh/articles/01a25527-5ff3-77ce-acc1-1f4c5f89b496",
-      "summary": "美方多起案件显示，H100、GB300绕道马来西亚进入中国，货可追、钱难查。文章拆解两盘棋：大厂用离岸美元租柔佛机房，中小买家则借南洋水房与粤东、华强北地下钱庄，以“扎数”对敲清算，钱庄因而握有定价权。",
-      "publish_time_ts": 1796724900,
-      "guid": "fd369aa38d777014323bb553f6ee15303d8a6971809243166b327220ea7821e0"
-    },
-    {
-      "source_name": "PANews",
-      "title": "Bitfinex：市场或已接近底部，但需等待杠杆出清、ETF资金流稳定后才能确认",
-      "url": "https://www.panewslab.com/zh/articles/01a2512b-1647-75ad-806d-01343624c4cb",
-      "summary": "PANews 12月7日消息，Bitfinex 最新报告中指出，比特币较周期高点回落约 67%，为 2024 年 1 月以来最低，并已跌破已实现价格（约 51,833 美元）。报告分析称，在 2018 年和 2022 年的熊市中，比特币价格曾有四到六个月的时间处于“已实现价格”下方，最终触及的低点分别比该价格低 30% 和 24%。截至 12 月 5 日的低点，比特币价格已较“已实现价格”低出 2",
-      "publish_time_ts": 1796658107,
-      "guid": "7dcb8f835afc184626667e816076db83b21b00d46c507f81a745b61baf208971"
-    },
-    {
-      "source_name": "PANews",
-      "title": "PA日报 | 以太坊基金会警告BN254曲线已不安全，建议Tornado Cash用户提取资金；比特币现货 ETF 上周净流出 17.99 亿美元，创历史第二高",
-      "url": "https://www.panewslab.com/zh/articles/01a24fbd-69e1-700c-8ae7-b9ffda356ba9",
-      "summary": "美国股市正式启动23小时交易模式；Anthropic宣布Claude多项服务故障已解决。",
-      "publish_time_ts": 1796634557,
-      "guid": "98ef3534d10df2efb57e600db864dc287a4ab494c4be90b1b95c772b55a5cff2"
-    },
-    {
-      "source_name": "PANews",
-      "title": "Robinhood Chain 为何能成为加密史上增长最快公链之一？",
-      "url": "https://www.panewslab.com/zh/articles/01a24ab6-0605-7588-ab00-02a95281569d",
-      "summary": "创始人决策质量决定上限。",
-      "publish_time_ts": 1796601600,
-      "guid": "748556c4066178fdb5ae09ed26a1ea8fd40d5f1cf9a8d93ffa042010abaa2e8f"
+      "title": "Delphi Digital 2027年展望：已低配股票并清仓加密货币，告别平庸资产，跟上“国家队”",
+      "url": "https://www.panewslab.com/zh/articles/01a25586-242c-7455-bc3a-ce95bc846caf",
+      "summary": "11月宏观体制评分跌至23，市场处于避险阶段，其已于11月1日清仓加密资产、12月1日将股票降至25%。未来数年看多国家主导投资板块、交易平台与法币贬值三大主线。",
+      "publish_time_ts": 1796731860,
+      "guid": "c32a16899f9326aca1bee41879e18f63d4e8784786fdd484f281bfb904d5a226"
     }
   ]
 }
