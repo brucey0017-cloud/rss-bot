@@ -1,0 +1,214 @@
+{
+  "run_at_utc": "2026-12-25T22:50:29.944951+00:00",
+  "window_hours": 4,
+  "items": [
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：BTC 全网合约持仓量 24h 增长 6.23%",
+      "url": "https://www.chaincatcher.com/article/2315515",
+      "summary": "ChainCatcher 消息，据 Coinglass 数据显示，BTC 全网合约持仓量在过去 24 小时增长 6.23%，当前总持仓量为 399.77 亿美元。其中 Binance 持仓量为 82.77 亿美元，OKX 持仓量为 23.09 亿美元，Bybit 持仓量为 41.02 亿美元，Gate 持仓量为 44.11 亿美元。",
+      "publish_time_ts": 1798234924,
+      "guid": "f4e530727557bac7ac294dc9f616b60ca486b7ce1b2164caae6f96667c05afca"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "马斯克：SpaceX AI 训练效率有提升空间",
+      "url": "https://www.chaincatcher.com/article/2315514",
+      "summary": "ChainCatcher 消息，SpaceX 创始人马斯克表示，公司仅需 20 天即可利用 22 万块英伟达 GB300 训练 3.6 万亿参数模型，训练数据量约 130 万亿 Token。马斯克指出，未来采用 NVFP4 量化技术，并优化 NVLink 和以太网传输效率，仍有望进一步缩短训练时间。星链团队的卫星网络通信优化技术有效解决了连接不稳定和数据包开销问题。",
+      "publish_time_ts": 1798230880,
+      "guid": "0536e04081bc2bbcc902ab8b1085dac623d1e681f2388f666c101d995bcea4bc"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：DIA 24 小时跌超 17%，多个代币出现冲高回落",
+      "url": "https://www.chaincatcher.com/article/2315513",
+      "summary": "ChainCatcher 消息，据币安现货数据显示，市场出现大幅波动。DIA 24 小时跌幅达 17.09%，STEEM 和 JTO 分别跌幅 9.25% 和 9.05%，均出现“冲高回落”状态。另一方面，LISTA、FORM 和 HOME 分别涨幅 7.77%、6.9% 和 15.17%，并出现“探底回升”状态。",
+      "publish_time_ts": 1798230617,
+      "guid": "1a5bad71ee7419263240767a9891640be37413d4df548530358f01b872bda1f5"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "马斯克：质疑 AI 研发能力",
+      "url": "https://www.chaincatcher.com/article/2315512",
+      "summary": "ChainCatcher 消息，马斯克回应对其 AI 研发能力的质疑，称如果现有超级智能公司从零开始创建 SpaceX 和特斯拉，它们是否有能力做到。他表示创立 OpenAI 是因为谷歌联合创始人拉里·佩奇对 AI 安全缺乏重视，而佩奇曾因其主张以人为本称其为物种主义者。",
+      "publish_time_ts": 1798224160,
+      "guid": "4d94edc5f7b9d61579f92c80a6ab1993b5616f90b48660ae58ee22f2ceea520c"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "马斯克：SpaceX 训练 3.6 万亿参数循环模型",
+      "url": "https://www.chaincatcher.com/article/2315511",
+      "summary": "ChainCatcher 消息，马斯克表示，SpaceX 目前正在训练参数规模达 3.6 万亿的循环模型，预计约 20 天完成训练。该模型采用 k=2 循环架构，训练数据规模约为 130 万亿 Token，使用 22 万颗 GB300 芯片进行训练。SpaceX 自主开发的 C/C++ 训练软件栈显著提升了训练效率。",
+      "publish_time_ts": 1798219001,
+      "guid": "e7d23b27a2f43edab484d2fd5d9406098f45ff6a6451a57100394cb334b1836a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "10 家上市比特币矿企已商业化约 1.5 GW AI 算力",
+      "url": "https://www.chaincatcher.com/article/2315510",
+      "summary": "ChainCatcher 消息，据 TheEnergyMag 报道，全球 10 家上市比特币矿企及数据中心托管公司已将约 1.5 GW AI 算力投入商业运营。其中，约 93% 的商业化算力来自数据中心托管业务，即客户自行提供计算设备，由矿企提供数据中心设施。\n\nCoreWeave 是目前最大的托管客户，在 Core Scientific、Applied Digital 和 Galaxy 旗下项目",
+      "publish_time_ts": 1798213785,
+      "guid": "ef7d8eca89f0c63845f39b30f8626ec1d37ec6a29fe01fd678115aec4c2aec17"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "美众议院共和党党鞭拟单独重提区块链监管法案遭质疑",
+      "url": "https://www.chaincatcher.com/article/2315509",
+      "summary": "ChainCatcher 消息，美国众议院共和党党鞭 Tom Emmer 表示，计划在下一届国会重新以独立法案形式提出《区块链监管确定性法案》（BRCA），并称未托管消费者资金的主体不应被视为资金转移商。\n\n此举遭到加密社区质疑。相关观点认为，即使 Emmer 传达的看法正确，也很难找到比他更缺乏影响力的传话人，并称 Emmer 已经无关紧要，只是一个“僵化回声”，无法为相关进展注入动力。",
+      "publish_time_ts": 1798213781,
+      "guid": "39a9f93c61eaf609ac1653d77bf907a7080127056af1ca781574ed6a217766f2"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Cosmos 创始人旗下项目 Gno.land 遭漏洞攻击，攻击者未经授权提取 100 万枚 GNOT",
+      "url": "https://www.chaincatcher.com/article/2315508",
+      "summary": "ChainCatcher 消息，Cosmos 创始人 Jae Kwon 旗下项目 Gno.land 在 X 平台发文表示，攻击者利用 wugnot 合约软件漏洞从合约储备金中提取 100 万枚 GNOT，随后将资金全部转入 CEX，此次事件导致 wugnot 储备金短缺 100 万枚 GNOT。\n\nGno.land 表示，核心团队已复现漏洞并着手修复。GovDAO 已通过 Proposal 24 ",
+      "publish_time_ts": 1798212049,
+      "guid": "1afba22a21e037a9424204a6f18ff54173c27deb2992c188e9df28f796c0aa68"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "加密财库模式年度回顾：部分退出囤币战略，头部企业转向资产收益",
+      "url": "https://www.chaincatcher.com/article/2315507",
+      "summary": "ChainCatcher 消息，据 The Block 报道，回顾加密资产财库公司（DAT）2026 年的发展，尽管上市公司全年仍在增持加密资产，但比特币、以太坊和 Solana 价格大幅下跌，加之融资环境趋紧，部分企业开始出售持仓或放弃财库战略。\n\n数据显示，截至 12 月中旬，上市公司持有约 124 万枚 BTC、792 万枚 ETH 和 1959 万枚 SOL。其中，Strategy 将 B",
+      "publish_time_ts": 1798211871,
+      "guid": "c1ca27a808f42a0d4e35ee54e48f8b1e3a70ee396448cf8f1f4671d4a7846094"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "GPT-Ada 冲击下，中国团队交出硬核答卷，通用物理智能还有多远？",
+      "url": "https://www.chaincatcher.com/article/2315506",
+      "summary": "大模型的下一个战场，已经从生成数字内容，延伸到了实体设计。",
+      "publish_time_ts": 1798210437,
+      "guid": "5a34b7fbafb80f675c7d02667ebcfae3f56f8283aceb4407e194acb52fdb5ecc"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Lido 节点运营商 Launchnodes 发生安全事件，其负责质押的 ETH 将陆续转出",
+      "url": "https://www.chaincatcher.com/article/2315505",
+      "summary": "ChainCatcher 消息，Lido 在 X 平台发文表示，在对一起基础设施入侵事件展开调查后，节点运营商 Launchnodes 已采取预防措施保护客户资产。目前没有迹象表明验证者密钥遭到访问，也没有迹象表明质押资产被罚没的风险上升。\n\n作为预防措施，Launchnodes 为 Lido 运行的以太坊验证者将全部有序停止运行并退出。其中大部分 ETH 将转移给 Lido 的其他节点运营商继续",
+      "publish_time_ts": 1798210308,
+      "guid": "99f7e0f607a829067a17f3398c82b8539b09376993a5c157518d0b320beff670"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Blockaid：Sifi 合约遭攻击，授权钱包损失约 23.5 万美元",
+      "url": "https://www.chaincatcher.com/article/2315504",
+      "summary": "ChainCatcher 消息，据 Blockaid 监测，Sifi 在 Polygon、Optimism 和 Ethereum 上正遭受攻击。攻击者利用 Sifi Diamond 合约的公开交换功能，从仍对该合约保留无限授权的钱包中转走代币。\n\n截至发文时，攻击者通过 3 笔交易从授权钱包中转走约 23.5 万美元。",
+      "publish_time_ts": 1798209780,
+      "guid": "4484b6b106e6c8c65d533b5ef17a3703416403e25ff0d9aa2139f3724b0ccdc1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：ALLO 涨超 15%，AT 涨超 20%",
+      "url": "https://www.chaincatcher.com/article/2315502",
+      "summary": "ChainCatcher 消息，据币安现货数据显示，市场出现大幅波动。ALLO 24 小时涨幅 15.02%，AT 触及今日新高，涨幅 20.04%。此外，FF 出现“冲高回落”状态，24 小时跌幅 6.04%，ADA 同样出现本周新低，跌幅 8.37%。其余代币如 BREV 和 DIA 也出现“冲高回落”状态，分别跌幅 5.8% 和 17.75%。",
+      "publish_time_ts": 1798209016,
+      "guid": "6bd5b8eab16d1927657e74ffbc76b14bb7b45682456ed66c02b4bb8cb02d26b6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "韩国拟于 2027 年下半年推动稳定币跨境交易制度化，计划修订《外汇交易法》和《特金法》",
+      "url": "https://www.chaincatcher.com/article/2315501",
+      "summary": "ChainCatcher 消息，据 EToday 报道，韩国政府计划于 2027 年下半年制定稳定币跨境交易制度化方案，将相关交易纳入《外汇交易法》管理框架，以规范通过稳定币进行的跨境汇款及贸易结算。\n\n韩国金融情报分析院（FIU）还计划配合《数字资产法》立法，修订《特定金融信息法》（特金法），新增适用于稳定币及其发行方的反洗钱规定，并调整现有虚拟资产服务商的申报要求及主要业务规范。\n\n此外，韩国",
+      "publish_time_ts": 1798208988,
+      "guid": "3a505b8d97405d58d6bd3d828be805519db0090016b97741d881718d2f26445e"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Fuel 网络 DEX o2：现货订单簿合约漏洞已修复，用户资金安全",
+      "url": "https://www.chaincatcher.com/article/2315500",
+      "summary": "ChainCatcher 消息，Fuel 网络去中心化交易平台 o2 发文表示，昨日团队发现并控制了影响 o2 现货订单簿合约的漏洞。现有熔断机制帮助限制了财务影响，损失仅限于协议自有流动性。\n\no2 称，所有用户资金安全，且已全部核对。团队随后已部署针对该漏洞的修复，并在完成额外安全检查后逐步恢复服务。\n\n目前，Turbo Instant Pro、Turbo Challenges 和 Insta",
+      "publish_time_ts": 1798208130,
+      "guid": "d99f5e79100047bdfd222c04799a6d54b6609c4beb7491818652fc49fb2958bb"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "李林家办旗下 UMX、新火集团等公司启动裁员",
+      "url": "https://www.chaincatcher.com/article/2315499",
+      "summary": "ChainCatcher 消息，据吴说区块链报道，李林家办旗下各公司，如交易所 UMX、上市公司新火集团等，均已启动裁员，裁员比例不同团队在 20% 到 50% 不等。\n\n12 月中旬，市场传出李林接受调查传闻，但随后 UMX 多名员工称李林回到香港办公室。\n\nUMX 官方回应，公司近期围绕 AI 做组织升级，调整的出发点是提升运营效率和质量，未来产品和服务也会按 AI 时代的用户需求持续升级。",
+      "publish_time_ts": 1798207859,
+      "guid": "b331a546af2e0a13aa5c35eebe6d3d841a4672909c1cb8a415dd5228f9017b04"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "最吝啬的苹果赢了最烧钱的一年",
+      "url": "https://www.chaincatcher.com/article/2315498",
+      "summary": "AI时代，钱依然重要，但比谁花得更多更重要的，是谁能用同样一笔钱，做出更持久的生意。",
+      "publish_time_ts": 1798207634,
+      "guid": "4daa2cd0dbe8e553ac2ba117349d7dd2133af4a572de057680a0dcebc6602146"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Binance Wallet 推出跨链桥保护计划，初始预算 100 万美元",
+      "url": "https://www.chaincatcher.com/article/2315497",
+      "summary": "ChainCatcher 消息，Binance Wallet 发布公告称，近期一家第三方跨链桥服务商发生安全事件，攻击者利用用户此前授予的代币授权转移资产。\n\n事件发生后，Binance Wallet 已将受影响合约列入黑名单，防止用户继续授予新的授权，并启动安全扫描。截至目前，尚未发现 Binance Wallet 无私钥钱包用户因此次事件遭受资产损失。\n\nBinance Wallet 表示，跨",
+      "publish_time_ts": 1798207003,
+      "guid": "475dc73a5b3e9bf65c338c34d6d4ca45153ca6a5b5301e3de2f5b367ed3f471b"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Seedance 2.6 Flash 正式登陆 B.AI API，限时享 8 折优惠",
+      "url": "https://www.chaincatcher.com/article/2315496",
+      "summary": "ChainCatcher 消息，B.AI 平台宣布 Seedance 2.6 Flash 正式上线 API。\n\n作为 Seedance 2.6 系列的轻量高速版本，该模型聚焦高频与批量视频生产场景，在延续多模态参考、视频编辑与延长能力的同时，较 2.5 Flash 新增 1080p 高清输出，兼顾生成效率、画面质感与调用成本。B.AI API 专属 8 折优惠现已开启，活动持续至 2027 年 1",
+      "publish_time_ts": 1798206291,
+      "guid": "22b1d21f153bba1bf2e0d7ee6d4b5d232d2f6a4e57d24ed1af86602163ed3af6"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "数据：过去 1 小时 Binance 净流入 7,821.4 万 USDT",
+      "url": "https://www.chaincatcher.com/article/2315495",
+      "summary": "ChainCatcher 消息，据 RootData 数据显示，Binance 在过去 1 小时内净流入 7,821.4 万 USDT。",
+      "publish_time_ts": 1798206244,
+      "guid": "760e3031afffe91d93fdb2647c8daa03bda3e3e2c2f84b702b0b3c224954af9e"
+    },
+    {
+      "source_name": "PANews",
+      "title": "最吝啬的苹果赢了最烧钱的一年",
+      "url": "https://www.panewslab.com/zh/articles/01a2acd8-1c75-74cc-9b50-dd514b13e908",
+      "summary": "OpenAI为算力提前下注，2027年或需支付至少900亿美元算力费用，并推进融资与IPO；苹果十余年向股东返还1.1万亿美元，靠克制并购与供应链管理压低资本占用，股价跑赢同行。AI时代的分水岭正从投入规模转向资本效率。",
+      "publish_time_ts": 1798206240,
+      "guid": "e8587b2c8094d7d63367f4317230bf03fa7ddb6d133246768a6f83a98ac9e1f5"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "BNB Chain 计划明年 1 月在 BSC 主网启动 Hooke 硬分叉，以添加后量子签名",
+      "url": "https://www.chaincatcher.com/article/2315364",
+      "summary": "ChainCatcher 消息，据 Crypto Briefing 报道，BNB Chain 宣布计划于 2027 年 1 月中旬至下旬在 BSC 主网上启动 Hooke 硬分叉升级，新增对两种后量子签名方案的原生验证支持。此次升级由 BEP-736 提案定义，将新增两个预编译合约，分别用于验证 ML-DSA-65 签名和 SLH-DSA-SHA2-128s 签名，验证成本约为 9000 Gas ",
+      "publish_time_ts": 1798159375,
+      "guid": "1707e111e4090b2540cb29a8a92ad283eb013c8e75e254683d41ccf8fba6feac"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "特朗普将签署芯片出口管制法案",
+      "url": "https://www.chaincatcher.com/article/2315336",
+      "summary": "ChainCatcher 消息，美国总统特朗普表示将“很快”签署国会通过的芯片出口管制法案，使其成为法律。",
+      "publish_time_ts": 1798134221,
+      "guid": "a1144d6edcd56e9f985a6f87bc646c359edf9a96cc735d675b54f3a9408302c1"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Baird 看好 AI 基建两大受益股，希捷目标价 1350 美元，格芯看涨 268%",
+      "url": "https://www.chaincatcher.com/article/2315330",
+      "summary": "ChainCatcher 消息，投资机构 Baird 将机械硬盘制造商希捷科技和晶圆代工厂格芯列入 2027 年度高确信度投资名单，均给予「跑赢大盘」评级，目标价分别为 1350 美元和 140 美元。以 12 月 23 日收盘价计算，两者潜在上涨空间分别约为 123% 和 268%。Baird 看好两家公司受益于 AI 基础设施扩张带来的存储与光互连需求。随着 AI 智能体、视频生成等应用催生海",
+      "publish_time_ts": 1798126703,
+      "guid": "fea566f91dda92fcc5076de777dc797f71233d694886e4a9a40d883316bf5c8a"
+    },
+    {
+      "source_name": "ChainCatcher",
+      "title": "Gunzilla Games 因网络攻击暂停 Gunz 链",
+      "url": "https://www.chaincatcher.com/article/2315314",
+      "summary": "ChainCatcher 消息，游戏工作室 Gunzilla Games 宣布，因遭遇网络攻击，已暂停其 Gunz 链的运行。Gunz 链是该公司为旗下射击游戏《Off the Grid》构建的游戏专用链，用于承载游戏内资产与交易。此次暂停发生在安全事件曝光后，团队表示正在对攻击范围与影响进行评估，并采取相应处置措施。目前官方尚未公布链上资产损失的具体情况以及恢复运行的时间表。",
+      "publish_time_ts": 1798121739,
+      "guid": "2fe8b3090b92e95207a6f21192e454b8e9f925b7c4d2483f8007d8b1e4f94a03"
+    },
+    {
+      "source_name": "PANews",
+      "title": "对话孙正义：软银为何重仓 OpenAI 与 ARM，AI 下一局看好 CPU？",
+      "url": "https://www.panewslab.com/zh/articles/01a2a67d-954b-76c0-8838-76b98e4dbfe3",
+      "summary": "孙正义在NBIM专访中称超级智能已到交叉点，测算2040年将替代全球20% GDP、年利润约25万亿美元；并解释软银三分之二仓位押注OpenAI与ARM，因智能体时代主算力从GPU转向CPU。",
+      "publish_time_ts": 1798091580,
+      "guid": "bbd762d11fd8a6406bb3d3be94000412cc1ab2b6d5d0b237195f98e73d4f5987"
+    }
+  ]
+}
